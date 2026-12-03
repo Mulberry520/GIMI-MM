@@ -1,0 +1,554 @@
+{
+  "defaultCategory": "",
+  "categories": [
+    {
+      "id": "",
+      "names": {
+        "en": "All",
+        "zh-CN": "全部",
+        "ja-JP": "すべて",
+        "ko-KR": "전체"
+      },
+      "isObjectCategory": false
+    },
+    {
+      "id": "character",
+      "names": {
+        "en": "Character",
+        "zh-CN": "角色",
+        "ja-JP": "キャラクター",
+        "ko-KR": "캐릭터"
+      },
+      "isObjectCategory": true,
+      "facets": [
+        "element",
+        "weaponType",
+        "rarity",
+        "region",
+        "property"
+      ],
+      "artFolder": "Characters"
+    },
+    {
+      "id": "outfit",
+      "names": {
+        "en": "Outfit",
+        "zh-CN": "衣装",
+        "ja-JP": "衣装",
+        "ko-KR": "코스튬"
+      },
+      "isObjectCategory": true,
+      "facets": [
+        "element",
+        "weaponType",
+        "rarity",
+        "ownerRarity",
+        "region",
+        "property"
+      ],
+      "artFolder": "Outfits"
+    },
+    {
+      "id": "weapon",
+      "names": {
+        "en": "Weapon",
+        "zh-CN": "武器",
+        "ja-JP": "武器",
+        "ko-KR": "무기"
+      },
+      "isObjectCategory": true,
+      "facets": [
+        "weaponType",
+        "rarity",
+        "property"
+      ],
+      "artFolder": "Weapons"
+    },
+    {
+      "id": "item",
+      "names": {
+        "en": "Item",
+        "zh-CN": "物品",
+        "ja-JP": "アイテム",
+        "ko-KR": "아이템"
+      },
+      "prefixAliases": ["物品", "アイテム", "아이템"],
+      "isObjectCategory": false
+    },
+    {
+      "id": "enemy",
+      "names": {
+        "en": "Enemy",
+        "zh-CN": "敌人",
+        "ja-JP": "敵",
+        "ko-KR": "적"
+      },
+      "prefixAliases": ["敌人", "敵", "적"],
+      "isObjectCategory": false
+    },
+    {
+      "id": "npc",
+      "names": {
+        "en": "NPC",
+        "zh-CN": "NPC",
+        "ja-JP": "NPC",
+        "ko-KR": "NPC"
+      },
+      "isObjectCategory": false
+    },
+    {
+      "id": "scene",
+      "names": {
+        "en": "Scene",
+        "zh-CN": "场景",
+        "ja-JP": "シーン",
+        "ko-KR": "장면"
+      },
+      "prefixAliases": ["场景", "シーン", "장면"],
+      "isObjectCategory": false
+    },
+    {
+      "id": "system",
+      "names": {
+        "en": "System",
+        "zh-CN": "系统",
+        "ja-JP": "システム",
+        "ko-KR": "시스템"
+      },
+      "prefixAliases": ["系统", "システム", "시스템"],
+      "isObjectCategory": false
+    },
+    {
+      "id": "other",
+      "names": {
+        "en": "Other",
+        "zh-CN": "其他",
+        "ja-JP": "その他",
+        "ko-KR": "기타"
+      },
+      "prefixAliases": ["其他", "その他", "기타"],
+      "isObjectCategory": false
+    },
+    {
+      "id": "unclassified",
+      "names": {
+        "en": "Unclassified",
+        "zh-CN": "待分类",
+        "ja-JP": "未分類",
+        "ko-KR": "미분류"
+      },
+      "isObjectCategory": false
+    }
+  ],
+  "facets": {
+    "element": {
+      "values": [
+        "Anemo",
+        "Geo",
+        "Electro",
+        "Dendro",
+        "Hydro",
+        "Pyro",
+        "Cryo"
+      ],
+      "inheritFromOwner": true
+    },
+    "weaponType": {
+      "values": [
+        "Sword",
+        "Claymore",
+        "Polearm",
+        "Catalyst",
+        "Bow"
+      ],
+      "inheritFromOwner": true
+    },
+    "rarity": {
+      "values": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ]
+    },
+    "ownerRarity": {
+      "ownerFacet": "rarity"
+    },
+    "region": {
+      "values": [
+        "Mondstadt",
+        "Liyue",
+        "Inazuma",
+        "Sumeru",
+        "Fontaine",
+        "Natlan",
+        "Snezhnaya",
+        "Nod-Krai"
+      ],
+      "inheritFromOwner": true
+    },
+    "property": {
+      "values": [
+        "HP",
+        "HP Percentage",
+        "ATK",
+        "ATK Percentage",
+        "DEF",
+        "DEF Percentage",
+        "CRIT Rate",
+        "CRIT DMG",
+        "Elemental Mastery",
+        "Energy Recharge",
+        "Healing Bonus",
+        "Physical DMG Bonus",
+        "Anemo DMG Bonus",
+        "Geo DMG Bonus",
+        "Electro DMG Bonus",
+        "Dendro DMG Bonus",
+        "Hydro DMG Bonus",
+        "Pyro DMG Bonus",
+        "Cryo DMG Bonus"
+      ],
+      "inheritFromOwner": true
+    }
+  },
+  "labels": {
+    "facets": {
+      "element": {
+        "en": "Element",
+        "zh-CN": "元素类型",
+        "ja-JP": "元素タイプ",
+        "ko-KR": "원소 유형"
+      },
+      "weaponType": {
+        "en": "Weapon Type",
+        "zh-CN": "武器类型",
+        "ja-JP": "武器タイプ",
+        "ko-KR": "무기 유형"
+      },
+      "rarity": {
+        "en": "Rarity",
+        "zh-CN": "星级",
+        "ja-JP": "レアリティ",
+        "ko-KR": "희귀도"
+      },
+      "ownerRarity": {
+        "en": "Character Rarity",
+        "zh-CN": "角色星级",
+        "ja-JP": "キャラクターのレアリティ",
+        "ko-KR": "캐릭터 희귀도"
+      },
+      "region": {
+        "en": "Region",
+        "zh-CN": "地区",
+        "ja-JP": "地域",
+        "ko-KR": "지역"
+      },
+      "property": {
+        "en": "Stat",
+        "zh-CN": "属性",
+        "ja-JP": "ステータス",
+        "ko-KR": "능력치"
+      },
+      "kind": {
+        "en": "Object Type",
+        "zh-CN": "对象类型",
+        "ja-JP": "対象タイプ",
+        "ko-KR": "대상 유형"
+      }
+    },
+    "categoryFacets": {
+      "outfit": {
+        "rarity": {
+          "en": "Outfit Rarity",
+          "zh-CN": "衣装星级",
+          "ja-JP": "衣装のレアリティ",
+          "ko-KR": "코스튬 희귀도"
+        }
+      }
+    },
+    "values": {
+      "element": {
+        "Anemo": {
+          "en": "Anemo",
+          "zh-CN": "风",
+          "ja-JP": "風",
+          "ko-KR": "바람"
+        },
+        "Geo": {
+          "en": "Geo",
+          "zh-CN": "岩",
+          "ja-JP": "岩",
+          "ko-KR": "바위"
+        },
+        "Electro": {
+          "en": "Electro",
+          "zh-CN": "雷",
+          "ja-JP": "雷",
+          "ko-KR": "번개"
+        },
+        "Dendro": {
+          "en": "Dendro",
+          "zh-CN": "草",
+          "ja-JP": "草",
+          "ko-KR": "풀"
+        },
+        "Hydro": {
+          "en": "Hydro",
+          "zh-CN": "水",
+          "ja-JP": "水",
+          "ko-KR": "물"
+        },
+        "Pyro": {
+          "en": "Pyro",
+          "zh-CN": "火",
+          "ja-JP": "炎",
+          "ko-KR": "불"
+        },
+        "Cryo": {
+          "en": "Cryo",
+          "zh-CN": "冰",
+          "ja-JP": "氷",
+          "ko-KR": "얼음"
+        }
+      },
+      "weaponType": {
+        "Sword": {
+          "en": "Sword",
+          "zh-CN": "单手剑",
+          "ja-JP": "片手剣",
+          "ko-KR": "한손검"
+        },
+        "Claymore": {
+          "en": "Claymore",
+          "zh-CN": "双手剑",
+          "ja-JP": "両手剣",
+          "ko-KR": "양손검"
+        },
+        "Polearm": {
+          "en": "Polearm",
+          "zh-CN": "长柄武器",
+          "ja-JP": "長柄武器",
+          "ko-KR": "장병기"
+        },
+        "Catalyst": {
+          "en": "Catalyst",
+          "zh-CN": "法器",
+          "ja-JP": "法器",
+          "ko-KR": "법구"
+        },
+        "Bow": {
+          "en": "Bow",
+          "zh-CN": "弓",
+          "ja-JP": "弓",
+          "ko-KR": "활"
+        }
+      },
+      "rarity": {
+        "1": {
+          "en": "1 ★",
+          "zh-CN": "1 星",
+          "ja-JP": "★1",
+          "ko-KR": "★1"
+        },
+        "2": {
+          "en": "2 ★",
+          "zh-CN": "2 星",
+          "ja-JP": "★2",
+          "ko-KR": "★2"
+        },
+        "3": {
+          "en": "3 ★",
+          "zh-CN": "3 星",
+          "ja-JP": "★3",
+          "ko-KR": "★3"
+        },
+        "4": {
+          "en": "4 ★",
+          "zh-CN": "4 星",
+          "ja-JP": "★4",
+          "ko-KR": "★4"
+        },
+        "5": {
+          "en": "5 ★",
+          "zh-CN": "5 星",
+          "ja-JP": "★5",
+          "ko-KR": "★5"
+        }
+      },
+      "region": {
+        "Mondstadt": {
+          "en": "Mondstadt",
+          "zh-CN": "蒙德",
+          "ja-JP": "モンド",
+          "ko-KR": "몬드"
+        },
+        "Liyue": {
+          "en": "Liyue",
+          "zh-CN": "璃月",
+          "ja-JP": "璃月",
+          "ko-KR": "리월"
+        },
+        "Inazuma": {
+          "en": "Inazuma",
+          "zh-CN": "稻妻",
+          "ja-JP": "稲妻",
+          "ko-KR": "이나즈마"
+        },
+        "Sumeru": {
+          "en": "Sumeru",
+          "zh-CN": "须弥",
+          "ja-JP": "スメール",
+          "ko-KR": "수메르"
+        },
+        "Fontaine": {
+          "en": "Fontaine",
+          "zh-CN": "枫丹",
+          "ja-JP": "フォンテーヌ",
+          "ko-KR": "폰타인"
+        },
+        "Natlan": {
+          "en": "Natlan",
+          "zh-CN": "纳塔",
+          "ja-JP": "ナタ",
+          "ko-KR": "나타"
+        },
+        "Snezhnaya": {
+          "en": "Snezhnaya",
+          "zh-CN": "至冬",
+          "ja-JP": "スネージナヤ",
+          "ko-KR": "스네즈나야"
+        },
+        "Nod-Krai": {
+          "en": "Nod-Krai",
+          "zh-CN": "挪德卡莱",
+          "ja-JP": "ナド・クライ",
+          "ko-KR": "노드크라이"
+        }
+      },
+      "property": {
+        "HP": {
+          "en": "HP",
+          "zh-CN": "生命值",
+          "ja-JP": "HP",
+          "ko-KR": "HP"
+        },
+        "HP Percentage": {
+          "en": "HP Percentage",
+          "zh-CN": "生命值百分比",
+          "ja-JP": "HP割合",
+          "ko-KR": "HP 비율"
+        },
+        "ATK": {
+          "en": "ATK",
+          "zh-CN": "攻击力",
+          "ja-JP": "攻撃力",
+          "ko-KR": "공격력"
+        },
+        "ATK Percentage": {
+          "en": "ATK Percentage",
+          "zh-CN": "攻击力百分比",
+          "ja-JP": "攻撃力割合",
+          "ko-KR": "공격력 비율"
+        },
+        "DEF": {
+          "en": "DEF",
+          "zh-CN": "防御力",
+          "ja-JP": "防御力",
+          "ko-KR": "방어력"
+        },
+        "DEF Percentage": {
+          "en": "DEF Percentage",
+          "zh-CN": "防御力百分比",
+          "ja-JP": "防御力割合",
+          "ko-KR": "방어력 비율"
+        },
+        "CRIT Rate": {
+          "en": "CRIT Rate",
+          "zh-CN": "暴击率",
+          "ja-JP": "会心率",
+          "ko-KR": "치명타 확률"
+        },
+        "CRIT DMG": {
+          "en": "CRIT DMG",
+          "zh-CN": "暴击伤害",
+          "ja-JP": "会心ダメージ",
+          "ko-KR": "치명타 피해"
+        },
+        "Elemental Mastery": {
+          "en": "Elemental Mastery",
+          "zh-CN": "元素精通",
+          "ja-JP": "元素熟知",
+          "ko-KR": "원소 마스터리"
+        },
+        "Energy Recharge": {
+          "en": "Energy Recharge",
+          "zh-CN": "元素充能",
+          "ja-JP": "元素チャージ効率",
+          "ko-KR": "원소 충전 효율"
+        },
+        "Healing Bonus": {
+          "en": "Healing Bonus",
+          "zh-CN": "治疗加成",
+          "ja-JP": "与える治療効果",
+          "ko-KR": "치유 보너스"
+        },
+        "Physical DMG Bonus": {
+          "en": "Physical DMG Bonus",
+          "zh-CN": "物理伤害加成",
+          "ja-JP": "物理ダメージバフ",
+          "ko-KR": "물리 피해 보너스"
+        },
+        "Anemo DMG Bonus": {
+          "en": "Anemo DMG Bonus",
+          "zh-CN": "风元素伤害加成",
+          "ja-JP": "風元素ダメージバフ",
+          "ko-KR": "바람 원소 피해 보너스"
+        },
+        "Geo DMG Bonus": {
+          "en": "Geo DMG Bonus",
+          "zh-CN": "岩元素伤害加成",
+          "ja-JP": "岩元素ダメージバフ",
+          "ko-KR": "바위 원소 피해 보너스"
+        },
+        "Electro DMG Bonus": {
+          "en": "Electro DMG Bonus",
+          "zh-CN": "雷元素伤害加成",
+          "ja-JP": "雷元素ダメージバフ",
+          "ko-KR": "번개 원소 피해 보너스"
+        },
+        "Dendro DMG Bonus": {
+          "en": "Dendro DMG Bonus",
+          "zh-CN": "草元素伤害加成",
+          "ja-JP": "草元素ダメージバフ",
+          "ko-KR": "풀 원소 피해 보너스"
+        },
+        "Hydro DMG Bonus": {
+          "en": "Hydro DMG Bonus",
+          "zh-CN": "水元素伤害加成",
+          "ja-JP": "水元素ダメージバフ",
+          "ko-KR": "물 원소 피해 보너스"
+        },
+        "Pyro DMG Bonus": {
+          "en": "Pyro DMG Bonus",
+          "zh-CN": "火元素伤害加成",
+          "ja-JP": "炎元素ダメージバフ",
+          "ko-KR": "불 원소 피해 보너스"
+        },
+        "Cryo DMG Bonus": {
+          "en": "Cryo DMG Bonus",
+          "zh-CN": "冰元素伤害加成",
+          "ja-JP": "氷元素ダメージバフ",
+          "ko-KR": "얼음 원소 피해 보너스"
+        }
+      }
+    },
+    "other": {
+      "en": "Other",
+      "zh-CN": "其他",
+      "ja-JP": "その他",
+      "ko-KR": "기타"
+    }
+  }
+}

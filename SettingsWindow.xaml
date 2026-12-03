@@ -1,0 +1,120 @@
+<Window Style="{StaticResource {x:Type Window}}" x:Class="ModManager.SettingsWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="{DynamicResource Loc.Settings}" Width="760" Height="565" MinWidth="475" MinHeight="390"
+        Background="{DynamicResource Canvas}" WindowStartupLocation="CenterOwner" ShowInTaskbar="False">
+    <DockPanel Margin="18">
+        <DockPanel DockPanel.Dock="Top" Margin="0,0,0,12">
+            <Button x:Name="BackToSettingsButton" DockPanel.Dock="Left" Click="BackToSettings"
+                    Visibility="Collapsed" Margin="0,0,9,0" Content="{DynamicResource Loc.BackToSettings}" />
+            <TextBlock x:Name="PageTitle" Text="{DynamicResource Loc.Settings}" FontSize="20" Style="{StaticResource Heading}" VerticalAlignment="Center" />
+        </DockPanel>
+        <Button x:Name="CloseButton" DockPanel.Dock="Bottom" HorizontalAlignment="Right" IsCancel="True"
+                Content="{DynamicResource Loc.Close}" Margin="0,12,0,0" />
+        <Grid>
+        <ScrollViewer x:Name="SettingsPage" VerticalScrollBarVisibility="Auto" HorizontalScrollBarVisibility="Disabled">
+            <StackPanel x:Name="Sections">
+                <StackPanel.Resources>
+                    <Style x:Key="Section" TargetType="Border">
+                        <Setter Property="Background" Value="{DynamicResource Surface}" />
+                        <Setter Property="BorderBrush" Value="{DynamicResource Line}" />
+                        <Setter Property="BorderThickness" Value="1" />
+                        <Setter Property="CornerRadius" Value="8" />
+                        <Setter Property="Padding" Value="12" />
+                        <Setter Property="Margin" Value="0,0,0,8" />
+                    </Style>
+                </StackPanel.Resources>
+                <Border Style="{StaticResource Section}">
+                    <StackPanel>
+                        <Label Target="{Binding ElementName=AppearanceChoice}" Content="{DynamicResource Loc.AppearanceTheme}"
+                               Padding="0,0,0,4" FontWeight="SemiBold" />
+                        <ComboBox x:Name="AppearanceChoice" SelectedValuePath="Tag" SelectionChanged="AppearanceChanged"
+                                  Width="250" HorizontalAlignment="Left" Margin="0,0,0,12">
+                            <ComboBoxItem Tag="System" Content="{DynamicResource Loc.ThemeSystem}" />
+                            <ComboBoxItem Tag="Light" Content="{DynamicResource Loc.ThemeLight}" />
+                            <ComboBoxItem Tag="Dark" Content="{DynamicResource Loc.ThemeDark}" />
+                        </ComboBox>
+                        <Label Target="{Binding ElementName=LanguageChoice}" Content="{DynamicResource Loc.InterfaceLanguage}"
+                               Padding="0,0,0,4" FontWeight="SemiBold" />
+                        <ComboBox x:Name="LanguageChoice" SelectionChanged="LanguageChanged" SelectedValuePath="Tag"
+                                  Width="250" HorizontalAlignment="Left">
+                            <ComboBoxItem Tag="System" Content="{DynamicResource Loc.LanguageSystem}" />
+                            <ComboBoxItem Tag="zh-CN" Content="{DynamicResource Loc.LanguageChinese}" />
+                            <ComboBoxItem Tag="en" Content="{DynamicResource Loc.LanguageEnglish}" />
+                        </ComboBox>
+                        <TextBlock x:Name="LanguageError" Foreground="{DynamicResource Danger}" TextWrapping="Wrap"
+                                   Margin="0,6,0,0" Visibility="Collapsed" />
+                    </StackPanel>
+                </Border>
+                <Border Style="{StaticResource Section}">
+                    <StackPanel>
+                        <TextBlock Text="{DynamicResource Loc.WorkspaceAndArchives}" Style="{StaticResource Heading}" />
+                        <TextBlock x:Name="WorkspacePath" Style="{StaticResource Caption}" TextWrapping="Wrap" Margin="0,6,0,0" />
+                        <Button Click="ChooseWorkspace" HorizontalAlignment="Left" Margin="0,6,0,2" Content="{DynamicResource Loc.ChangeWorkspace}" />
+                        <TextBlock x:Name="ArchivePath" TextWrapping="Wrap" Margin="0,5,0,0"
+                                   ToolTip="{Binding Text, RelativeSource={RelativeSource Self}}" />
+                        <WrapPanel Margin="0,8,0,0">
+                            <Button x:Name="ChooseArchiveButton" Click="ChooseArchive" Margin="0,0,6,4" Content="{DynamicResource Loc.ChangeArchiveLocation}" />
+                            <Button x:Name="DefaultArchiveButton" Click="UseDefaultArchive" Margin="0,0,6,4" Content="{DynamicResource Loc.UseDefaultLocation}" />
+                            <Button x:Name="OpenArchiveButton" Click="OpenArchiveFolder" Margin="0,0,0,4" Content="{DynamicResource Loc.OpenArchiveFolder}" />
+                        </WrapPanel>
+                        <TextBlock Text="{DynamicResource Loc.ExistingArchivesStayInTheirOriginalFolderWhen}" Style="{StaticResource Caption}" TextWrapping="Wrap" />
+                    </StackPanel>
+                </Border>
+                <Border Style="{StaticResource Section}">
+                    <StackPanel>
+                        <TextBlock Text="{DynamicResource Loc.Import}" Style="{StaticResource Heading}" />
+                        <Label Target="{Binding ElementName=ImportMode}" Content="{DynamicResource Loc.DefaultClassificationMethod}" Padding="0,5,0,4" />
+                        <ComboBox x:Name="ImportMode" SelectionChanged="ImportModeChanged" Width="250" HorizontalAlignment="Left">
+                            <ComboBoxItem Content="{DynamicResource Loc.ConfirmEachModSCategory}" />
+                            <ComboBoxItem Content="{DynamicResource Loc.ImportDirectlyToUnclassified}" />
+                        </ComboBox>
+                        <TextBlock Text="{DynamicResource Loc.AppliesToButtonAndDragAndDropImports}" Style="{StaticResource Caption}"
+                                   TextWrapping="Wrap" Margin="0,6,0,0" />
+                    </StackPanel>
+                </Border>
+                <Border Style="{StaticResource Section}">
+                    <StackPanel>
+                        <TextBlock Text="{DynamicResource Loc.ModActions}" Style="{StaticResource Heading}" />
+                        <CheckBox x:Name="DoubleClickToggleOption" Content="{DynamicResource Loc.DoubleClickToggleSetting}"
+                                  Click="DoubleClickToggleChanged" Margin="0,6,0,0" />
+                        <CheckBox x:Name="SkipPreviewDeleteConfirmationOption" Content="{DynamicResource Loc.SkipPreviewDeleteConfirmation}"
+                                  Click="PreviewDeletePreferenceChanged" Margin="0,10,0,0" />
+                        <CheckBox x:Name="GentlemanModeOption" Content="{DynamicResource Loc.GentlemanMode}"
+                                  Click="GentlemanModeChanged" Margin="0,10,0,0" />
+                        <TextBlock Text="{DynamicResource Loc.GentlemanModeHint}" Style="{StaticResource Caption}"
+                                   TextWrapping="Wrap" Margin="0,4,0,0" />
+                    </StackPanel>
+                </Border>
+                <Border Style="{StaticResource Section}">
+                    <DockPanel>
+                        <Button x:Name="ResetLayoutButton" DockPanel.Dock="Right" Click="ResetLayout" VerticalAlignment="Center"
+                                Margin="8,0,0,0" Content="{DynamicResource Loc.ResetLayout}" />
+                        <StackPanel>
+                            <TextBlock Text="{DynamicResource Loc.WindowLayout}" Style="{StaticResource Heading}" />
+                            <TextBlock Text="{DynamicResource Loc.RestoreTheMainWindowSSizePositionAnd}" Style="{StaticResource Caption}"
+                                       TextWrapping="Wrap" Margin="0,4,0,0" />
+                                <CheckBox x:Name="RememberObjectFilterExpansionOption" Click="ObjectFilterExpansionPreferenceChanged"
+                                          Margin="0,8,0,0">
+                                    <TextBlock Text="{DynamicResource Loc.RememberObjectFilterExpansion}" TextWrapping="Wrap" />
+                                </CheckBox>
+                                <CheckBox x:Name="HideEmptyCategoriesOption" Click="EmptyVisibilityChanged" Margin="0,8,0,0"
+                                          Content="{DynamicResource Loc.HideEmptyCategories}" />
+                                <CheckBox x:Name="HideEmptyObjectsOption" Click="EmptyVisibilityChanged" Margin="0,8,0,0"
+                                          Content="{DynamicResource Loc.HideEmptyObjects}" />
+                        </StackPanel>
+                    </DockPanel>
+                </Border>
+                <Border Style="{StaticResource Section}" Margin="0">
+                    <DockPanel>
+                        <Button x:Name="HistoryButton" DockPanel.Dock="Right" Click="ShowHistory" Margin="8,0,0,0" Content="{DynamicResource Loc.ViewOperationHistory}" />
+                        <TextBlock Text="{DynamicResource Loc.OperationHistory}" Style="{StaticResource Heading}" VerticalAlignment="Center" />
+                    </DockPanel>
+                </Border>
+            </StackPanel>
+        </ScrollViewer>
+        <ContentControl x:Name="HistoryPage" Visibility="Collapsed" HorizontalContentAlignment="Stretch"
+                        VerticalContentAlignment="Stretch" />
+        </Grid>
+    </DockPanel>
+</Window>

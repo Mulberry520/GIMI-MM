@@ -1,0 +1,89 @@
+<UserControl x:Class="ModManager.OperationHistoryView"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="*" />
+            <RowDefinition Height="Auto" />
+        </Grid.RowDefinitions>
+        <TextBlock x:Name="WorkspacePath" Style="{StaticResource Caption}" TextTrimming="CharacterEllipsis"
+                   ToolTip="{Binding Text, RelativeSource={RelativeSource Self}}" Margin="0,0,0,10" />
+        <DockPanel Grid.Row="1" Margin="0,0,0,10">
+            <ComboBox x:Name="ResultFilter" DockPanel.Dock="Right" Width="117" DisplayMemberPath="Label"
+                      AutomationProperties.Name="{DynamicResource Loc.FilterByResult}" SelectionChanged="FilterChanged" />
+            <ComboBox x:Name="ActionFilter" DockPanel.Dock="Right" Width="133" Margin="0,0,8,0" DisplayMemberPath="Label"
+                      AutomationProperties.Name="{DynamicResource Loc.FilterByAction}" SelectionChanged="FilterChanged" />
+            <Grid Margin="0,0,8,0">
+                <TextBox x:Name="Search" Padding="10,5" AutomationProperties.Name="{DynamicResource Loc.SearchModNamesFormerNamesOrPresetNames}"
+                         TextChanged="FilterChanged" />
+                <TextBlock Text="{DynamicResource Loc.SearchModNamesFormerNamesOrPresetNames}" Margin="11,0,8,0" VerticalAlignment="Center"
+                           IsHitTestVisible="False" TextTrimming="CharacterEllipsis">
+                    <TextBlock.Style>
+                        <Style TargetType="TextBlock" BasedOn="{StaticResource Caption}">
+                            <Setter Property="Visibility" Value="Collapsed" />
+                            <Style.Triggers>
+                                <DataTrigger Binding="{Binding Text, ElementName=Search}" Value="">
+                                    <Setter Property="Visibility" Value="Visible" />
+                                </DataTrigger>
+                            </Style.Triggers>
+                        </Style>
+                    </TextBlock.Style>
+                </TextBlock>
+            </Grid>
+        </DockPanel>
+        <Grid Grid.Row="2">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="*" />
+                <ColumnDefinition Width="12" />
+                <ColumnDefinition Width="1.35*" />
+            </Grid.ColumnDefinitions>
+            <ListBox x:Name="Tasks" Background="{DynamicResource Surface}" BorderBrush="{DynamicResource Line}"
+                     AutomationProperties.Name="{DynamicResource Loc.HistoryTasks}" SelectionChanged="TaskChanged" ScrollViewer.HorizontalScrollBarVisibility="Disabled"
+                     VirtualizingPanel.VirtualizationMode="Recycling">
+                <ListBox.ItemContainerStyle>
+                    <Style TargetType="ListBoxItem" BasedOn="{StaticResource MaterialDesignListBoxItem}">
+                        <Setter Property="HorizontalContentAlignment" Value="Stretch" />
+                        <Setter Property="Padding" Value="9,7" />
+                    </Style>
+                </ListBox.ItemContainerStyle>
+                <ListBox.ItemTemplate>
+                    <DataTemplate>
+                        <StackPanel>
+                            <TextBlock Text="{Binding Title}" Style="{StaticResource Heading}" TextTrimming="CharacterEllipsis" />
+                            <TextBlock Text="{Binding When}" Style="{StaticResource Caption}" />
+                            <TextBlock Text="{Binding Counts}" Style="{StaticResource Caption}" />
+                        </StackPanel>
+                    </DataTemplate>
+                </ListBox.ItemTemplate>
+            </ListBox>
+            <Border Grid.Column="2" Background="{DynamicResource Surface}" BorderBrush="{DynamicResource Line}" BorderThickness="1">
+                <DockPanel>
+                    <TextBlock x:Name="DetailsTitle" DockPanel.Dock="Top" Text="{DynamicResource Loc.ItemResults}" Style="{StaticResource Heading}" Margin="12,9,12,6" />
+                    <ListBox x:Name="Details" BorderThickness="0" ScrollViewer.HorizontalScrollBarVisibility="Disabled"
+                             AutomationProperties.Name="{DynamicResource Loc.IndividualOperationResults}" VirtualizingPanel.VirtualizationMode="Recycling">
+                        <ListBox.ItemContainerStyle>
+                            <Style TargetType="ListBoxItem" BasedOn="{StaticResource MaterialDesignListBoxItem}">
+                                <Setter Property="HorizontalContentAlignment" Value="Stretch" />
+                                <Setter Property="Padding" Value="10,6" />
+                            </Style>
+                        </ListBox.ItemContainerStyle>
+                        <ListBox.ItemTemplate>
+                            <DataTemplate>
+                                <Border BorderBrush="{DynamicResource Line}" BorderThickness="0,0,0,1" Padding="0,0,0,7">
+                                    <StackPanel>
+                                        <TextBlock Text="{Binding Title}" TextWrapping="Wrap" Style="{StaticResource Heading}" />
+                                        <TextBlock Text="{Binding Text}" TextWrapping="Wrap" Style="{StaticResource Caption}" />
+                                    </StackPanel>
+                                </Border>
+                            </DataTemplate>
+                        </ListBox.ItemTemplate>
+                    </ListBox>
+                </DockPanel>
+            </Border>
+        </Grid>
+        <TextBlock x:Name="HistoryStatus" Grid.Row="3" Margin="0,8,0,0" Style="{StaticResource Caption}"
+                   TextWrapping="Wrap" AutomationProperties.LiveSetting="Polite" />
+    </Grid>
+</UserControl>

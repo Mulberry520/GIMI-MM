@@ -1,0 +1,39 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <AssemblyName>GIMIMM</AssemblyName>
+    <RootNamespace>ModManager</RootNamespace>
+    <AssemblyTitle>GIMIMM</AssemblyTitle>
+    <Product>GIMIMM</Product>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+    <NeutralLanguage>en</NeutralLanguage>
+    <ApplicationIcon>Resources\GIMIMM.ico</ApplicationIcon>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <SevenZipFiles Include="tools\7zip\7z.exe;tools\7zip\7z.dll;tools\7zip\License.txt;tools\7zip\copying.txt;tools\7zip\NOTICE.txt" />
+    <None Update="@(SevenZipFiles)" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
+  </ItemGroup>
+
+  <Target Name="ValidateBundledSevenZip" BeforeTargets="PrepareForPublish" Condition="'$(SelfContained)' == 'true'">
+    <Error Condition="!Exists('%(SevenZipFiles.Identity)')" Text="Bundled 7-Zip file is missing: %(SevenZipFiles.Identity)" />
+  </Target>
+
+  <ItemGroup>
+    <Resource Include="Resources\ObjectArt\**\*.png" />
+    <Resource Include="Resources\GIMIMM.ico;Resources\GIMIMM.png" />
+    <EmbeddedResource Include="Resources\IdleImages\*.png" LogicalName="GIMIMM.IdleImages.%(Filename)%(Extension)" />
+    <EmbeddedResource Include="Resources\Data\ObjectCatalog.json" LogicalName="ModManager.ObjectCatalog.json" />
+    <EmbeddedResource Include="Resources\Data\ModelAnchorIndex.json" LogicalName="ModManager.ModelAnchorIndex.json" />
+    <EmbeddedResource Include="Resources\Data\Classification.json" LogicalName="ModManager.Classification.json" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="MaterialDesignThemes" Version="5.3.2" />
+  </ItemGroup>
+
+</Project>

@@ -1,0 +1,86 @@
+{
+  "objects": [
+    {
+      "id": "Aether",
+      "kind": "character",
+      "names": {
+        "en": "Aether",
+        "zh-CN": "空",
+        "ja-JP": "空",
+        "ko-KR": "아이테르"
+      },
+      "facets": {
+        "element": "",
+        "weaponType": "Sword",
+        "rarity": 5,
+        "region": "Other"
+      },
+      "aliases": [
+        "Traveler"
+      ]
+    },
+    {
+      "id": "Lumine",
+      "kind": "character",
+      "names": {
+        "en": "Lumine",
+        "zh-CN": "荧",
+        "ja-JP": "蛍",
+        "ko-KR": "루미네"
+      },
+      "facets": {
+        "element": "",
+        "weaponType": "Sword",
+        "rarity": 5,
+        "region": "Other"
+      },
+      "aliases": [
+        "Traveler"
+      ]
+    },
+    {
+      "id": "Paimon",
+      "kind": "character",
+      "names": {
+        "en": "Paimon",
+        "zh-CN": "派蒙",
+        "ja-JP": "パイモン",
+        "ko-KR": "페이몬"
+      },
+      "facets": {
+        "element": "",
+        "weaponType": "",
+        "rarity": 5,
+        "region": "Other"
+      }
+    },
+    {
+      "id": "Aether-NightHuntInSnow",
+      "kind": "outfit",
+      "names": {
+        "en": "NightHuntInSnow",
+        "zh-CN": "冬狩夜巡",
+        "ja-JP": "冬の夜を狩る者",
+        "ko-KR": "동사야순"
+      },
+      "facets": {
+        "rarity": 5
+      },
+      "ownerId": "Aether"
+    },
+    {
+      "id": "Lumine-NightHuntInSnow",
+      "kind": "outfit",
+      "names": {
+        "en": "NightHuntInSnow",
+        "zh-CN": "冬狩夜巡",
+        "ja-JP": "冬の夜を狩る者",
+        "ko-KR": "동사야순"
+      },
+      "facets": {
+        "rarity": 5
+      },
+      "ownerId": "Lumine"
+    }
+  ]
+}

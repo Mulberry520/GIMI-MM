@@ -1,0 +1,1660 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="BatchActionCount" xml:space="preserve">
+    <value>{0} {1} 项</value>
+  </data>
+  <data name="APresetIsMissingItsNameOrMember" xml:space="preserve">
+    <value>预设文件损坏</value>
+  </data>
+  <data name="ARandomHexadecimalValueIsGeneratedWhenThe" xml:space="preserve">
+    <value>为空时生成随机值</value>
+  </data>
+  <data name="Add" xml:space="preserve">
+    <value>添加</value>
+  </data>
+  <data name="AddPreviewImage" xml:space="preserve">
+    <value>添加预览图</value>
+  </data>
+  <data name="AddedObjectToFavorites" xml:space="preserve">
+    <value>已收藏对象「{0}」</value>
+  </data>
+  <data name="AddedToFavorites" xml:space="preserve">
+    <value>已收藏「{0}」</value>
+  </data>
+  <data name="AfterSaving" xml:space="preserve">
+    <value>保存后</value>
+  </data>
+  <data name="AllActions" xml:space="preserve">
+    <value>全部动作</value>
+  </data>
+  <data name="AllResults" xml:space="preserve">
+    <value>全部结果</value>
+  </data>
+  <data name="AllStatuses" xml:space="preserve">
+    <value>全部状态</value>
+  </data>
+  <data name="AlreadyHasAnEnabledModDisableOneOf" xml:space="preserve">
+    <value>「{0}」已有启用的模组, 先禁再更改分类</value>
+  </data>
+  <data name="AlreadyHasAnEnabledModRefreshAndTry" xml:space="preserve">
+    <value>{0} 已有启用的模组, 请刷新后重试</value>
+  </data>
+  <data name="AlreadyNoDirectChangeNeeded" xml:space="preserve">
+    <value>状态为{0}，无需直接更改</value>
+  </data>
+  <data name="AlsoRenameTheMatchingArchiveS" xml:space="preserve">
+    <value>同步修改 {0} 个同名归档包</value>
+  </data>
+  <data name="AnArchiveAlreadyExistsForTheTargetName" xml:space="preserve">
+    <value>目标名称已有归档包: {0}</value>
+  </data>
+  <data name="AnInterruptedOperationWasDetectedUseRecoverInterrupted" xml:space="preserve">
+    <value>检测到中断的操作, 请使用「恢复中断操作」</value>
+  </data>
+  <data name="AnotherWindowIsWritingToTheSameWorkspace" xml:space="preserve">
+    <value>另一个窗口正在写入同一工作区或归档区</value>
+  </data>
+  <data name="AppTitle" xml:space="preserve">
+    <value>GIMIMM</value>
+  </data>
+  <data name="AppliedPresetChangedSkipped" xml:space="preserve">
+    <value>已应用预设「{0}」, 切换 {1} 项, 跳过 {2} 项</value>
+  </data>
+  <data name="AppliesToButtonAndDragAndDropImports" xml:space="preserve">
+    <value>适用于多种导入</value>
+  </data>
+  <data name="ApplyPreset" xml:space="preserve">
+    <value>应用预设</value>
+  </data>
+  <data name="Archive" xml:space="preserve">
+    <value>归档</value>
+  </data>
+  <data name="ArchiveInstead" xml:space="preserve">
+    <value>去归档</value>
+  </data>
+  <data name="ArchiveLocation" xml:space="preserve">
+    <value>归档位置</value>
+  </data>
+  <data name="ArchiveLocationSetTo" xml:space="preserve">
+    <value>归档位置已设为 {0}. {1}</value>
+  </data>
+  <data name="ArchivePathLabel" xml:space="preserve">
+    <value>归档位置  {0}</value>
+  </data>
+  <data name="ArchivePickerAllFiles" xml:space="preserve">
+    <value>所有文件（含无扩展名的压缩包）</value>
+  </data>
+  <data name="ArchivePickerArchives" xml:space="preserve">
+    <value>ZIP、7z 和 RAR 压缩包</value>
+  </data>
+  <data name="ArchiveVerificationFailedTheWorkspaceModWasKept" xml:space="preserve">
+    <value>归档校验失败，工作区模组已保留</value>
+  </data>
+  <data name="ArchivedTo" xml:space="preserve">
+    <value>已归档到 {0}</value>
+  </data>
+  <data name="AvailableMods" xml:space="preserve">
+    <value>可添加的模组</value>
+  </data>
+  <data name="AvailableToAdd" xml:space="preserve">
+    <value>{0} 个可添加项</value>
+  </data>
+  <data name="Back" xml:space="preserve">
+    <value>返回</value>
+  </data>
+  <data name="BackToSettings" xml:space="preserve">
+    <value>返回设置</value>
+  </data>
+  <data name="BatchActions" xml:space="preserve">
+    <value>批量操作</value>
+  </data>
+  <data name="BatchDisableMods" xml:space="preserve">
+    <value>批量禁用</value>
+  </data>
+  <data name="BatchEnableMods" xml:space="preserve">
+    <value>批量启用</value>
+  </data>
+  <data name="BatchRestore" xml:space="preserve">
+    <value>批量恢复</value>
+  </data>
+  <data name="Blocked" xml:space="preserve">
+    <value>阻止  {0}</value>
+  </data>
+  <data name="BothTheEnabledAndDisabledFoldersExistResolve" xml:space="preserve">
+    <value>启用和禁用目录都存在, 请先处理重名。</value>
+  </data>
+  <data name="Calculating" xml:space="preserve">
+    <value>正在统计…</value>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+    <value>取消</value>
+  </data>
+  <data name="InterruptOperation" xml:space="preserve">
+    <value>中断</value>
+  </data>
+  <data name="InterruptOperationHint" xml:space="preserve">
+    <value>在提交当前项前停止, 保留已提交的项目</value>
+  </data>
+  <data name="InterruptOperationPending" xml:space="preserve">
+    <value>已请求中断, 等待文件操作停止并清理暂存文件…</value>
+  </data>
+  <data name="OperationInterrupted" xml:space="preserve">
+    <value>操作已中断，此项的更改未提交</value>
+  </data>
+  <data name="InterruptedCount" xml:space="preserve">
+    <value>已中断或跳过 {0} 项</value>
+  </data>
+  <data name="CannotArchiveAModThatContainsLinks" xml:space="preserve">
+    <value>Mod 包含链接, 无法归档: {0}</value>
+  </data>
+  <data name="CannotRemoveANonRegularFile" xml:space="preserve">
+    <value>无法清理非普通文件: {0}</value>
+  </data>
+  <data name="ModCategoryUpdated" xml:space="preserve">
+    <value>分类为{0}</value>
+  </data>
+  <data name="Category" xml:space="preserve">
+    <value>分类</value>
+  </data>
+  <data name="ChangeArchiveLocation" xml:space="preserve">
+    <value>更改归档位置</value>
+  </data>
+  <data name="ChangeWorkspace" xml:space="preserve">
+    <value>更换工作区</value>
+  </data>
+  <data name="PresetNoChangesSeeSkipped" xml:space="preserve">
+    <value>没有可执行的变更, 请查看跳过原因。</value>
+  </data>
+  <data name="PresetPlanSummary" xml:space="preserve">
+    <value>共 {0} 项变更, 跳过 {1} 项, 阻止 {2} 项。</value>
+  </data>
+  <data name="TogglePlanSummary" xml:space="preserve">
+    <value>{0} 项变更, 跳过 {1} 项, 阻止 {2} 项</value>
+  </data>
+  <data name="CharacterOutfitOrWeaponCards" xml:space="preserve">
+    <value>角色、衣装或武器卡片</value>
+  </data>
+  <data name="CheckedAfterRestore" xml:space="preserve">
+    <value>恢复后校验</value>
+  </data>
+  <data name="Checking" xml:space="preserve">
+    <value>正在检查…</value>
+  </data>
+  <data name="ImportHashCheckProgress" xml:space="preserve">
+    <value>正在识别 Hash {0}/{1}  {2}</value>
+  </data>
+  <data name="HashCheckInProgress" xml:space="preserve">
+    <value>正在校验…</value>
+  </data>
+  <data name="ChooseAGIMIFolderThatContainsD3dxIni" xml:space="preserve">
+    <value>选择包含 d3dx.ini 的 GIMI 文件夹</value>
+  </data>
+  <data name="ChooseAGIMIWorkspace" xml:space="preserve">
+    <value>选择 GIMI工作目录</value>
+  </data>
+  <data name="ChooseAModSourceOutsideTheWorkspaceOr" xml:space="preserve">
+    <value>请选择模组来源</value>
+  </data>
+  <data name="ChooseAPNGJPEGBMPOrGIFImage" xml:space="preserve">
+    <value>请选择图片</value>
+  </data>
+  <data name="ChooseArchiveLocation" xml:space="preserve">
+    <value>选择归档位置</value>
+  </data>
+  <data name="ChooseWorkspace" xml:space="preserve">
+    <value>选择工作区</value>
+  </data>
+  <data name="ClassificationResourceIsEmpty" xml:space="preserve">
+    <value>分类资源 {0} 为空</value>
+  </data>
+  <data name="ClassificationResourceIsMissing" xml:space="preserve">
+    <value>缺少分类资源 {0}</value>
+  </data>
+  <data name="ClassificationSearchResults" xml:space="preserve">
+    <value>分类搜索结果</value>
+  </data>
+  <data name="ChangeIdleImage" xml:space="preserve">
+    <value>随机切换图片</value>
+  </data>
+  <data name="ClearSearch" xml:space="preserve">
+    <value>清空</value>
+  </data>
+  <data name="ClickTheStarNextToAModTo" xml:space="preserve">
+    <value>点击旁边的星标即可收藏</value>
+  </data>
+  <data name="ClickTheStarOnACharacterOutfitOr" xml:space="preserve">
+    <value>点击卡片上的星标即可收藏</value>
+  </data>
+  <data name="ClickToChangeWorkspace" xml:space="preserve">
+    <value>点击更换工作区</value>
+  </data>
+  <data name="Close" xml:space="preserve">
+    <value>关闭</value>
+  </data>
+  <data name="FileActionSummary" xml:space="preserve">
+    <value>已{0} {1} 项, 失败 {2} 项</value>
+  </data>
+  <data name="CompletedTheInterruptedArchiveOperation" xml:space="preserve">
+    <value>已完成中断的归档</value>
+  </data>
+  <data name="CompressModSIntoTheArchiveLibraryAnd" xml:space="preserve">
+    <value>将 {0} 个 Mod 压缩到归档区并移出工作区</value>
+  </data>
+  <data name="ConfirmArchive" xml:space="preserve">
+    <value>确认归档</value>
+  </data>
+  <data name="ConfirmEachModSCategory" xml:space="preserve">
+    <value>逐项确认</value>
+  </data>
+  <data name="ConfirmRestore" xml:space="preserve">
+    <value>确认恢复</value>
+  </data>
+  <data name="ConfirmSwitch" xml:space="preserve">
+    <value>确认切换</value>
+  </data>
+  <data name="ConfirmToVerifyAndRecoverTheLastInterrupted" xml:space="preserve">
+    <value>确认后核对并恢复上一次中断的操作。</value>
+  </data>
+  <data name="ConsiderArchivingBeforeDeletion" xml:space="preserve">
+    <value>直接删除会永久移除工作区文件, 建议先归档处理</value>
+  </data>
+  <data name="CouldNotCheckForInterruptedArchiveOrRestore" xml:space="preserve">
+    <value>无法检查中断的归档或恢复. {0}</value>
+  </data>
+  <data name="CouldNotCheckForMatchingArchives" xml:space="preserve">
+    <value>无法检查同名归档包 {0}</value>
+  </data>
+  <data name="CouldNotGenerateAnAvailableModNameTry" xml:space="preserve">
+    <value>无法生成可用模组名</value>
+  </data>
+  <data name="CouldNotIdentifyHashesForMod" xml:space="preserve">
+    <value>无法识别模组 {0} 的 Hash: {1}</value>
+  </data>
+  <data name="CouldNotLoadHashSuggestionsYouCanStill" xml:space="preserve">
+    <value>无 Hash 归属建议</value>
+  </data>
+  <data name="CouldNotLoadThePreviewImage" xml:space="preserve">
+    <value>无法读取预览图</value>
+  </data>
+  <data name="CouldNotLogTheRecoveryResult" xml:space="preserve">
+    <value>恢复结果未能记入操作历史. {0}</value>
+  </data>
+  <data name="CouldNotOpenTheArchiveFolder" xml:space="preserve">
+    <value>无法打开归档目录. {0}</value>
+  </data>
+  <data name="CouldNotOpenTheArchiveLocation" xml:space="preserve">
+    <value>无法打开归档位置: {0}</value>
+  </data>
+  <data name="CouldNotOpenTheModLocation" xml:space="preserve">
+    <value>无法打开模组位置. {0}</value>
+  </data>
+  <data name="CouldNotReadFavorites" xml:space="preserve">
+    <value>无法读取收藏 {0}</value>
+  </data>
+  <data name="CouldNotReadOperationHistory" xml:space="preserve">
+    <value>无法读取操作历史. {0}</value>
+  </data>
+  <data name="CouldNotReadPresets" xml:space="preserve">
+    <value>无法读取预设: {0}</value>
+  </data>
+  <data name="CouldNotReadTheArchive" xml:space="preserve">
+    <value>无法读取归档. {0}</value>
+  </data>
+  <data name="CouldNotReadTheArchiveFolder" xml:space="preserve">
+    <value>无法读取归档目录 {0}</value>
+  </data>
+  <data name="CouldNotReadTheClipboardCopyTheScreenshot" xml:space="preserve">
+    <value>无法读取剪贴板, 请重新复制截图后重试</value>
+  </data>
+  <data name="CouldNotReadTheFileOperationRecord" xml:space="preserve">
+    <value>无法读取文件操作日志. {0}</value>
+  </data>
+  <data name="CouldNotReadThePresetFile" xml:space="preserve">
+    <value>无法读取预设文件: {0}</value>
+  </data>
+  <data name="CouldNotReadThePreviousSession" xml:space="preserve">
+    <value>无法读取上次会话 {0}: {1}</value>
+  </data>
+  <data name="CouldNotReadTheZEntrySize" xml:space="preserve">
+    <value>无法读取 7z 条目大小。</value>
+  </data>
+  <data name="CouldNotReadTheZipEntries" xml:space="preserve">
+    <value>无法读取 7-Zip 条目</value>
+  </data>
+  <data name="CouldNotRemoveImportStagingFolder" xml:space="preserve">
+    <value>无法清理导入暂存目录 {0}: {1}</value>
+  </data>
+  <data name="CouldNotRemoveTemporaryOperationRecord" xml:space="preserve">
+    <value>无法清理文件操作日志暂存文件 {0}: {1}</value>
+  </data>
+  <data name="CouldNotRemoveTemporaryPreviewFile" xml:space="preserve">
+    <value>无法清理预览暂存文件 {0}: {1}</value>
+  </data>
+  <data name="CouldNotRestoreThePreviousWorkspace" xml:space="preserve">
+    <value>无法恢复上次工作区. {0}</value>
+  </data>
+  <data name="CouldNotSaveThePreviewImage" xml:space="preserve">
+    <value>无法保存预览图{0}</value>
+  </data>
+  <data name="CouldNotSaveTheSession" xml:space="preserve">
+    <value>无法保存会话: {0}</value>
+  </data>
+  <data name="CouldNotSaveTheSessionFormat" xml:space="preserve">
+    <value>无法保存会话: {0}</value>
+  </data>
+  <data name="CouldNotSwitchModsSomeChangesStillNeed" xml:space="preserve">
+    <value>切换失败：{0}
+部分变更仍待恢复: {1}</value>
+  </data>
+  <data name="CouldNotSwitchModsThePreviousStateWas" xml:space="preserve">
+    <value>切换失败，已恢复操作前的状态. {0}</value>
+  </data>
+  <data name="CouldNotUpdateRenamedReferencesFromHistory" xml:space="preserve">
+    <value>无法同步历史改名. {0}</value>
+  </data>
+  <data name="CouldNotUpdateTheModListAutomatically" xml:space="preserve">
+    <value>无法自动更新 Mod 列表. {0}</value>
+  </data>
+  <data name="CouldNotVerifyTheIdentityOfTheFolder" xml:space="preserve">
+    <value>无法确认目录仍是原目录: {0}</value>
+  </data>
+  <data name="CouldNotVerifyTheInterruptedRenameCheckThe" xml:space="preserve">
+    <value>无法确认中断的改名结果, 请检查原目录和目标目录</value>
+  </data>
+  <data name="CouldNotWatchFolder" xml:space="preserve">
+    <value>无法监听目录 {0}: {1}</value>
+  </data>
+  <data name="CouldNotWriteTheOperationHistory" xml:space="preserve">
+    <value>无法写入操作历史: {0}</value>
+  </data>
+  <data name="CreateArchive" xml:space="preserve">
+    <value>{0}  →  新建归档</value>
+  </data>
+  <data name="CreatedAnArchive" xml:space="preserve">
+    <value>新建归档</value>
+  </data>
+  <data name="CurrentFolder" xml:space="preserve">
+    <value>当前文件夹</value>
+  </data>
+  <data name="DefaultClassificationMethod" xml:space="preserve">
+    <value>默认分类方式</value>
+  </data>
+  <data name="DefaultImportMethodSaved" xml:space="preserve">
+    <value>已保存默认导入方式设置</value>
+  </data>
+  <data name="Delete" xml:space="preserve">
+    <value>删除</value>
+  </data>
+  <data name="DeleteArchive" xml:space="preserve">
+    <value>删除归档</value>
+  </data>
+  <data name="DeleteCurrentPreviewImage" xml:space="preserve">
+    <value>删除当前预览图</value>
+  </data>
+  <data name="DeleteMod" xml:space="preserve">
+    <value>删除 Mod</value>
+  </data>
+  <data name="DeletePermanently" xml:space="preserve">
+    <value>彻底删除</value>
+  </data>
+  <data name="DeletePreset" xml:space="preserve">
+    <value>删除预设</value>
+  </data>
+  <data name="DeletePresetFormat" xml:space="preserve">
+    <value>删除预设「{0}」？</value>
+  </data>
+  <data name="DeletePreviewImage" xml:space="preserve">
+    <value>删除预览图</value>
+  </data>
+  <data name="DeleteWorkspaceMod" xml:space="preserve">
+    <value>删除工作区模组</value>
+  </data>
+  <data name="DeleteWorkspaceModFormat" xml:space="preserve">
+    <value>删除工作区模组「{0}」？</value>
+  </data>
+  <data name="DeletionCannotBeUndone" xml:space="preserve">
+    <value>此操作会永久删除所列内容</value>
+  </data>
+  <data name="DeletePresetAdvice" xml:space="preserve">
+    <value>删除后, 这份预设保存的启用名单将永久移除。</value>
+  </data>
+  <data name="DeletedPreset" xml:space="preserve">
+    <value>已删除预设「{0}」</value>
+  </data>
+  <data name="DeletedPreviewImage" xml:space="preserve">
+    <value>已删除预览图 {0}</value>
+  </data>
+  <data name="Disable" xml:space="preserve">
+    <value>禁用</value>
+  </data>
+  <data name="PlanDisableItem" xml:space="preserve">
+    <value>禁用  {0}</value>
+  </data>
+  <data name="DisabledBecauseNotInPreset" xml:space="preserve">
+    <value>未列入当前预设, 切换时禁用</value>
+  </data>
+  <data name="DisabledAutomaticallyWhenSwitchingModsForTheSame" xml:space="preserve">
+    <value>同一对象切换时连带禁用</value>
+  </data>
+  <data name="DoubleClickToToggleModsIsDisabled" xml:space="preserve">
+    <value>已关闭双击启停</value>
+  </data>
+  <data name="DoubleClickToToggleModsIsEnabled" xml:space="preserve">
+    <value>已开启双击启停</value>
+  </data>
+  <data name="DoubleClickToggleSetting" xml:space="preserve">
+    <value>双击启停模组</value>
+  </data>
+  <data name="DragToResizeTheListAndDetails" xml:space="preserve">
+    <value>拖动调整</value>
+  </data>
+  <data name="DragToResizeTheSidebarAndList" xml:space="preserve">
+    <value>拖动调整</value>
+  </data>
+  <data name="PreviewDropOrPasteHint" xml:space="preserve">
+    <value>拖入图片或者Ctrl+V</value>
+  </data>
+  <data name="DropArchivesOrModFoldersHereOrSelect" xml:space="preserve">
+    <value>将压缩包或 Mod 文件夹拖到这里, 也可以批量选择压缩包</value>
+  </data>
+  <data name="DuplicateFolders" xml:space="preserve">
+    <value>有同名目录</value>
+  </data>
+  <data name="EditImportedModInfo" xml:space="preserve">
+    <value>设置导入的 Mod 信息</value>
+  </data>
+  <data name="EditInfo" xml:space="preserve">
+    <value>更改信息</value>
+  </data>
+  <data name="EditModInfo" xml:space="preserve">
+    <value>更改 Mod 信息</value>
+  </data>
+  <data name="Enable" xml:space="preserve">
+    <value>启用</value>
+  </data>
+  <data name="PlanEnableItem" xml:space="preserve">
+    <value>启用  {0}</value>
+  </data>
+  <data name="EnabledItemsAndMissingReferencesInThePreset" xml:space="preserve">
+    <value>预设中的启用项与缺失引用</value>
+  </data>
+  <data name="EnterAPresetName" xml:space="preserve">
+    <value>请输入预设名称</value>
+  </data>
+  <data name="EnterAPresetNameBetweenAndCharacters" xml:space="preserve">
+    <value>请输入 1–80 个字符作为预设名称</value>
+  </data>
+  <data name="ExactMatch" xml:space="preserve">
+    <value>{0} · 精确匹配</value>
+  </data>
+  <data name="ExistingArchivesStayInTheirOriginalFolderWhen" xml:space="preserve">
+    <value>切换位置后, 旧归档包会留在原目录</value>
+  </data>
+  <data name="ExitMultiSelect" xml:space="preserve">
+    <value>退出多选</value>
+  </data>
+  <data name="PreviewImportPartialFailure" xml:space="preserve">
+    <value>{0} 失败 {1} 项</value>
+  </data>
+  <data name="HistoryResultFailed" xml:space="preserve">
+    <value>失败</value>
+  </data>
+  <data name="FavoriteMods" xml:space="preserve">
+    <value>收藏模组</value>
+  </data>
+  <data name="FavoriteObjects" xml:space="preserve">
+    <value>收藏对象</value>
+  </data>
+  <data name="Favorites" xml:space="preserve">
+    <value>收藏</value>
+  </data>
+  <data name="FileLocationLabel" xml:space="preserve">
+    <value>文件位置：</value>
+  </data>
+  <data name="FileSizeLabel" xml:space="preserve">
+    <value>文件大小：</value>
+  </data>
+  <data name="FilterByAction" xml:space="preserve">
+    <value>按动作筛选</value>
+  </data>
+  <data name="FilterByResult" xml:space="preserve">
+    <value>按结果筛选</value>
+  </data>
+  <data name="FilterByStatus" xml:space="preserve">
+    <value>状态筛选</value>
+  </data>
+  <data name="FilterObjects" xml:space="preserve">
+    <value>筛选对象</value>
+  </data>
+  <data name="Filters" xml:space="preserve">
+    <value>筛选</value>
+  </data>
+  <data name="FoldersAndReferencesVerified" xml:space="preserve">
+    <value>已核对目录和引用</value>
+  </data>
+  <data name="FollowsTheWorkspace" xml:space="preserve">
+    <value>随工作区变化</value>
+  </data>
+  <data name="HasAnInterruptedArchiveOrRestoreOperationRefresh" xml:space="preserve">
+    <value>「{0}」有中断的归档或恢复操作。请刷新工作区以重试恢复</value>
+  </data>
+  <data name="HashCheckFailed" xml:space="preserve">
+    <value>无法校验</value>
+  </data>
+  <data name="HashMatchLabel" xml:space="preserve">
+    <value>哈希匹配：</value>
+  </data>
+  <data name="HashSuggestions" xml:space="preserve">
+    <value>Hash 归属建议</value>
+  </data>
+  <data name="HistoryFailedAndSkippedCounts" xml:space="preserve">
+    <value>失败 {0} · 跳过 {1}</value>
+  </data>
+  <data name="HistorySucceededCount" xml:space="preserve">
+    <value>成功 {0} · </value>
+  </data>
+  <data name="HistoryTasks" xml:space="preserve">
+    <value>历史任务</value>
+  </data>
+  <data name="Import" xml:space="preserve">
+    <value>导入</value>
+  </data>
+  <data name="ImportArchives" xml:space="preserve">
+    <value>导入压缩包</value>
+  </data>
+  <data name="ImportDirectlyToUnclassified" xml:space="preserve">
+    <value>直接导入</value>
+  </data>
+  <data name="ImportFailedFor" xml:space="preserve">
+    <value>导入失败  {0}：{1}</value>
+  </data>
+  <data name="ImportMods" xml:space="preserve">
+    <value>导入</value>
+  </data>
+  <data name="ImportMultipleArchives" xml:space="preserve">
+    <value>批量导入压缩包</value>
+  </data>
+  <data name="ImportResults" xml:space="preserve">
+    <value>导入结果</value>
+  </data>
+  <data name="Imported" xml:space="preserve">
+    <value>已导入</value>
+  </data>
+  <data name="ImportedAsDisabledAndClassifiedAs" xml:space="preserve">
+    <value>已导入, 未启用, 分类为{0}</value>
+  </data>
+  <data name="ImportedAsDisabledAndLeftInUnclassified" xml:space="preserve">
+    <value>已导入, 未启用, 保留在待分类</value>
+  </data>
+  <data name="ImportedAsDisabledClassificationCouldNotBeSaved" xml:space="preserve">
+    <value>已导入, 未启用, 分类保存未完成</value>
+  </data>
+  <data name="ImportedButCouldNotSaveItsInformation" xml:space="preserve">
+    <value>已导入, 信息保存未完成  {0}：{1}</value>
+  </data>
+  <data name="ImportedPreviewImageSFor" xml:space="preserve">
+    <value>已为「{0}」导入 {1} 张预览图</value>
+  </data>
+  <data name="ImportedUnclassifiedFailed" xml:space="preserve">
+    <value>已导入 {0} 项, 待分类 {1} 项, 导入失败 {2} 项</value>
+  </data>
+  <data name="Importing" xml:space="preserve">
+    <value>正在导入 {0}/{1}  {2}</value>
+  </data>
+  <data name="FileActionProgress" xml:space="preserve">
+    <value>正在{0} {1}/{2}  {3}</value>
+  </data>
+  <data name="IndividualOperationResults" xml:space="preserve">
+    <value>操作的逐项结果</value>
+  </data>
+  <data name="InterfaceLanguage" xml:space="preserve">
+    <value>显示语言</value>
+  </data>
+  <data name="InterfaceLanguageUpdated" xml:space="preserve">
+    <value>已切换语言</value>
+  </data>
+  <data name="LanguageChinese" xml:space="preserve">
+    <value>简体中文</value>
+  </data>
+  <data name="LanguageEnglish" xml:space="preserve">
+    <value>English</value>
+  </data>
+  <data name="LanguageSystem" xml:space="preserve">
+    <value>跟随系统</value>
+  </data>
+  <data name="InvalidFileOperationRecord" xml:space="preserve">
+    <value>文件操作日志无效: {0}</value>
+  </data>
+  <data name="Invert" xml:space="preserve">
+    <value>反选</value>
+  </data>
+  <data name="InvertSelectionInTheCurrentList" xml:space="preserve">
+    <value>反选当前列表</value>
+  </data>
+  <data name="ItemResults" xml:space="preserve">
+    <value>逐项结果</value>
+  </data>
+  <data name="ItemResultsFormat" xml:space="preserve">
+    <value>逐项结果 · {0} 项</value>
+  </data>
+  <data name="LabelAndValue" xml:space="preserve">
+    <value>{0}: {1}</value>
+  </data>
+  <data name="LettersAndNumbersAreKeptOtherCharactersBecome" xml:space="preserve">
+    <value>使用下划线替换非法字符</value>
+  </data>
+  <data name="ListSeparator" xml:space="preserve">
+    <value>、</value>
+  </data>
+  <data name="LoadingOperationHistory" xml:space="preserve">
+    <value>正在读取操作历史…</value>
+  </data>
+  <data name="LoadingPreview" xml:space="preserve">
+    <value>正在读取预览…</value>
+  </data>
+  <data name="LocateArchive" xml:space="preserve">
+    <value>定位归档包</value>
+  </data>
+  <data name="LocateWorkspaceCopy" xml:space="preserve">
+    <value>定位模组副本</value>
+  </data>
+  <data name="LooseFilesAtTheTopLevel" xml:space="preserve">
+    <value> 顶层另有 {0} 个散装文件</value>
+  </data>
+  <data name="MainCategories" xml:space="preserve">
+    <value>主分类</value>
+  </data>
+  <data name="MatchedObjects" xml:space="preserve">
+    <value>命中对象</value>
+  </data>
+  <data name="MergedModLabel" xml:space="preserve">
+    <value>整合模组:</value>
+  </data>
+  <data name="Missing" xml:space="preserve">
+    <value>找不到 · {0}</value>
+  </data>
+  <data name="MissingLabel" xml:space="preserve">
+    <value>找不到</value>
+  </data>
+  <data name="ModActions" xml:space="preserve">
+    <value>模组操作</value>
+  </data>
+  <data name="ModAndEntryCount" xml:space="preserve">
+    <value>{0} 个模组 · {1} 条</value>
+  </data>
+  <data name="ModCount" xml:space="preserve">
+    <value>{0} 个模组</value>
+  </data>
+  <data name="ModDescription" xml:space="preserve">
+    <value>模组描述</value>
+  </data>
+  <data name="ModInfo" xml:space="preserve">
+    <value>Mod 信息</value>
+  </data>
+  <data name="ModInformationEditCanceled" xml:space="preserve">
+    <value>取消更改模组信息</value>
+  </data>
+  <data name="ModInformationNotSaved" xml:space="preserve">
+    <value> {0} 项信息保存未完成</value>
+  </data>
+  <data name="ModInformationSaved" xml:space="preserve">
+    <value>已保存模组信息 {0}</value>
+  </data>
+  <data name="ModLibrary" xml:space="preserve">
+    <value>模组库</value>
+  </data>
+  <data name="ModLibraryRefreshed" xml:space="preserve">
+    <value>已刷新模组库</value>
+  </data>
+  <data name="ModLibraryUpdatedExternally" xml:space="preserve">
+    <value>模组库已同步外部变更</value>
+  </data>
+  <data name="ModPreview" xml:space="preserve">
+    <value>Mod 预览图</value>
+  </data>
+  <data name="ModsMustBeARegularFolder" xml:space="preserve">
+    <value>Mods 必须是普通目录</value>
+  </data>
+  <data name="MoreThanOneArchiveHasTheSameName" xml:space="preserve">
+    <value>选中了多个同名归档, 请只选一个</value>
+  </data>
+  <data name="MultiSelect" xml:space="preserve">
+    <value>批量操作</value>
+  </data>
+  <data name="MultipleArchivesHaveTheSameModNameResolve" xml:space="preserve">
+    <value>归档库存在多个同名归档，请先整理</value>
+  </data>
+  <data name="MultipleFoldersHaveTheSameName" xml:space="preserve">
+    <value>有多个同名目录</value>
+  </data>
+  <data name="MultipleModsForTheSameObjectWereSelected" xml:space="preserve">
+    <value>同一对象选中了多个待启用 Mod</value>
+  </data>
+  <data name="NewPreset" xml:space="preserve">
+    <value>新建预设</value>
+  </data>
+  <data name="NextPreview" xml:space="preserve">
+    <value>下一张预览</value>
+  </data>
+  <data name="No" xml:space="preserve">
+    <value>否</value>
+  </data>
+  <data name="NoDescription" xml:space="preserve">
+    <value>未填写描述</value>
+  </data>
+  <data name="NoFavoriteModsYet" xml:space="preserve">
+    <value>还没有收藏的 Mod</value>
+  </data>
+  <data name="NoFavoriteObjectsYet" xml:space="preserve">
+    <value>还没有收藏的对象</value>
+  </data>
+  <data name="NoINIFilesWereFoundInTheArchive" xml:space="preserve">
+    <value>压缩包中没有发现 INI 文件</value>
+  </data>
+  <data name="NoINIFilesWereFoundInTheFolder" xml:space="preserve">
+    <value>文件夹中没有发现 INI 文件</value>
+  </data>
+  <data name="NoKnownCharacterOutfitOrWeaponAnchorMatched" xml:space="preserve">
+    <value>未命中已知角色、衣装或武器的锚点</value>
+  </data>
+  <data name="NoMatch" xml:space="preserve">
+    <value>未命中</value>
+  </data>
+  <data name="NoMatchingCategoriesOrObjects" xml:space="preserve">
+    <value>没有匹配的分类或对象</value>
+  </data>
+  <data name="NoMatchingCharactersOutfitsOrWeapons" xml:space="preserve">
+    <value>没有匹配的角色、衣装或武器</value>
+  </data>
+  <data name="NoMatchingMods" xml:space="preserve">
+    <value>没有符合条件的 Mod</value>
+  </data>
+  <data name="NoMatchingModsToAdd" xml:space="preserve">
+    <value>没有可添加的匹配项</value>
+  </data>
+  <data name="NoMatchingObjects" xml:space="preserve">
+    <value>没有符合条件的对象</value>
+  </data>
+  <data name="NoMatchingRecords" xml:space="preserve">
+    <value>没有符合条件的记录</value>
+  </data>
+  <data name="NoModINIFilesWereFoundToRestore" xml:space="preserve">
+    <value>没有发现可用于恢复的 INI 文件</value>
+  </data>
+  <data name="NoModSelected" xml:space="preserve">
+    <value>未选择 Mod</value>
+  </data>
+  <data name="NoModsForYet" xml:space="preserve">
+    <value>「{0}」还没有 Mod</value>
+  </data>
+  <data name="NoModsInThisWorkspaceYet" xml:space="preserve">
+    <value>这个工作区还没有 Mod</value>
+  </data>
+  <data name="NoPresetsYet" xml:space="preserve">
+    <value>暂无预设</value>
+  </data>
+  <data name="NoUniqueAnchorForWasFound" xml:space="preserve">
+    <value>未找到「{0}」的专属锚点。</value>
+  </data>
+  <data name="NoWorkspaceSelected" xml:space="preserve">
+    <value>尚未选择工作区</value>
+  </data>
+  <data name="Object" xml:space="preserve">
+    <value>对象</value>
+  </data>
+  <data name="ObjectCardAccessibleLabel" xml:space="preserve">
+    <value>{0} {1}，{2} {3} {4}</value>
+  </data>
+  <data name="ObjectCount" xml:space="preserve">
+    <value>{0} 个对象</value>
+  </data>
+  <data name="ObjectFavorite" xml:space="preserve">
+    <value>对象收藏</value>
+  </data>
+  <data name="ObjectStateApplied" xml:space="preserve">
+    <value>已应用</value>
+  </data>
+  <data name="ObjectStateNoMods" xml:space="preserve">
+    <value>无模组</value>
+  </data>
+  <data name="ObjectStateNotApplied" xml:space="preserve">
+    <value>未应用</value>
+  </data>
+  <data name="OnlyOneModCanBeEnabledFor" xml:space="preserve">
+    <value>{0} 只能启用一个 Mod: {1}</value>
+  </data>
+  <data name="OpenArchiveFolder" xml:space="preserve">
+    <value>打开归档目录</value>
+  </data>
+  <data name="OperationStatusReady" xml:space="preserve">
+    <value>就绪</value>
+  </data>
+  <data name="OpenInFileExplorer" xml:space="preserve">
+    <value>在文件资源管理器中打开</value>
+  </data>
+  <data name="OpenLocation" xml:space="preserve">
+    <value>打开位置</value>
+  </data>
+  <data name="OpenModLocation" xml:space="preserve">
+    <value>打开 Mod 位置</value>
+  </data>
+  <data name="OpenYourModLibrary" xml:space="preserve">
+    <value>打开你的模组库</value>
+  </data>
+  <data name="OperationHistory" xml:space="preserve">
+    <value>操作历史</value>
+  </data>
+  <data name="OperationHistoryFavorite" xml:space="preserve">
+    <value>收藏</value>
+  </data>
+  <data name="OtherMatchedObjects" xml:space="preserve">
+    <value>其他命中对象</value>
+  </data>
+  <data name="OutfitSubtitle" xml:space="preserve">
+    <value>衣装 · {0}</value>
+  </data>
+  <data name="PastePreviewImage" xml:space="preserve">
+    <value>粘贴预览图</value>
+  </data>
+  <data name="PasteScreenshotCtrlV" xml:space="preserve">
+    <value>粘贴截图</value>
+  </data>
+  <data name="PastedFromTheClipboard" xml:space="preserve">
+    <value>从剪贴板粘贴</value>
+  </data>
+  <data name="DeletePreviewImageFormat" xml:space="preserve">
+    <value>删除预览图「{0}」？</value>
+  </data>
+  <data name="Preset" xml:space="preserve">
+    <value>预设</value>
+  </data>
+  <data name="PresetChangeResults" xml:space="preserve">
+    <value>预设切换结果</value>
+  </data>
+  <data name="PresetClosed" xml:space="preserve">
+    <value>已关闭预设</value>
+  </data>
+  <data name="PresetCopySuffix" xml:space="preserve">
+    <value> 副本</value>
+  </data>
+  <data name="PresetName" xml:space="preserve">
+    <value>预设名称</value>
+  </data>
+  <data name="PresetNoLongerExists" xml:space="preserve">
+    <value>预设「{0}」已不存在。</value>
+  </data>
+  <data name="PresetNumberedCopySuffix" xml:space="preserve">
+    <value> 副本 {0}</value>
+  </data>
+  <data name="PresetsMenu" xml:space="preserve">
+    <value>预设 ▾</value>
+  </data>
+  <data name="PreviewAvailableAfterRestoringTheMod" xml:space="preserve">
+    <value>恢复后可查看预览。</value>
+  </data>
+  <data name="PreviewImportResults" xml:space="preserve">
+    <value>导入预览图结果</value>
+  </data>
+  <data name="PreviousObjectAssignment" xml:space="preserve">
+    <value>{0}
+已有对象备注: {1}</value>
+  </data>
+  <data name="PreviousPreview" xml:space="preserve">
+    <value>上一张预览</value>
+  </data>
+  <data name="RandomValue" xml:space="preserve">
+    <value>Xxx</value>
+  </data>
+  <data name="ReadOnlySuffix" xml:space="preserve">
+    <value> · 仅查看</value>
+  </data>
+  <data name="RecoverInterruptedOperation" xml:space="preserve">
+    <value>恢复中断操作</value>
+  </data>
+  <data name="RecoverTheInterruptedOperationBeforeEditingThePreset" xml:space="preserve">
+    <value>请先恢复中断操作, 再编辑预设</value>
+  </data>
+  <data name="RecoverTheLastInterruptedSwitchFirst" xml:space="preserve">
+    <value>请先恢复上一次中断的切换操作</value>
+  </data>
+  <data name="Refresh" xml:space="preserve">
+    <value>刷新</value>
+  </data>
+  <data name="RefreshWorkspace" xml:space="preserve">
+    <value>刷新工作区</value>
+  </data>
+  <data name="Remove" xml:space="preserve">
+    <value>移除</value>
+  </data>
+  <data name="RemoveFromFavorites" xml:space="preserve">
+    <value>取消收藏</value>
+  </data>
+  <data name="RemoveFromSelection" xml:space="preserve">
+    <value>从本次多选移除</value>
+  </data>
+  <data name="RemovedFromFavorites" xml:space="preserve">
+    <value>已取消收藏「{0}」</value>
+  </data>
+  <data name="RemovedObjectFromFavorites" xml:space="preserve">
+    <value>已取消收藏对象「{0}」</value>
+  </data>
+  <data name="RemovedTheStagingFolderFromTheInterruptedOperation" xml:space="preserve">
+    <value>已清理中断恢复的暂存目录</value>
+  </data>
+  <data name="RenameAndClassify" xml:space="preserve">
+    <value>改名与分类</value>
+  </data>
+  <data name="RenameFailedTheRenameStillNeedsRecovery" xml:space="preserve">
+    <value>改名失败: {0}
+本次改名仍待恢复: {1}</value>
+  </data>
+  <data name="RenameMatchingArchivesToo" xml:space="preserve">
+    <value>同步更改归档包</value>
+  </data>
+  <data name="RenameTheArchiveToAValidModName" xml:space="preserve">
+    <value>请先将压缩包修改为可用的模组名称</value>
+  </data>
+  <data name="RenamedMatchingArchives" xml:space="preserve">
+    <value>已同步改名 {0} 个归档包</value>
+  </data>
+  <data name="Replace" xml:space="preserve">
+    <value>{0}  →  替换 {1}</value>
+  </data>
+  <data name="ReplacedTheMatchingArchive" xml:space="preserve">
+    <value>已替换同名归档</value>
+  </data>
+  <data name="Reset" xml:space="preserve">
+    <value>重置</value>
+  </data>
+  <data name="ResetLayout" xml:space="preserve">
+    <value>重置布局</value>
+  </data>
+  <data name="ResetTheWindowAndColumnWidths" xml:space="preserve">
+    <value>已恢复默认窗口和栏宽</value>
+  </data>
+  <data name="ResetTheWindowAndColumnWidthsFormat" xml:space="preserve">
+    <value>已恢复默认窗口和栏宽. {0}</value>
+  </data>
+  <data name="ResizeListAndDetails" xml:space="preserve">
+    <value>调整列表和详情宽度</value>
+  </data>
+  <data name="ResizeSidebarAndList" xml:space="preserve">
+    <value>调整侧栏和列表宽度</value>
+  </data>
+  <data name="Restore" xml:space="preserve">
+    <value>恢复</value>
+  </data>
+  <data name="RestoreArchive" xml:space="preserve">
+    <value>恢复归档</value>
+  </data>
+  <data name="RestoreModSToTheWorkspaceAsDisabled" xml:space="preserve">
+    <value>将恢复 {0} 个 模组到工作区, 保持未启用并保留归档包。</value>
+  </data>
+  <data name="RestoreTheMainWindowSSizePositionAnd" xml:space="preserve">
+    <value>恢复主窗口大小、位置和三栏宽度</value>
+  </data>
+  <data name="RestoreToWorkspace" xml:space="preserve">
+    <value>恢复到工作区</value>
+  </data>
+  <data name="RestoredAsDisabledTheArchiveWasKept" xml:space="preserve">
+    <value>已恢复「{0}」, 状态为未启用. 归档包已保留</value>
+  </data>
+  <data name="Results" xml:space="preserve">
+    <value>{0}结果</value>
+  </data>
+  <data name="Revert" xml:space="preserve">
+    <value>还原  {0}</value>
+  </data>
+  <data name="RolledBackTheInterruptedArchiveOperation" xml:space="preserve">
+    <value>已回退中断的归档</value>
+  </data>
+  <data name="SaveACopy" xml:space="preserve">
+    <value>另存副本</value>
+  </data>
+  <data name="SaveChanges" xml:space="preserve">
+    <value>保存修改</value>
+  </data>
+  <data name="SaveCurrentStateAsNewPreset" xml:space="preserve">
+    <value>保存当前状态</value>
+  </data>
+  <data name="SaveInfo" xml:space="preserve">
+    <value>保存信息</value>
+  </data>
+  <data name="SavePreset" xml:space="preserve">
+    <value>保存预设</value>
+  </data>
+  <data name="SavedAScreenshotFor" xml:space="preserve">
+    <value>已为「{0}」保存截图：{1}</value>
+  </data>
+  <data name="PresetSavedSummary" xml:space="preserve">
+    <value>已保存预设「{0}」, 包含 {1} 个启用项</value>
+  </data>
+  <data name="SavedPresets" xml:space="preserve">
+    <value>已保存的预设</value>
+  </data>
+  <data name="ScrollToZoomThenDragToPan" xml:space="preserve">
+    <value>滚轮缩放，放大后可拖动图片</value>
+  </data>
+  <data name="SearchAndAddMods" xml:space="preserve">
+    <value>搜索并添加模组</value>
+  </data>
+  <data name="SearchByUniqueNameCharacterOrWeapon" xml:space="preserve">
+    <value>搜索唯一名称、角色或武器名</value>
+  </data>
+  <data name="SearchCharactersOutfitsWeaponsOrCategories" xml:space="preserve">
+    <value>搜索角色、衣装、武器或类别</value>
+  </data>
+  <data name="SearchModNamesFormerNamesOrPresetNames" xml:space="preserve">
+    <value>搜索模组名称、曾用名或预设名称</value>
+  </data>
+  <data name="SearchModsOrObjects" xml:space="preserve">
+    <value>搜索模组或对象</value>
+  </data>
+  <data name="SelectACategoryAndObject" xml:space="preserve">
+    <value>请选择分类和对象。</value>
+  </data>
+  <data name="SelectAModToSeeItsPreview" xml:space="preserve">
+    <value>选择一个模组查看预览</value>
+  </data>
+  <data name="SelectAModToSeeItsPreviewLabel" xml:space="preserve">
+    <value>选择一个模组查看预览</value>
+  </data>
+  <data name="SelectASuggestionToFillInTheCategory" xml:space="preserve">
+    <value>点击建议可填入分类和对象</value>
+  </data>
+  <data name="SelectAll" xml:space="preserve">
+    <value>全选</value>
+  </data>
+  <data name="SelectAllInTheCurrentList" xml:space="preserve">
+    <value>全选当前列表</value>
+  </data>
+  <data name="SelectModsFromTheListYouCanContinue" xml:space="preserve">
+    <value>从列表选择模组，可跨分类选择</value>
+  </data>
+  <data name="SelectMultipleModsAcrossCategories" xml:space="preserve">
+    <value>可跨分类选择</value>
+  </data>
+  <data name="SelectOneOrMoreModArchives" xml:space="preserve">
+    <value>选择一个或多个模组压缩包</value>
+  </data>
+  <data name="SelectedCount" xml:space="preserve">
+    <value>已选 {0} 项</value>
+  </data>
+  <data name="SelectedCountZero" xml:space="preserve">
+    <value>已选 0 项</value>
+  </data>
+  <data name="SelectedItems" xml:space="preserve">
+    <value>已选清单</value>
+  </data>
+  <data name="SelectedModPreview" xml:space="preserve">
+    <value>所选 Mod 的预览图</value>
+  </data>
+  <data name="SelectedMods" xml:space="preserve">
+    <value>已选 Mod</value>
+  </data>
+  <data name="Settings" xml:space="preserve">
+    <value>设置</value>
+  </data>
+  <data name="SevenZipFailed" xml:space="preserve">
+    <value>7-Zip 处理失败 {0}. {1}</value>
+  </data>
+  <data name="SevenZipUnavailable" xml:space="preserve">
+    <value>无法启动 7-Zip。请检查程序的 tools\7zip 目录和系统环境</value>
+  </data>
+  <data name="SharedAnchorCandidates" xml:space="preserve">
+    <value>共享锚点候选：{0}</value>
+  </data>
+  <data name="SharedCandidates" xml:space="preserve">
+    <value>{0}（共享候选）</value>
+  </data>
+  <data name="SharedHash" xml:space="preserve">
+    <value>{0} · 共享 Hash</value>
+  </data>
+  <data name="ShowingOfTasks" xml:space="preserve">
+    <value>显示 {0} / {1} 条任务</value>
+  </data>
+  <data name="Skip" xml:space="preserve">
+    <value>跳过  {0}</value>
+  </data>
+  <data name="SkipLabel" xml:space="preserve">
+    <value>跳过</value>
+  </data>
+  <data name="SkipRemaining" xml:space="preserve">
+    <value>全部跳过</value>
+  </data>
+  <data name="Skipped" xml:space="preserve">
+    <value> 跳过 {0} 项。</value>
+  </data>
+  <data name="SkippedInvalidRecords" xml:space="preserve">
+    <value> 有 {0} 条损坏的记录已跳过</value>
+  </data>
+  <data name="SomeFoldersOrINIFilesCouldNotBe" xml:space="preserve">
+    <value>部分目录或 INI 无法读取, 结果可能不完整</value>
+  </data>
+  <data name="SomeINIFilesCouldNotBeReadReview" xml:space="preserve">
+    <value>部分 INI 无法读取, 请核对建议</value>
+  </data>
+  <data name="SomeObjectsHaveMoreThanOneEnabledMod" xml:space="preserve">
+    <value> 有 {0} 个角色、衣装或武器条目存在多项启用</value>
+  </data>
+  <data name="SomeOperationHistoryCouldNotBeSaved" xml:space="preserve">
+    <value>部分操作历史未能保存. {0}</value>
+  </data>
+  <data name="StatusDetails" xml:space="preserve">
+    <value>详情</value>
+  </data>
+  <data name="StatusArchived" xml:space="preserve">
+    <value>已归档</value>
+  </data>
+  <data name="StatusDisabled" xml:space="preserve">
+    <value>未启用</value>
+  </data>
+  <data name="StatusEnabled" xml:space="preserve">
+    <value>已启用</value>
+  </data>
+  <data name="StatusReadOnly" xml:space="preserve">
+    <value>仅查看</value>
+  </data>
+  <data name="StillNeedsRecovery" xml:space="preserve">
+    <value>「{0}」仍待恢复。{1}</value>
+  </data>
+  <data name="Success" xml:space="preserve">
+    <value>成功</value>
+  </data>
+  <data name="Switch" xml:space="preserve">
+    <value>切换</value>
+  </data>
+  <data name="SwitchBlocked" xml:space="preserve">
+    <value>切换被阻止</value>
+  </data>
+  <data name="SwitchOrManagePresets" xml:space="preserve">
+    <value>切换或管理预设</value>
+  </data>
+  <data name="TemporaryCopy" xml:space="preserve">
+    <value>临时副本</value>
+  </data>
+  <data name="TheAnchorMatches" xml:space="preserve">
+    <value>锚点与「{0}」一致</value>
+  </data>
+  <data name="TheArchiveContainsLinksOrSpecialFiles" xml:space="preserve">
+    <value>压缩包包含链接或特殊文件</value>
+  </data>
+  <data name="TheArchiveContainsLinksSpecialFilesOrEncrypted" xml:space="preserve">
+    <value>压缩包包含链接、特殊文件或加密条目</value>
+  </data>
+  <data name="TheArchiveContainsUnsafeOrDuplicatePaths" xml:space="preserve">
+    <value>压缩包包含不安全或重复的路径</value>
+  </data>
+  <data name="TheArchiveDestinationIsOccupied" xml:space="preserve">
+    <value>归档目标已被占用：{0}</value>
+  </data>
+  <data name="TheArchiveExceedsTheExtractionLimit" xml:space="preserve">
+    <value>压缩包超过原型的展开限制</value>
+  </data>
+  <data name="TheArchiveFileHasChangedRefreshTheArchive" xml:space="preserve">
+    <value>归档文件已变化, 请刷新归档列表后重试</value>
+  </data>
+  <data name="TheArchiveFolderIsUnavailableItWillBe" xml:space="preserve">
+    <value>归档目录暂不可用，首次归档时会创建所需目录</value>
+  </data>
+  <data name="TheArchiveIsEmpty" xml:space="preserve">
+    <value>压缩包为空</value>
+  </data>
+  <data name="TheArchiveLocationIsUnavailable" xml:space="preserve">
+    <value>归档位置暂不可用</value>
+  </data>
+  <data name="TheArchiveLocationMustBeARegularFolder" xml:space="preserve">
+    <value>归档位置必须使用普通目录</value>
+  </data>
+  <data name="TheArchiveLocationMustBeOutsideTheMods" xml:space="preserve">
+    <value>归档位置必须在 Mods 目录之外</value>
+  </data>
+  <data name="TheArchiveMustBeARegularFile" xml:space="preserve">
+    <value>归档必须是普通文件: {0}</value>
+  </data>
+  <data name="TheArchiveWasPermanentlyDeleted" xml:space="preserve">
+    <value>归档包已永久删除</value>
+  </data>
+  <data name="TheClipboardDoesNotContainAnImage" xml:space="preserve">
+    <value>剪贴板中没有图片</value>
+  </data>
+  <data name="TheCurrentFolderOrLoadingRulesDoNot" xml:space="preserve">
+    <value>当前目录或加载规则无法进行归档</value>
+  </data>
+  <data name="TheCurrentLoadingRulesAllowBrowsingOnly" xml:space="preserve">
+    <value> 当前加载规则仅支持浏览</value>
+  </data>
+  <data name="TheCurrentLoadingRulesCannotKeepImportedFolders" xml:space="preserve">
+    <value>当前加载规则无法保证导入的目录保持禁用。</value>
+  </data>
+  <data name="TheCurrentModStatesAlreadyMatchThePreset" xml:space="preserve">
+    <value>当前启停状态已符合预设</value>
+  </data>
+  <data name="TheCurrentPreviewImageCouldNotBeFound" xml:space="preserve">
+    <value>找不到当前预览图，请刷新后重试</value>
+  </data>
+  <data name="TheCurrentRulesDoNotSupportSwitching" xml:space="preserve">
+    <value>{0}: 当前规则不支持切换</value>
+  </data>
+  <data name="TheCustomArchiveLocationMustBeAnAbsolute" xml:space="preserve">
+    <value>自定义归档位置必须是绝对路径。</value>
+  </data>
+  <data name="TheDestinationFolderIsOccupied" xml:space="preserve">
+    <value>{0}: 目标目录已被占用（{1}）</value>
+  </data>
+  <data name="TheDestinationNameIsAlreadyInUse" xml:space="preserve">
+    <value>目标名称已被占用: {0}</value>
+  </data>
+  <data name="TheEntireSwitchWasBlocked" xml:space="preserve">
+    <value>整次切换被阻止</value>
+  </data>
+  <data name="TheFileDiffersFromTheOperationRecordAnd" xml:space="preserve">
+    <value>文件与归档操作记录不一致, 已保留现场: {0}</value>
+  </data>
+  <data name="TheFileIsNotARecognizedZIPZ" xml:space="preserve">
+    <value>文件内容无法识别为压缩包</value>
+  </data>
+  <data name="TheFolderNameWasKept" xml:space="preserve">
+    <value>目录名保持原状</value>
+  </data>
+  <data name="TheFollowingArchiveSWillBeDeleted" xml:space="preserve">
+    <value>删除以下 {0} 个归档包？</value>
+  </data>
+  <data name="TheImportDirectoryContainsLinks" xml:space="preserve">
+    <value>导入目录包含链接</value>
+  </data>
+  <data name="TheImportFolderAndItsParentFoldersMust" xml:space="preserve">
+    <value>导入文件夹及其上级目录不能是链接</value>
+  </data>
+  <data name="TheImportFolderContainsALinkOrAn" xml:space="preserve">
+    <value>导入文件夹包含链接或不支持的文件名: {0}</value>
+  </data>
+  <data name="TheImportFolderContainsLinks" xml:space="preserve">
+    <value>导入文件夹包含链接</value>
+  </data>
+  <data name="TheImportedModFolderNameIsTooLong" xml:space="preserve">
+    <value>导入后的模组名称过长</value>
+  </data>
+  <data name="TheLastInterruptedOperationWasHandled" xml:space="preserve">
+    <value>已处理上一次中断的操作</value>
+  </data>
+  <data name="TheLibraryIsEmpty" xml:space="preserve">
+    <value>未发现模组</value>
+  </data>
+  <data name="TheLoadingRulesChangedDuringImport" xml:space="preserve">
+    <value>导入期间加载规则发生变化</value>
+  </data>
+  <data name="TheLoadingRulesOrModsFolderHaveChanged" xml:space="preserve">
+    <value>加载规则或模组目录已变化，请刷新工作区</value>
+  </data>
+  <data name="TheMatchingArchiveHasChangedConfirmTheOperation" xml:space="preserve">
+    <value>同名归档已变化, 请重新确认</value>
+  </data>
+  <data name="TheMatchingArchiveHasChangedReopenEditMod" xml:space="preserve">
+    <value>同名归档包已变化, 请重新打开管理器后确认</value>
+  </data>
+  <data name="TheMatchingModChangedWhileSavingTryAgain" xml:space="preserve">
+    <value>同名模组在保存期间发生变化，请重试。</value>
+  </data>
+  <data name="TheModContainsLinksResolveTheLinksBefore" xml:space="preserve">
+    <value>模组包含链接，请先整理链接再删除</value>
+  </data>
+  <data name="TheModFolderHasChangedRefreshAndTry" xml:space="preserve">
+    <value>模组目录已变化，请刷新后重试</value>
+  </data>
+  <data name="TheModFolderOrLoadingRulesChangedRefresh" xml:space="preserve">
+    <value>模组目录或加载规则已变化，请刷新后重试</value>
+  </data>
+  <data name="TheModFolderOrStateHasChanged" xml:space="preserve">
+    <value>模组目录或状态已变化: {0}</value>
+  </data>
+  <data name="TheModSFilesChangedDuringArchivingTry" xml:space="preserve">
+    <value>模组在归档期间发生变化, 请重试</value>
+  </data>
+  <data name="TheModSFilesChangedWhileItWas" xml:space="preserve">
+    <value>模组在移出工作区时发生变化</value>
+  </data>
+  <data name="TheModWasRemovedFromTheWorkspaceRemaining" xml:space="preserve">
+    <value>模组已移出工作区, 剩余文件位于 {0}, {1}</value>
+  </data>
+  <data name="TheNewArchivePathIsOccupiedOrUnavailable" xml:space="preserve">
+    <value>归档包改名目标已被占用或不可用: {0}</value>
+  </data>
+  <data name="TheNewFolderNameIsTooLong" xml:space="preserve">
+    <value>新文件夹名称过长</value>
+  </data>
+  <data name="TheOperationStillNeedsRecoveryReopenOrRefresh" xml:space="preserve">
+    <value>{0}
+操作仍待恢复。重新打开或刷新工作区可重试</value>
+  </data>
+  <data name="TheOriginalArchiveNameIsOccupiedTheOld" xml:space="preserve">
+    <value>原归档文件名已被占用，旧归档备份仍已保留</value>
+  </data>
+  <data name="TheOriginalFolderWasReplacedByAnotherFolder" xml:space="preserve">
+    <value>原目录已被其他文件夹替换</value>
+  </data>
+  <data name="ThePresetChangedWhileYouWereEditingIt" xml:space="preserve">
+    <value>预设在编辑期间已变化, 请关闭并重新打开</value>
+  </data>
+  <data name="ThePresetContainsDuplicateNames" xml:space="preserve">
+    <value>{0}：预设含重复名称</value>
+  </data>
+  <data name="PresetEnabledCount" xml:space="preserve">
+    <value>预设包含 {0} 个启用项。</value>
+  </data>
+  <data name="ThePresetFolderContainsDuplicatePresetNamesResolve" xml:space="preserve">
+    <value>存在同名预设, 请先整理文件</value>
+  </data>
+  <data name="ThePreviewFolderMustBeARegularFolder" xml:space="preserve">
+    <value>预览目录必须是 Mod 内的普通文件夹。</value>
+  </data>
+  <data name="ThePreviewImageChangedRefreshAndTryAgain" xml:space="preserve">
+    <value>预览图已变化，请刷新后重试</value>
+  </data>
+  <data name="ThePreviewImageMustBeARegularFile" xml:space="preserve">
+    <value>预览图必须是普通文件</value>
+  </data>
+  <data name="TheRecoveryRecordContainsAnInvalidArchiveName" xml:space="preserve">
+    <value>中断记录中包含无效的归档包名称</value>
+  </data>
+  <data name="TheRecoveryRecordHasChangedTryRecoveryAgain" xml:space="preserve">
+    <value>中断记录刚刚变更, 重新尝试恢复</value>
+  </data>
+  <data name="TheRemainingModsInThisBatchWillStay" xml:space="preserve">
+    <value>本批剩余模组将保留待分类: {0}</value>
+  </data>
+  <data name="TheSourceFolderChangedRefreshAndTryAgain" xml:space="preserve">
+    <value>源目录已变化，请刷新后重试</value>
+  </data>
+  <data name="TheWorkspaceAlreadyHasAModWithThis" xml:space="preserve">
+    <value>工作区已有同名模组</value>
+  </data>
+  <data name="RestoreDuplicateMod" xml:space="preserve">
+    <value>工作区已有同名管理单元，处理后再恢复</value>
+  </data>
+  <data name="TheWorkspaceChangedAfterThePreviewPreviewThe" xml:space="preserve">
+    <value>工作区在预览后发生变化, 重新预览</value>
+  </data>
+  <data name="TheWorkspaceEntryIsReadOnly" xml:space="preserve">
+    <value>工作区条目仅可查看</value>
+  </data>
+  <data name="TheWorkspaceFolderWasPermanentlyDeleted" xml:space="preserve">
+    <value>工作区目录已永久删除</value>
+  </data>
+  <data name="TheWorkspaceRootMustBeARegularFolder" xml:space="preserve">
+    <value>工作区根目录必须是普通目录</value>
+  </data>
+  <data name="TheZEntryListIsIncomplete" xml:space="preserve">
+    <value>7z 条目列表不完整</value>
+  </data>
+  <data name="TheZipOperationTimedOut" xml:space="preserve">
+    <value>7-Zip 操作超时</value>
+  </data>
+  <data name="ThereAreNoFilesToArchive" xml:space="preserve">
+    <value>没有可归档的文件。</value>
+  </data>
+  <data name="BatchIneligibleCount" xml:space="preserve">
+    <value>此操作会跳过 {0} 个不适用项</value>
+  </data>
+  <data name="ThisFolderCannotBeToggled" xml:space="preserve">
+    <value>此目录无法切换</value>
+  </data>
+  <data name="ThisModHasNoNameThatCanBe" xml:space="preserve">
+    <value>这个 Mod 没有可收藏的名称。</value>
+  </data>
+  <data name="ThisModIsReadOnly" xml:space="preserve">
+    <value>当前模组仅可查看</value>
+  </data>
+  <data name="ThisCategoryHasNoValidFolderPrefix" xml:space="preserve">
+    <value>此分类没有有效的文件夹前缀</value>
+  </data>
+  <data name="ThisObjectHasNoValidFolderPrefix" xml:space="preserve">
+    <value>此对象没有有效的文件夹前缀</value>
+  </data>
+  <data name="ThisPresetNameIsAlreadyInUseChoose" xml:space="preserve">
+    <value>已有同名预设</value>
+  </data>
+  <data name="ThisWorkspaceHasNoOperationHistoryYet" xml:space="preserve">
+    <value>这个工作区还没有操作历史</value>
+  </data>
+  <data name="ToEnable" xml:space="preserve">
+    <value>切换时要启用 · {0}</value>
+  </data>
+  <data name="ToggleMods" xml:space="preserve">
+    <value>启停模组</value>
+  </data>
+  <data name="TotalCount" xml:space="preserve">
+    <value>共 {0} 项</value>
+  </data>
+  <data name="TryAnotherCategoryOrAdjustYourSearchAnd" xml:space="preserve">
+    <value>试试其他分类，或调整搜索词和筛选条件</value>
+  </data>
+  <data name="UnableToVerify" xml:space="preserve">
+    <value>无法确认</value>
+  </data>
+  <data name="Unclassified" xml:space="preserve">
+    <value>待分类  {0} → {1}</value>
+  </data>
+  <data name="UnclassifiedClassificationCouldNotBeSavedCheckPresets" xml:space="preserve">
+    <value>待分类  {0} → {1}（当前无法保存分类）</value>
+  </data>
+  <data name="Unreadable" xml:space="preserve">
+    <value>无法读取</value>
+  </data>
+  <data name="UpdatedModInformation" xml:space="preserve">
+    <value>已更改信息: {0}. {1}{2}</value>
+  </data>
+  <data name="UpdatedNamesFromHistory" xml:space="preserve">
+    <value>已根据日志更新 {0} 个名称</value>
+  </data>
+  <data name="UpdatedPresetReferencesUsingOperationHistory" xml:space="preserve">
+    <value>已按操作历史同步预设引用</value>
+  </data>
+  <data name="UpdatedRenamedReferencesInThePreset" xml:space="preserve">
+    <value>已同步预设的 {0} 个改名引用</value>
+  </data>
+  <data name="UpdatedSkipped" xml:space="preserve">
+    <value>已更新 {0} 个 Mod. 跳过 {1} 项</value>
+  </data>
+  <data name="UpdatingWorkspace" xml:space="preserve">
+    <value>正在更新工作区</value>
+  </data>
+  <data name="UseDefaultLocation" xml:space="preserve">
+    <value>使用默认位置</value>
+  </data>
+  <data name="UseTheConfiguredInGameShortcutToReload" xml:space="preserve">
+    <value> 可在游戏中按配置的快捷键重载</value>
+  </data>
+  <data name="UseTheObjectNameAsTheModFolder" xml:space="preserve">
+    <value>用该对象名作为 Mod 文件夹前缀，刷新后即可在这里看到</value>
+  </data>
+  <data name="UsesAFixedPath" xml:space="preserve">
+    <value>使用固定路径</value>
+  </data>
+  <data name="VerifiedThatThePreviousStateWasRestored" xml:space="preserve">
+    <value>已确认恢复到操作前的状态</value>
+  </data>
+  <data name="VerifyArchive" xml:space="preserve">
+    <value>核对归档包  {0} → {1}</value>
+  </data>
+  <data name="VerifyRename" xml:space="preserve">
+    <value>核对改名  {0} → {1}</value>
+  </data>
+  <data name="ViewEdit" xml:space="preserve">
+    <value>编辑</value>
+  </data>
+  <data name="ViewEditPreset" xml:space="preserve">
+    <value>查看 / 编辑预设</value>
+  </data>
+  <data name="ViewOperationHistory" xml:space="preserve">
+    <value>查看日志</value>
+  </data>
+  <data name="ViewUnclassified" xml:space="preserve">
+    <value>查看待分类</value>
+  </data>
+  <data name="WindowLayout" xml:space="preserve">
+    <value>窗口布局</value>
+  </data>
+  <data name="Working" xml:space="preserve">
+    <value>正在处理…</value>
+  </data>
+  <data name="WorkspaceAndArchives" xml:space="preserve">
+    <value>工作区与归档</value>
+  </data>
+  <data name="WorkspaceEntry" xml:space="preserve">
+    <value>工作区条目</value>
+  </data>
+  <data name="WorkspaceModMissing" xml:space="preserve">
+    <value>找不到工作区 Mod</value>
+  </data>
+  <data name="WorkspaceModMissingCouldNotReadTheArchive" xml:space="preserve">
+    <value>找不到工作区模组, 归档目录读取失败</value>
+  </data>
+  <data name="WorkspaceModsArchivedMods" xml:space="preserve">
+    <value>工作区 {0} 个 模组, 归档 {1} 个</value>
+  </data>
+  <data name="WorkspaceIdentityMustBeARegularFile" xml:space="preserve">
+    <value>工作区标识 .GIMIMM 必须是普通文件</value>
+  </data>
+  <data name="WorkspaceIdentityRecreated" xml:space="preserve">
+    <value>工作区标识校验失败, 已重新生成标识并启用对应的数据目录</value>
+  </data>
+  <data name="WorkspacePathLabel" xml:space="preserve">
+    <value>工作区  {0}</value>
+  </data>
+  <data name="WorkspacePresets" xml:space="preserve">
+    <value>工作区预设</value>
+  </data>
+  <data name="WorkspacePresetsLoaded" xml:space="preserve">
+    <value>已读取工作区预设</value>
+  </data>
+  <data name="WorkspaceStagingLocation" xml:space="preserve">
+    <value>
+工作区暂存位置：{0}
+{1}</value>
+  </data>
+  <data name="Yes" xml:space="preserve">
+    <value>是</value>
+  </data>
+  <data name="YouCanAlsoDropArchivesOrModFolders" xml:space="preserve">
+    <value>也可拖拽导入</value>
+  </data>
+  <data name="ZipArchiveFormatDescription" xml:space="preserve">
+    <value>ZIP · 兼容性好，通常压缩较快，文件较大。</value>
+  </data>
+  <data name="ZUsuallySmallerFilesCompressionAndVerificationCan" xml:space="preserve">
+    <value>7z · 更省空间, 压缩更消耗时间, 打开需要支持 7z 的工具</value>
+  </data>
+  <data name="ZVerificationFailedTheArchiveCouldNotBe" xml:space="preserve">
+    <value>7z 归档内容校验失败, 无法确认文件与工作区副本一致</value>
+  </data>
+  <data name="GentlemanMode" xml:space="preserve">
+    <value>绅士模式</value>
+  </data>
+  <data name="GentlemanModeHint" xml:space="preserve">
+    <value>开启后隐藏敏感标记模组</value>
+  </data>
+  <data name="MarkSensitiveMod" xml:space="preserve">
+    <value>敏感模组</value>
+  </data>
+  <data name="UnmarkSensitiveMod" xml:space="preserve">
+    <value>取消标记</value>
+  </data>
+  <data name="SensitiveModMarked" xml:space="preserve">
+    <value>已标记为敏感模组</value>
+  </data>
+  <data name="SensitiveModUnmarked" xml:space="preserve">
+    <value>已取消敏感标记</value>
+  </data>
+  <data name="SensitiveMods" xml:space="preserve">
+    <value>敏感模组</value>
+  </data>
+  <data name="SensitiveModsHidden" xml:space="preserve">
+    <value>绅士模式已开启</value>
+  </data>
+  <data name="SensitiveModsShown" xml:space="preserve">
+    <value>绅士模式已关闭</value>
+  </data>
+  <data name="NoSensitiveModsYet" xml:space="preserve">
+    <value>还没有敏感 Mod</value>
+  </data>
+  <data name="HowToMarkSensitiveMod" xml:space="preserve">
+    <value>点击模组旁按钮的即可标记</value>
+  </data>
+  <data name="CouldNotReadSensitiveMods" xml:space="preserve">
+    <value>无法读取敏感 Mod 标记</value>
+  </data>
+  <data name="CouldNotCompleteModSwitch" xml:space="preserve">
+    <value>无法完成模组切换, 请检查工作区后重试。</value>
+  </data>
+  <data name="SensitivePresetConflict" xml:space="preserve">
+    <value>这项修改与预设中保留的隐藏模组冲突。</value>
+  </data>
+  <data name="SensitiveRecoveryChecked" xml:space="preserve">
+    <value>已检查中断的文件操作</value>
+  </data>
+  <data name="SensitiveRecoveryFailed" xml:space="preserve">
+    <value>无法完成中断操作的检查或恢复</value>
+  </data>
+  <data name="AutoFillFirstHashMatch" xml:space="preserve">
+    <value>自动填充首个 Hash 匹配结果</value>
+  </data>
+  <data name="CancelImport" xml:space="preserve">
+    <value>取消导入</value>
+  </data>
+  <data name="CancelStagedImportHint" xml:space="preserve">
+    <value>取消当前项并结束本次导入，保留已完成的项</value>
+  </data>
+  <data name="ImportCancelled" xml:space="preserve">
+    <value>已取消导入</value>
+  </data>
+  <data name="ImportCancelledCount" xml:space="preserve">
+    <value> 已取消导入 {0} 项</value>
+  </data>
+  <data name="DoNotConfirmPreviewDeletionForRun" xml:space="preserve">
+    <value>本次运行不再提醒</value>
+  </data>
+  <data name="SkipPreviewDeleteConfirmation" xml:space="preserve">
+    <value>预览图删除不确认</value>
+  </data>
+  <data name="PreviewDeleteConfirmationPreferenceSaved" xml:space="preserve">
+    <value>已保存预览图删除确认设置</value>
+  </data>
+  <data name="RememberObjectFilterExpansion" xml:space="preserve">
+    <value>重启后恢复各筛选组的展开状态</value>
+  </data>
+  <data name="ObjectFilterExpansionPreferenceSaved" xml:space="preserve">
+    <value>已保存筛选组的展开状态设置</value>
+  </data>
+  <data name="AppearanceTheme" xml:space="preserve"><value>主题</value></data>
+  <data name="ThemeSystem" xml:space="preserve"><value>跟随系统</value></data>
+  <data name="ThemeLight" xml:space="preserve"><value>明亮</value></data>
+  <data name="ThemeDark" xml:space="preserve"><value>暗色</value></data>
+  <data name="DetailIniScope" xml:space="preserve">
+    <value>仅检查模组根目录及其下 {0} 层的 INI</value>
+  </data>
+  <data name="HideEmptyCategories" xml:space="preserve">
+    <value>隐藏空分类</value>
+  </data>
+  <data name="HideEmptyObjects" xml:space="preserve">
+    <value>隐藏空对象</value>
+  </data>
+  <data name="ExternalModRename" xml:space="preserve">
+    <value>外部模组改名</value>
+  </data>
+  <data name="DetectedExternalModChange" xml:space="preserve">
+    <value>在 GIMIMM 之外修改了模组文件</value>
+  </data>
+</root>

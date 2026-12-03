@@ -1,0 +1,1660 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="BatchActionCount" xml:space="preserve">
+    <value>{0} ({1})</value>
+  </data>
+  <data name="APresetIsMissingItsNameOrMember" xml:space="preserve">
+    <value>A preset is missing its name or member list.</value>
+  </data>
+  <data name="ARandomHexadecimalValueIsGeneratedWhenThe" xml:space="preserve">
+    <value>A random hexadecimal value is generated when the description is empty.</value>
+  </data>
+  <data name="Add" xml:space="preserve">
+    <value>Add</value>
+  </data>
+  <data name="AddPreviewImage" xml:space="preserve">
+    <value>Add Preview Image</value>
+  </data>
+  <data name="AddedObjectToFavorites" xml:space="preserve">
+    <value>Added object “{0}” to favorites.</value>
+  </data>
+  <data name="AddedToFavorites" xml:space="preserve">
+    <value>Added “{0}” to favorites.</value>
+  </data>
+  <data name="AfterSaving" xml:space="preserve">
+    <value>After Saving</value>
+  </data>
+  <data name="AllActions" xml:space="preserve">
+    <value>All Actions</value>
+  </data>
+  <data name="AllResults" xml:space="preserve">
+    <value>All Results</value>
+  </data>
+  <data name="AllStatuses" xml:space="preserve">
+    <value>All Statuses</value>
+  </data>
+  <data name="AlreadyHasAnEnabledModDisableOneOf" xml:space="preserve">
+    <value>“{0}” already has an enabled Mod. Disable one of the Mods before changing its category.</value>
+  </data>
+  <data name="AlreadyHasAnEnabledModRefreshAndTry" xml:space="preserve">
+    <value>{0} already has an enabled Mod. Refresh and try again.</value>
+  </data>
+  <data name="AlreadyNoDirectChangeNeeded" xml:space="preserve">
+    <value>Already {0}; no direct change needed</value>
+  </data>
+  <data name="AlsoRenameTheMatchingArchiveS" xml:space="preserve">
+    <value>Also rename the {0} matching archive(s)</value>
+  </data>
+  <data name="AnArchiveAlreadyExistsForTheTargetName" xml:space="preserve">
+    <value>An archive already exists for the target name: {0}</value>
+  </data>
+  <data name="AnInterruptedOperationWasDetectedUseRecoverInterrupted" xml:space="preserve">
+    <value>An interrupted operation was detected. Use Recover Interrupted Operation.</value>
+  </data>
+  <data name="AnotherWindowIsWritingToTheSameWorkspace" xml:space="preserve">
+    <value>Another window is writing to the same workspace or archive. Try again shortly.</value>
+  </data>
+  <data name="AppTitle" xml:space="preserve">
+    <value>GIMIMM</value>
+  </data>
+  <data name="AppliedPresetChangedSkipped" xml:space="preserve">
+    <value>Applied preset “{0}”. Changed: {1}. Skipped: {2}.</value>
+  </data>
+  <data name="AppliesToButtonAndDragAndDropImports" xml:space="preserve">
+    <value>Applies to button and drag-and-drop imports. Imported Mods stay disabled.</value>
+  </data>
+  <data name="ApplyPreset" xml:space="preserve">
+    <value>Apply Preset</value>
+  </data>
+  <data name="Archive" xml:space="preserve">
+    <value>Archive</value>
+  </data>
+  <data name="ArchiveInstead" xml:space="preserve">
+    <value>Archive Instead</value>
+  </data>
+  <data name="ArchiveLocation" xml:space="preserve">
+    <value>Archive location</value>
+  </data>
+  <data name="ArchiveLocationSetTo" xml:space="preserve">
+    <value>Archive location set to {0}. {1}</value>
+  </data>
+  <data name="ArchivePathLabel" xml:space="preserve">
+    <value>Archive Location  {0}</value>
+  </data>
+  <data name="ArchivePickerAllFiles" xml:space="preserve">
+    <value>All files (including extensionless archives)</value>
+  </data>
+  <data name="ArchivePickerArchives" xml:space="preserve">
+    <value>ZIP, 7z, and RAR archives</value>
+  </data>
+  <data name="ArchiveVerificationFailedTheWorkspaceModWasKept" xml:space="preserve">
+    <value>Archive verification failed. The workspace Mod was kept.</value>
+  </data>
+  <data name="ArchivedTo" xml:space="preserve">
+    <value>Archived to {0}</value>
+  </data>
+  <data name="AvailableMods" xml:space="preserve">
+    <value>Available Mods</value>
+  </data>
+  <data name="AvailableToAdd" xml:space="preserve">
+    <value>Available to Add: {0}</value>
+  </data>
+  <data name="Back" xml:space="preserve">
+    <value>Back</value>
+  </data>
+  <data name="BackToSettings" xml:space="preserve">
+    <value>Back to Settings</value>
+  </data>
+  <data name="BatchActions" xml:space="preserve">
+    <value>Batch Actions</value>
+  </data>
+  <data name="BatchDisableMods" xml:space="preserve">
+    <value>Batch Disable Mods</value>
+  </data>
+  <data name="BatchEnableMods" xml:space="preserve">
+    <value>Batch Enable Mods</value>
+  </data>
+  <data name="BatchRestore" xml:space="preserve">
+    <value>Batch Restore</value>
+  </data>
+  <data name="Blocked" xml:space="preserve">
+    <value>Blocked  {0}</value>
+  </data>
+  <data name="BothTheEnabledAndDisabledFoldersExistResolve" xml:space="preserve">
+    <value>Both the enabled and disabled folders exist. Resolve the duplicate first.</value>
+  </data>
+  <data name="Calculating" xml:space="preserve">
+    <value>Calculating…</value>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+    <value>Cancel</value>
+  </data>
+  <data name="InterruptOperation" xml:space="preserve">
+    <value>Interrupt</value>
+  </data>
+  <data name="InterruptOperationHint" xml:space="preserve">
+    <value>Stop before committing the current item. Items already committed are kept.</value>
+  </data>
+  <data name="InterruptOperationPending" xml:space="preserve">
+    <value>Interrupt requested. Waiting for the file operation to stop and clean up…</value>
+  </data>
+  <data name="OperationInterrupted" xml:space="preserve">
+    <value>Interrupted. No changes were committed for this item.</value>
+  </data>
+  <data name="InterruptedCount" xml:space="preserve">
+    <value xml:space="preserve"> Interrupted or skipped: {0}.</value>
+  </data>
+  <data name="CannotArchiveAModThatContainsLinks" xml:space="preserve">
+    <value>Cannot archive a Mod that contains links: {0}</value>
+  </data>
+  <data name="CannotRemoveANonRegularFile" xml:space="preserve">
+    <value>Cannot remove a non-regular file: {0}</value>
+  </data>
+  <data name="ModCategoryUpdated" xml:space="preserve">
+    <value>Category: {0}.</value>
+  </data>
+  <data name="Category" xml:space="preserve">
+    <value>Category</value>
+  </data>
+  <data name="ChangeArchiveLocation" xml:space="preserve">
+    <value>Change Archive Location</value>
+  </data>
+  <data name="ChangeWorkspace" xml:space="preserve">
+    <value>Change Workspace</value>
+  </data>
+  <data name="PresetNoChangesSeeSkipped" xml:space="preserve">
+    <value>No changes to apply. See why items were skipped.</value>
+  </data>
+  <data name="PresetPlanSummary" xml:space="preserve">
+    <value>Changes: {0}. Skipped: {1}. Blocked: {2}.</value>
+  </data>
+  <data name="TogglePlanSummary" xml:space="preserve">
+    <value>Changes: {0}. Skipped: {1}. Blocked: {2}.</value>
+  </data>
+  <data name="CharacterOutfitOrWeaponCards" xml:space="preserve">
+    <value>Character, Outfit, or Weapon Cards</value>
+  </data>
+  <data name="CheckedAfterRestore" xml:space="preserve">
+    <value>Checked After Restore</value>
+  </data>
+  <data name="Checking" xml:space="preserve">
+    <value>Checking…</value>
+  </data>
+  <data name="ImportHashCheckProgress" xml:space="preserve">
+    <value>Checking hashes ({0}/{1}): {2}</value>
+  </data>
+  <data name="HashCheckInProgress" xml:space="preserve">
+    <value>Checking Hashes…</value>
+  </data>
+  <data name="ChooseAGIMIFolderThatContainsD3dxIni" xml:space="preserve">
+    <value>Choose a GIMI folder that contains d3dx.ini.</value>
+  </data>
+  <data name="ChooseAGIMIWorkspace" xml:space="preserve">
+    <value>Choose a GIMI Workspace</value>
+  </data>
+  <data name="ChooseAModSourceOutsideTheWorkspaceOr" xml:space="preserve">
+    <value>Choose a Mod source outside the workspace or a single Mod folder outside the workspace's Mods directory.</value>
+  </data>
+  <data name="ChooseAPNGJPEGBMPOrGIFImage" xml:space="preserve">
+    <value>Choose a PNG, JPEG, BMP, or GIF image.</value>
+  </data>
+  <data name="ChooseArchiveLocation" xml:space="preserve">
+    <value>Choose Archive Location</value>
+  </data>
+  <data name="ChooseWorkspace" xml:space="preserve">
+    <value>Choose Workspace</value>
+  </data>
+  <data name="ClassificationResourceIsEmpty" xml:space="preserve">
+    <value>Classification resource {0} is empty.</value>
+  </data>
+  <data name="ClassificationResourceIsMissing" xml:space="preserve">
+    <value>Classification resource {0} is missing.</value>
+  </data>
+  <data name="ClassificationSearchResults" xml:space="preserve">
+    <value>Classification Search Results</value>
+  </data>
+  <data name="ChangeIdleImage" xml:space="preserve">
+    <value>Show another random image</value>
+  </data>
+  <data name="ClearSearch" xml:space="preserve">
+    <value>Clear Search</value>
+  </data>
+  <data name="ClickTheStarNextToAModTo" xml:space="preserve">
+    <value>Click the star next to a Mod to add it to favorites.</value>
+  </data>
+  <data name="ClickTheStarOnACharacterOutfitOr" xml:space="preserve">
+    <value>Click the star on a character, outfit, or weapon card to add it to favorites.</value>
+  </data>
+  <data name="ClickToChangeWorkspace" xml:space="preserve">
+    <value>Click to change workspace</value>
+  </data>
+  <data name="Close" xml:space="preserve">
+    <value>Close</value>
+  </data>
+  <data name="FileActionSummary" xml:space="preserve">
+    <value>{0} completed. Succeeded: {1}. Failed: {2}.</value>
+  </data>
+  <data name="CompletedTheInterruptedArchiveOperation" xml:space="preserve">
+    <value>Completed the interrupted archive operation</value>
+  </data>
+  <data name="CompressModSIntoTheArchiveLibraryAnd" xml:space="preserve">
+    <value>Compress {0} Mod(s) into the archive library and remove them from the workspace.</value>
+  </data>
+  <data name="ConfirmArchive" xml:space="preserve">
+    <value>Confirm Archive</value>
+  </data>
+  <data name="ConfirmEachModSCategory" xml:space="preserve">
+    <value>Confirm Each Mod's Category</value>
+  </data>
+  <data name="ConfirmRestore" xml:space="preserve">
+    <value>Confirm Restore</value>
+  </data>
+  <data name="ConfirmSwitch" xml:space="preserve">
+    <value>Confirm Switch</value>
+  </data>
+  <data name="ConfirmToVerifyAndRecoverTheLastInterrupted" xml:space="preserve">
+    <value>Confirm to verify and recover the last interrupted operation.</value>
+  </data>
+  <data name="ConsiderArchivingBeforeDeletion" xml:space="preserve">
+    <value>Archive the Mod first if you may want to restore it later. Deleting it permanently removes the workspace files.</value>
+  </data>
+  <data name="CouldNotCheckForInterruptedArchiveOrRestore" xml:space="preserve">
+    <value>Could not check for interrupted archive or restore operations. {0}</value>
+  </data>
+  <data name="CouldNotCheckForMatchingArchives" xml:space="preserve">
+    <value>Could not check for matching archives. {0}</value>
+  </data>
+  <data name="CouldNotGenerateAnAvailableModNameTry" xml:space="preserve">
+    <value>Could not generate an available Mod name. Try again.</value>
+  </data>
+  <data name="CouldNotIdentifyHashesForMod" xml:space="preserve">
+    <value>Could not identify hashes for Mod {0}: {1}</value>
+  </data>
+  <data name="CouldNotLoadHashSuggestionsYouCanStill" xml:space="preserve">
+    <value>Could not load hash suggestions. You can still classify the Mod manually.</value>
+  </data>
+  <data name="CouldNotLoadThePreviewImage" xml:space="preserve">
+    <value>Could not load the preview image.</value>
+  </data>
+  <data name="CouldNotLogTheRecoveryResult" xml:space="preserve">
+    <value>Could not log the recovery result. {0}</value>
+  </data>
+  <data name="CouldNotOpenTheArchiveFolder" xml:space="preserve">
+    <value>Could not open the archive folder. {0}</value>
+  </data>
+  <data name="CouldNotOpenTheArchiveLocation" xml:space="preserve">
+    <value>Could not open the archive location: {0}</value>
+  </data>
+  <data name="CouldNotOpenTheModLocation" xml:space="preserve">
+    <value>Could not open the Mod location. {0}</value>
+  </data>
+  <data name="CouldNotReadFavorites" xml:space="preserve">
+    <value>Could not read favorites. {0}</value>
+  </data>
+  <data name="CouldNotReadOperationHistory" xml:space="preserve">
+    <value>Could not read operation history. {0}</value>
+  </data>
+  <data name="CouldNotReadPresets" xml:space="preserve">
+    <value>Could not read presets: {0}</value>
+  </data>
+  <data name="CouldNotReadTheArchive" xml:space="preserve">
+    <value>Could not read the archive. {0}</value>
+  </data>
+  <data name="CouldNotReadTheArchiveFolder" xml:space="preserve">
+    <value>Could not read the archive folder. {0}</value>
+  </data>
+  <data name="CouldNotReadTheClipboardCopyTheScreenshot" xml:space="preserve">
+    <value>Could not read the clipboard. Copy the screenshot again and retry.</value>
+  </data>
+  <data name="CouldNotReadTheFileOperationRecord" xml:space="preserve">
+    <value>Could not read the file operation record: {0}</value>
+  </data>
+  <data name="CouldNotReadThePresetFile" xml:space="preserve">
+    <value>Could not read the preset file: {0}</value>
+  </data>
+  <data name="CouldNotReadThePreviousSession" xml:space="preserve">
+    <value>Could not read the previous session {0}: {1}</value>
+  </data>
+  <data name="CouldNotReadTheZEntrySize" xml:space="preserve">
+    <value>Could not read the 7z entry size.</value>
+  </data>
+  <data name="CouldNotReadTheZipEntries" xml:space="preserve">
+    <value>Could not read the 7-Zip entries.</value>
+  </data>
+  <data name="CouldNotRemoveImportStagingFolder" xml:space="preserve">
+    <value>Could not remove import staging folder {0}: {1}</value>
+  </data>
+  <data name="CouldNotRemoveTemporaryOperationRecord" xml:space="preserve">
+    <value>Could not remove temporary operation record {0}: {1}</value>
+  </data>
+  <data name="CouldNotRemoveTemporaryPreviewFile" xml:space="preserve">
+    <value>Could not remove temporary preview file {0}: {1}</value>
+  </data>
+  <data name="CouldNotRestoreThePreviousWorkspace" xml:space="preserve">
+    <value>Could not restore the previous workspace. {0}</value>
+  </data>
+  <data name="CouldNotSaveThePreviewImage" xml:space="preserve">
+    <value>Could not save the preview image. {0}</value>
+  </data>
+  <data name="CouldNotSaveTheSession" xml:space="preserve">
+    <value>Could not save the session: {0}</value>
+  </data>
+  <data name="CouldNotSaveTheSessionFormat" xml:space="preserve">
+    <value>Could not save the session. {0}</value>
+  </data>
+  <data name="CouldNotSwitchModsSomeChangesStillNeed" xml:space="preserve">
+    <value>Could not switch Mods: {0}
+Some changes still need recovery: {1}</value>
+  </data>
+  <data name="CouldNotSwitchModsThePreviousStateWas" xml:space="preserve">
+    <value>Could not switch Mods. The previous state was restored. {0}</value>
+  </data>
+  <data name="CouldNotUpdateRenamedReferencesFromHistory" xml:space="preserve">
+    <value>Could not update renamed references from history. {0}</value>
+  </data>
+  <data name="CouldNotUpdateTheModListAutomatically" xml:space="preserve">
+    <value>Could not update the Mod list automatically. {0}</value>
+  </data>
+  <data name="CouldNotVerifyTheIdentityOfTheFolder" xml:space="preserve">
+    <value>Could not verify the identity of the folder: {0}</value>
+  </data>
+  <data name="CouldNotVerifyTheInterruptedRenameCheckThe" xml:space="preserve">
+    <value>Could not verify the interrupted rename. Check the original and destination folders.</value>
+  </data>
+  <data name="CouldNotWatchFolder" xml:space="preserve">
+    <value>Could not watch folder {0}: {1}</value>
+  </data>
+  <data name="CouldNotWriteTheOperationHistory" xml:space="preserve">
+    <value>Could not write the operation history: {0}</value>
+  </data>
+  <data name="CreateArchive" xml:space="preserve">
+    <value>{0} → Create archive</value>
+  </data>
+  <data name="CreatedAnArchive" xml:space="preserve">
+    <value>Created an archive</value>
+  </data>
+  <data name="CurrentFolder" xml:space="preserve">
+    <value>Current Folder</value>
+  </data>
+  <data name="DefaultClassificationMethod" xml:space="preserve">
+    <value>Default Classification Method</value>
+  </data>
+  <data name="DefaultImportMethodSaved" xml:space="preserve">
+    <value>Default import method saved.</value>
+  </data>
+  <data name="Delete" xml:space="preserve">
+    <value>Delete</value>
+  </data>
+  <data name="DeleteArchive" xml:space="preserve">
+    <value>Delete Archive</value>
+  </data>
+  <data name="DeleteCurrentPreviewImage" xml:space="preserve">
+    <value>Delete Current Preview Image</value>
+  </data>
+  <data name="DeleteMod" xml:space="preserve">
+    <value>Delete Mod</value>
+  </data>
+  <data name="DeletePermanently" xml:space="preserve">
+    <value>Delete Permanently</value>
+  </data>
+  <data name="DeletePreset" xml:space="preserve">
+    <value>Delete Preset</value>
+  </data>
+  <data name="DeletePresetFormat" xml:space="preserve">
+    <value>Delete preset “{0}”?</value>
+  </data>
+  <data name="DeletePreviewImage" xml:space="preserve">
+    <value>Delete Preview Image</value>
+  </data>
+  <data name="DeleteWorkspaceMod" xml:space="preserve">
+    <value>Delete Workspace Mod</value>
+  </data>
+  <data name="DeleteWorkspaceModFormat" xml:space="preserve">
+    <value>Delete workspace Mod “{0}”?</value>
+  </data>
+  <data name="DeletionCannotBeUndone" xml:space="preserve">
+    <value>This deletion is permanent.</value>
+  </data>
+  <data name="DeletePresetAdvice" xml:space="preserve">
+    <value>Deleting the preset permanently removes its saved list of enabled Mods.</value>
+  </data>
+  <data name="DeletedPreset" xml:space="preserve">
+    <value>Deleted preset “{0}”.</value>
+  </data>
+  <data name="DeletedPreviewImage" xml:space="preserve">
+    <value>Deleted preview image {0}.</value>
+  </data>
+  <data name="Disable" xml:space="preserve">
+    <value>Disable</value>
+  </data>
+  <data name="PlanDisableItem" xml:space="preserve">
+    <value>Disable  {0}</value>
+  </data>
+  <data name="DisabledBecauseNotInPreset" xml:space="preserve">
+    <value>Disabled because it is outside the applied preset.</value>
+  </data>
+  <data name="DisabledAutomaticallyWhenSwitchingModsForTheSame" xml:space="preserve">
+    <value>Disabled automatically when switching Mods for the same object.</value>
+  </data>
+  <data name="DoubleClickToToggleModsIsDisabled" xml:space="preserve">
+    <value>Double-click to toggle Mods is disabled.</value>
+  </data>
+  <data name="DoubleClickToToggleModsIsEnabled" xml:space="preserve">
+    <value>Double-click to toggle Mods is enabled.</value>
+  </data>
+  <data name="DoubleClickToggleSetting" xml:space="preserve">
+    <value>Double-click a Mod in the list to toggle it</value>
+  </data>
+  <data name="DragToResizeTheListAndDetails" xml:space="preserve">
+    <value>Drag to resize the list and details</value>
+  </data>
+  <data name="DragToResizeTheSidebarAndList" xml:space="preserve">
+    <value>Drag to resize the sidebar and list</value>
+  </data>
+  <data name="PreviewDropOrPasteHint" xml:space="preserve">
+    <value>Drop an image or click and press Ctrl+V</value>
+  </data>
+  <data name="DropArchivesOrModFoldersHereOrSelect" xml:space="preserve">
+    <value>Drop archives or Mod folders here, or select multiple archives to import.</value>
+  </data>
+  <data name="DuplicateFolders" xml:space="preserve">
+    <value>Duplicate Folders</value>
+  </data>
+  <data name="EditImportedModInfo" xml:space="preserve">
+    <value>Edit Imported Mod Info</value>
+  </data>
+  <data name="EditInfo" xml:space="preserve">
+    <value>Edit Info</value>
+  </data>
+  <data name="EditModInfo" xml:space="preserve">
+    <value>Edit Mod Info</value>
+  </data>
+  <data name="Enable" xml:space="preserve">
+    <value>Enable</value>
+  </data>
+  <data name="PlanEnableItem" xml:space="preserve">
+    <value>Enable  {0}</value>
+  </data>
+  <data name="EnabledItemsAndMissingReferencesInThePreset" xml:space="preserve">
+    <value>Enabled Items and Missing References in the Preset</value>
+  </data>
+  <data name="EnterAPresetName" xml:space="preserve">
+    <value>Enter a preset name.</value>
+  </data>
+  <data name="EnterAPresetNameBetweenAndCharacters" xml:space="preserve">
+    <value>Enter a preset name between 1 and 80 characters.</value>
+  </data>
+  <data name="ExactMatch" xml:space="preserve">
+    <value>{0} · Exact Match</value>
+  </data>
+  <data name="ExistingArchivesStayInTheirOriginalFolderWhen" xml:space="preserve">
+    <value>Existing archives stay in their original folder when you change the location.</value>
+  </data>
+  <data name="ExitMultiSelect" xml:space="preserve">
+    <value>Exit Multi-select</value>
+  </data>
+  <data name="PreviewImportPartialFailure" xml:space="preserve">
+    <value>{0} Failed: {1}.</value>
+  </data>
+  <data name="HistoryResultFailed" xml:space="preserve">
+    <value>Failed</value>
+  </data>
+  <data name="FavoriteMods" xml:space="preserve">
+    <value>Favorite Mods</value>
+  </data>
+  <data name="FavoriteObjects" xml:space="preserve">
+    <value>Favorite Objects</value>
+  </data>
+  <data name="Favorites" xml:space="preserve">
+    <value>Favorites</value>
+  </data>
+  <data name="FileLocationLabel" xml:space="preserve">
+    <value>File location:</value>
+  </data>
+  <data name="FileSizeLabel" xml:space="preserve">
+    <value>File size:</value>
+  </data>
+  <data name="FilterByAction" xml:space="preserve">
+    <value>Filter by Action</value>
+  </data>
+  <data name="FilterByResult" xml:space="preserve">
+    <value>Filter by Result</value>
+  </data>
+  <data name="FilterByStatus" xml:space="preserve">
+    <value>Filter by Status</value>
+  </data>
+  <data name="FilterObjects" xml:space="preserve">
+    <value>Filter Objects</value>
+  </data>
+  <data name="Filters" xml:space="preserve">
+    <value>Filters</value>
+  </data>
+  <data name="FoldersAndReferencesVerified" xml:space="preserve">
+    <value>Folders and references verified.</value>
+  </data>
+  <data name="FollowsTheWorkspace" xml:space="preserve">
+    <value>Follows the workspace.</value>
+  </data>
+  <data name="HasAnInterruptedArchiveOrRestoreOperationRefresh" xml:space="preserve">
+    <value>“{0}” has an interrupted archive or restore operation. Refresh the workspace to retry recovery.</value>
+  </data>
+  <data name="HashCheckFailed" xml:space="preserve">
+    <value>Hash Check Failed</value>
+  </data>
+  <data name="HashMatchLabel" xml:space="preserve">
+    <value>Hash match:</value>
+  </data>
+  <data name="HashSuggestions" xml:space="preserve">
+    <value>Hash Suggestions</value>
+  </data>
+  <data name="HistoryFailedAndSkippedCounts" xml:space="preserve">
+    <value>Failed: {0} · Skipped: {1}</value>
+  </data>
+  <data name="HistorySucceededCount" xml:space="preserve">
+    <value>Succeeded: {0} · </value>
+  </data>
+  <data name="HistoryTasks" xml:space="preserve">
+    <value>History Tasks</value>
+  </data>
+  <data name="Import" xml:space="preserve">
+    <value>Import</value>
+  </data>
+  <data name="ImportArchives" xml:space="preserve">
+    <value>Import Archives</value>
+  </data>
+  <data name="ImportDirectlyToUnclassified" xml:space="preserve">
+    <value>Import Directly to Unclassified</value>
+  </data>
+  <data name="ImportFailedFor" xml:space="preserve">
+    <value>Import failed for {0}: {1}</value>
+  </data>
+  <data name="ImportMods" xml:space="preserve">
+    <value>Import Mods</value>
+  </data>
+  <data name="ImportMultipleArchives" xml:space="preserve">
+    <value>Import Multiple Archives</value>
+  </data>
+  <data name="ImportResults" xml:space="preserve">
+    <value>Import Results</value>
+  </data>
+  <data name="Imported" xml:space="preserve">
+    <value>Imported</value>
+  </data>
+  <data name="ImportedAsDisabledAndClassifiedAs" xml:space="preserve">
+    <value>Imported as disabled and classified as {0}.</value>
+  </data>
+  <data name="ImportedAsDisabledAndLeftInUnclassified" xml:space="preserve">
+    <value>Imported as disabled and left in Unclassified.</value>
+  </data>
+  <data name="ImportedAsDisabledClassificationCouldNotBeSaved" xml:space="preserve">
+    <value>Imported as disabled. Classification could not be saved.</value>
+  </data>
+  <data name="ImportedButCouldNotSaveItsInformation" xml:space="preserve">
+    <value>Imported {0}, but could not save its information: {1}</value>
+  </data>
+  <data name="ImportedPreviewImageSFor" xml:space="preserve">
+    <value>Imported {1} preview image(s) for “{0}”.</value>
+  </data>
+  <data name="ImportedUnclassifiedFailed" xml:space="preserve">
+    <value>Imported: {0}. Unclassified: {1}. Failed: {2}.</value>
+  </data>
+  <data name="Importing" xml:space="preserve">
+    <value>Importing {0}/{1}: {2}</value>
+  </data>
+  <data name="FileActionProgress" xml:space="preserve">
+    <value>{0} in progress ({1}/{2}): {3}</value>
+  </data>
+  <data name="IndividualOperationResults" xml:space="preserve">
+    <value>Individual Operation Results</value>
+  </data>
+  <data name="InterfaceLanguage" xml:space="preserve">
+    <value>Display Language</value>
+  </data>
+  <data name="InterfaceLanguageUpdated" xml:space="preserve">
+    <value>Display language updated.</value>
+  </data>
+  <data name="LanguageChinese" xml:space="preserve">
+    <value>简体中文</value>
+  </data>
+  <data name="LanguageEnglish" xml:space="preserve">
+    <value>English</value>
+  </data>
+  <data name="LanguageSystem" xml:space="preserve">
+    <value>Follow system</value>
+  </data>
+  <data name="InvalidFileOperationRecord" xml:space="preserve">
+    <value>Invalid file operation record: {0}</value>
+  </data>
+  <data name="Invert" xml:space="preserve">
+    <value>Invert</value>
+  </data>
+  <data name="InvertSelectionInTheCurrentList" xml:space="preserve">
+    <value>Invert selection in the current list</value>
+  </data>
+  <data name="ItemResults" xml:space="preserve">
+    <value>Item Results</value>
+  </data>
+  <data name="ItemResultsFormat" xml:space="preserve">
+    <value>Item Results · {0}</value>
+  </data>
+  <data name="LabelAndValue" xml:space="preserve">
+    <value>{0}: {1}</value>
+  </data>
+  <data name="LettersAndNumbersAreKeptOtherCharactersBecome" xml:space="preserve">
+    <value>Letters and numbers are kept. Other characters become underscores. Duplicate names get a random suffix.</value>
+  </data>
+  <data name="ListSeparator" xml:space="preserve">
+    <value>, </value>
+  </data>
+  <data name="LoadingOperationHistory" xml:space="preserve">
+    <value>Loading operation history…</value>
+  </data>
+  <data name="LoadingPreview" xml:space="preserve">
+    <value>Loading preview…</value>
+  </data>
+  <data name="LocateArchive" xml:space="preserve">
+    <value>Locate Archive</value>
+  </data>
+  <data name="LocateWorkspaceCopy" xml:space="preserve">
+    <value>Locate Workspace Copy</value>
+  </data>
+  <data name="LooseFilesAtTheTopLevel" xml:space="preserve">
+    <value> Loose files at the top level: {0}.</value>
+  </data>
+  <data name="MainCategories" xml:space="preserve">
+    <value>Main Categories</value>
+  </data>
+  <data name="MatchedObjects" xml:space="preserve">
+    <value>Matched Objects</value>
+  </data>
+  <data name="MergedModLabel" xml:space="preserve">
+    <value>Merged Mod:</value>
+  </data>
+  <data name="Missing" xml:space="preserve">
+    <value> Missing · {0}</value>
+  </data>
+  <data name="MissingLabel" xml:space="preserve">
+    <value>Missing</value>
+  </data>
+  <data name="ModActions" xml:space="preserve">
+    <value>Mod Actions</value>
+  </data>
+  <data name="ModAndEntryCount" xml:space="preserve">
+    <value>Mods: {0} · Entries: {1}</value>
+  </data>
+  <data name="ModCount" xml:space="preserve">
+    <value>Mods: {0}</value>
+  </data>
+  <data name="ModDescription" xml:space="preserve">
+    <value>Mod Description</value>
+  </data>
+  <data name="ModInfo" xml:space="preserve">
+    <value>Mod Info</value>
+  </data>
+  <data name="ModInformationEditCanceled" xml:space="preserve">
+    <value>Mod information edit canceled.</value>
+  </data>
+  <data name="ModInformationNotSaved" xml:space="preserve">
+    <value> Mod information not saved: {0}.</value>
+  </data>
+  <data name="ModInformationSaved" xml:space="preserve">
+    <value>Mod information saved. {0}</value>
+  </data>
+  <data name="ModLibrary" xml:space="preserve">
+    <value>Mod Library</value>
+  </data>
+  <data name="ModLibraryRefreshed" xml:space="preserve">
+    <value>Mod library refreshed.</value>
+  </data>
+  <data name="ModLibraryUpdatedExternally" xml:space="preserve">
+    <value>Mod library updated after external changes.</value>
+  </data>
+  <data name="ModPreview" xml:space="preserve">
+    <value>Mod Preview</value>
+  </data>
+  <data name="ModsMustBeARegularFolder" xml:space="preserve">
+    <value>Mods must be a regular folder.</value>
+  </data>
+  <data name="MoreThanOneArchiveHasTheSameName" xml:space="preserve">
+    <value>More than one archive has the same name. Select just one</value>
+  </data>
+  <data name="MultiSelect" xml:space="preserve">
+    <value>Multi-select</value>
+  </data>
+  <data name="MultipleArchivesHaveTheSameModNameResolve" xml:space="preserve">
+    <value>Multiple archives have the same Mod name. Resolve the duplicates first.</value>
+  </data>
+  <data name="MultipleFoldersHaveTheSameName" xml:space="preserve">
+    <value>Multiple folders have the same name</value>
+  </data>
+  <data name="MultipleModsForTheSameObjectWereSelected" xml:space="preserve">
+    <value>Multiple Mods for the same object were selected for enabling</value>
+  </data>
+  <data name="NewPreset" xml:space="preserve">
+    <value>New Preset</value>
+  </data>
+  <data name="NextPreview" xml:space="preserve">
+    <value>Next Preview</value>
+  </data>
+  <data name="No" xml:space="preserve">
+    <value>No</value>
+  </data>
+  <data name="NoDescription" xml:space="preserve">
+    <value>No Description</value>
+  </data>
+  <data name="NoFavoriteModsYet" xml:space="preserve">
+    <value>No Favorite Mods Yet</value>
+  </data>
+  <data name="NoFavoriteObjectsYet" xml:space="preserve">
+    <value>No Favorite Objects Yet</value>
+  </data>
+  <data name="NoINIFilesWereFoundInTheArchive" xml:space="preserve">
+    <value>No INI files were found in the archive.</value>
+  </data>
+  <data name="NoINIFilesWereFoundInTheFolder" xml:space="preserve">
+    <value>No INI files were found in the folder.</value>
+  </data>
+  <data name="NoKnownCharacterOutfitOrWeaponAnchorMatched" xml:space="preserve">
+    <value>No known character, outfit, or weapon anchor matched.</value>
+  </data>
+  <data name="NoMatch" xml:space="preserve">
+    <value>No Match</value>
+  </data>
+  <data name="NoMatchingCategoriesOrObjects" xml:space="preserve">
+    <value>No matching categories or objects.</value>
+  </data>
+  <data name="NoMatchingCharactersOutfitsOrWeapons" xml:space="preserve">
+    <value>No matching characters, outfits, or weapons.</value>
+  </data>
+  <data name="NoMatchingMods" xml:space="preserve">
+    <value>No Matching Mods</value>
+  </data>
+  <data name="NoMatchingModsToAdd" xml:space="preserve">
+    <value>No matching Mods to add.</value>
+  </data>
+  <data name="NoMatchingObjects" xml:space="preserve">
+    <value>No Matching Objects</value>
+  </data>
+  <data name="NoMatchingRecords" xml:space="preserve">
+    <value>No matching records.</value>
+  </data>
+  <data name="NoModINIFilesWereFoundToRestore" xml:space="preserve">
+    <value>No Mod INI files were found to restore.</value>
+  </data>
+  <data name="NoModSelected" xml:space="preserve">
+    <value>No Mod Selected</value>
+  </data>
+  <data name="NoModsForYet" xml:space="preserve">
+    <value>No Mods for “{0}” Yet</value>
+  </data>
+  <data name="NoModsInThisWorkspaceYet" xml:space="preserve">
+    <value>No Mods in This Workspace Yet</value>
+  </data>
+  <data name="NoPresetsYet" xml:space="preserve">
+    <value>No presets yet.</value>
+  </data>
+  <data name="NoUniqueAnchorForWasFound" xml:space="preserve">
+    <value>No unique anchor for “{0}” was found.</value>
+  </data>
+  <data name="NoWorkspaceSelected" xml:space="preserve">
+    <value>No workspace selected.</value>
+  </data>
+  <data name="Object" xml:space="preserve">
+    <value>Object</value>
+  </data>
+  <data name="ObjectCardAccessibleLabel" xml:space="preserve">
+    <value>{0} {1}, {2} {3} {4}</value>
+  </data>
+  <data name="ObjectCount" xml:space="preserve">
+    <value>Objects: {0}</value>
+  </data>
+  <data name="ObjectFavorite" xml:space="preserve">
+    <value>Object favorite.</value>
+  </data>
+  <data name="ObjectStateApplied" xml:space="preserve">
+    <value>Applied</value>
+  </data>
+  <data name="ObjectStateNoMods" xml:space="preserve">
+    <value>No Mods</value>
+  </data>
+  <data name="ObjectStateNotApplied" xml:space="preserve">
+    <value>Not Applied</value>
+  </data>
+  <data name="OnlyOneModCanBeEnabledFor" xml:space="preserve">
+    <value>Only one Mod can be enabled for {0}: {1}</value>
+  </data>
+  <data name="OpenArchiveFolder" xml:space="preserve">
+    <value>Open Archive Folder</value>
+  </data>
+  <data name="OperationStatusReady" xml:space="preserve">
+    <value>Ready</value>
+  </data>
+  <data name="OpenInFileExplorer" xml:space="preserve">
+    <value>Open in File Explorer</value>
+  </data>
+  <data name="OpenLocation" xml:space="preserve">
+    <value>Open Location</value>
+  </data>
+  <data name="OpenModLocation" xml:space="preserve">
+    <value>Open Mod Location</value>
+  </data>
+  <data name="OpenYourModLibrary" xml:space="preserve">
+    <value>Open Your Mod Library</value>
+  </data>
+  <data name="OperationHistory" xml:space="preserve">
+    <value>Operation History</value>
+  </data>
+  <data name="OperationHistoryFavorite" xml:space="preserve">
+    <value>Add to Favorites</value>
+  </data>
+  <data name="OtherMatchedObjects" xml:space="preserve">
+    <value>Other Matched Objects</value>
+  </data>
+  <data name="OutfitSubtitle" xml:space="preserve">
+    <value>Outfit · {0}</value>
+  </data>
+  <data name="PastePreviewImage" xml:space="preserve">
+    <value>Paste Preview Image</value>
+  </data>
+  <data name="PasteScreenshotCtrlV" xml:space="preserve">
+    <value>Paste screenshot (Ctrl+V)</value>
+  </data>
+  <data name="PastedFromTheClipboard" xml:space="preserve">
+    <value>Pasted from the clipboard.</value>
+  </data>
+  <data name="DeletePreviewImageFormat" xml:space="preserve">
+    <value>Delete preview image “{0}”?</value>
+  </data>
+  <data name="Preset" xml:space="preserve">
+    <value>Preset</value>
+  </data>
+  <data name="PresetChangeResults" xml:space="preserve">
+    <value>Preset Change Results</value>
+  </data>
+  <data name="PresetClosed" xml:space="preserve">
+    <value>Preset closed.</value>
+  </data>
+  <data name="PresetCopySuffix" xml:space="preserve">
+    <value> Copy</value>
+  </data>
+  <data name="PresetName" xml:space="preserve">
+    <value>Preset Name</value>
+  </data>
+  <data name="PresetNoLongerExists" xml:space="preserve">
+    <value>Preset “{0}” no longer exists.</value>
+  </data>
+  <data name="PresetNumberedCopySuffix" xml:space="preserve">
+    <value> Copy {0}</value>
+  </data>
+  <data name="PresetsMenu" xml:space="preserve">
+    <value>Presets ▾</value>
+  </data>
+  <data name="PreviewAvailableAfterRestoringTheMod" xml:space="preserve">
+    <value>Preview available after restoring the Mod.</value>
+  </data>
+  <data name="PreviewImportResults" xml:space="preserve">
+    <value>Preview Import Results</value>
+  </data>
+  <data name="PreviousObjectAssignment" xml:space="preserve">
+    <value>{0}
+Previous object assignment: {1}</value>
+  </data>
+  <data name="PreviousPreview" xml:space="preserve">
+    <value>Previous Preview</value>
+  </data>
+  <data name="RandomValue" xml:space="preserve">
+    <value>&lt;random value&gt;</value>
+  </data>
+  <data name="ReadOnlySuffix" xml:space="preserve">
+    <value> · Read-only</value>
+  </data>
+  <data name="RecoverInterruptedOperation" xml:space="preserve">
+    <value>Recover Interrupted Operation</value>
+  </data>
+  <data name="RecoverTheInterruptedOperationBeforeEditingThePreset" xml:space="preserve">
+    <value>Recover the interrupted operation before editing the preset.</value>
+  </data>
+  <data name="RecoverTheLastInterruptedSwitchFirst" xml:space="preserve">
+    <value>Recover the last interrupted switch first.</value>
+  </data>
+  <data name="Refresh" xml:space="preserve">
+    <value>Refresh</value>
+  </data>
+  <data name="RefreshWorkspace" xml:space="preserve">
+    <value>Refresh Workspace</value>
+  </data>
+  <data name="Remove" xml:space="preserve">
+    <value>Remove</value>
+  </data>
+  <data name="RemoveFromFavorites" xml:space="preserve">
+    <value>Remove from Favorites</value>
+  </data>
+  <data name="RemoveFromSelection" xml:space="preserve">
+    <value>Remove from Selection</value>
+  </data>
+  <data name="RemovedFromFavorites" xml:space="preserve">
+    <value>Removed “{0}” from favorites.</value>
+  </data>
+  <data name="RemovedObjectFromFavorites" xml:space="preserve">
+    <value>Removed object “{0}” from favorites.</value>
+  </data>
+  <data name="RemovedTheStagingFolderFromTheInterruptedOperation" xml:space="preserve">
+    <value>Removed the staging folder from the interrupted operation</value>
+  </data>
+  <data name="RenameAndClassify" xml:space="preserve">
+    <value>Rename and Classify</value>
+  </data>
+  <data name="RenameFailedTheRenameStillNeedsRecovery" xml:space="preserve">
+    <value>Rename failed: {0}
+The rename still needs recovery: {1}</value>
+  </data>
+  <data name="RenameMatchingArchivesToo" xml:space="preserve">
+    <value>Rename Matching Archives Too</value>
+  </data>
+  <data name="RenameTheArchiveToAValidModName" xml:space="preserve">
+    <value>Rename the archive to a valid Mod name first.</value>
+  </data>
+  <data name="RenamedMatchingArchives" xml:space="preserve">
+    <value>Renamed matching archives: {0}.</value>
+  </data>
+  <data name="Replace" xml:space="preserve">
+    <value>{0} → Replace {1}</value>
+  </data>
+  <data name="ReplacedTheMatchingArchive" xml:space="preserve">
+    <value>Replaced the matching archive</value>
+  </data>
+  <data name="Reset" xml:space="preserve">
+    <value>Reset</value>
+  </data>
+  <data name="ResetLayout" xml:space="preserve">
+    <value>Reset Layout</value>
+  </data>
+  <data name="ResetTheWindowAndColumnWidths" xml:space="preserve">
+    <value>Reset the window and column widths.</value>
+  </data>
+  <data name="ResetTheWindowAndColumnWidthsFormat" xml:space="preserve">
+    <value>Reset the window and column widths. {0}</value>
+  </data>
+  <data name="ResizeListAndDetails" xml:space="preserve">
+    <value>Resize List and Details</value>
+  </data>
+  <data name="ResizeSidebarAndList" xml:space="preserve">
+    <value>Resize Sidebar and List</value>
+  </data>
+  <data name="Restore" xml:space="preserve">
+    <value>Restore</value>
+  </data>
+  <data name="RestoreArchive" xml:space="preserve">
+    <value>Restore Archive</value>
+  </data>
+  <data name="RestoreModSToTheWorkspaceAsDisabled" xml:space="preserve">
+    <value>Restore {0} Mod(s) to the workspace as disabled and keep their archives.</value>
+  </data>
+  <data name="RestoreTheMainWindowSSizePositionAnd" xml:space="preserve">
+    <value>Restore the main window's size, position, and column widths.</value>
+  </data>
+  <data name="RestoreToWorkspace" xml:space="preserve">
+    <value>Restore to Workspace</value>
+  </data>
+  <data name="RestoredAsDisabledTheArchiveWasKept" xml:space="preserve">
+    <value>Restored “{0}” as disabled. The archive was kept.</value>
+  </data>
+  <data name="Results" xml:space="preserve">
+    <value>{0} Results</value>
+  </data>
+  <data name="Revert" xml:space="preserve">
+    <value>Revert  {0}</value>
+  </data>
+  <data name="RolledBackTheInterruptedArchiveOperation" xml:space="preserve">
+    <value>Rolled back the interrupted archive operation</value>
+  </data>
+  <data name="SaveACopy" xml:space="preserve">
+    <value>Save a Copy</value>
+  </data>
+  <data name="SaveChanges" xml:space="preserve">
+    <value>Save Changes</value>
+  </data>
+  <data name="SaveCurrentStateAsNewPreset" xml:space="preserve">
+    <value>Save Current State as New Preset</value>
+  </data>
+  <data name="SaveInfo" xml:space="preserve">
+    <value>Save Info</value>
+  </data>
+  <data name="SavePreset" xml:space="preserve">
+    <value>Save Preset</value>
+  </data>
+  <data name="SavedAScreenshotFor" xml:space="preserve">
+    <value>Saved a screenshot for “{0}”: {1}</value>
+  </data>
+  <data name="PresetSavedSummary" xml:space="preserve">
+    <value>Saved preset “{0}” with {1} enabled item(s).</value>
+  </data>
+  <data name="SavedPresets" xml:space="preserve">
+    <value>Saved Presets</value>
+  </data>
+  <data name="ScrollToZoomThenDragToPan" xml:space="preserve">
+    <value>Scroll to zoom, then drag to pan</value>
+  </data>
+  <data name="SearchAndAddMods" xml:space="preserve">
+    <value>Search and Add Mods</value>
+  </data>
+  <data name="SearchByUniqueNameCharacterOrWeapon" xml:space="preserve">
+    <value>Search by unique name, character, or weapon</value>
+  </data>
+  <data name="SearchCharactersOutfitsWeaponsOrCategories" xml:space="preserve">
+    <value>Search characters, outfits, weapons, or categories</value>
+  </data>
+  <data name="SearchModNamesFormerNamesOrPresetNames" xml:space="preserve">
+    <value>Search Mod names, former names, or preset names</value>
+  </data>
+  <data name="SearchModsOrObjects" xml:space="preserve">
+    <value>Search Mods or objects</value>
+  </data>
+  <data name="SelectACategoryAndObject" xml:space="preserve">
+    <value>Select a category and object.</value>
+  </data>
+  <data name="SelectAModToSeeItsPreview" xml:space="preserve">
+    <value>Select a Mod to see its preview.</value>
+  </data>
+  <data name="SelectAModToSeeItsPreviewLabel" xml:space="preserve">
+    <value>Select a Mod to see its preview</value>
+  </data>
+  <data name="SelectASuggestionToFillInTheCategory" xml:space="preserve">
+    <value>Select a suggestion to fill in the category and object.</value>
+  </data>
+  <data name="SelectAll" xml:space="preserve">
+    <value>Select All</value>
+  </data>
+  <data name="SelectAllInTheCurrentList" xml:space="preserve">
+    <value>Select all in the current list</value>
+  </data>
+  <data name="SelectModsFromTheListYouCanContinue" xml:space="preserve">
+    <value>Select Mods from the list. You can continue selecting in other categories.</value>
+  </data>
+  <data name="SelectMultipleModsAcrossCategories" xml:space="preserve">
+    <value>Select multiple Mods across categories</value>
+  </data>
+  <data name="SelectOneOrMoreModArchives" xml:space="preserve">
+    <value>Select one or more Mod archives</value>
+  </data>
+  <data name="SelectedCount" xml:space="preserve">
+    <value>Selected: {0}</value>
+  </data>
+  <data name="SelectedCountZero" xml:space="preserve">
+    <value>Selected: 0</value>
+  </data>
+  <data name="SelectedItems" xml:space="preserve">
+    <value>Selected Items</value>
+  </data>
+  <data name="SelectedModPreview" xml:space="preserve">
+    <value>Selected Mod Preview</value>
+  </data>
+  <data name="SelectedMods" xml:space="preserve">
+    <value>Selected Mods</value>
+  </data>
+  <data name="Settings" xml:space="preserve">
+    <value>Settings</value>
+  </data>
+  <data name="SevenZipFailed" xml:space="preserve">
+    <value>7-Zip failed (exit code {0}). {1}</value>
+  </data>
+  <data name="SevenZipUnavailable" xml:space="preserve">
+    <value>Could not start 7-Zip. Check the app's tools\7zip folder or your system's 7-Zip installation.</value>
+  </data>
+  <data name="SharedAnchorCandidates" xml:space="preserve">
+    <value>Shared anchor candidates: {0}</value>
+  </data>
+  <data name="SharedCandidates" xml:space="preserve">
+    <value>{0} (shared candidates)</value>
+  </data>
+  <data name="SharedHash" xml:space="preserve">
+    <value>{0} · Shared Hash</value>
+  </data>
+  <data name="ShowingOfTasks" xml:space="preserve">
+    <value>Showing {0} of {1} tasks.</value>
+  </data>
+  <data name="Skip" xml:space="preserve">
+    <value>Skip  {0}</value>
+  </data>
+  <data name="SkipLabel" xml:space="preserve">
+    <value>Skip</value>
+  </data>
+  <data name="SkipRemaining" xml:space="preserve">
+    <value>Skip Remaining</value>
+  </data>
+  <data name="Skipped" xml:space="preserve">
+    <value> Skipped: {0}.</value>
+  </data>
+  <data name="SkippedInvalidRecords" xml:space="preserve">
+    <value> Skipped invalid records: {0}.</value>
+  </data>
+  <data name="SomeFoldersOrINIFilesCouldNotBe" xml:space="preserve">
+    <value>Some folders or INI files could not be read. Results may be incomplete.</value>
+  </data>
+  <data name="SomeINIFilesCouldNotBeReadReview" xml:space="preserve">
+    <value>Some INI files could not be read. Review the suggestions.</value>
+  </data>
+  <data name="SomeObjectsHaveMoreThanOneEnabledMod" xml:space="preserve">
+    <value> Some objects have more than one enabled Mod. Affected objects: {0}.</value>
+  </data>
+  <data name="SomeOperationHistoryCouldNotBeSaved" xml:space="preserve">
+    <value>Some operation history could not be saved. {0}</value>
+  </data>
+  <data name="StatusDetails" xml:space="preserve">
+    <value>Details</value>
+  </data>
+  <data name="StatusArchived" xml:space="preserve">
+    <value>Archived</value>
+  </data>
+  <data name="StatusDisabled" xml:space="preserve">
+    <value>Disabled</value>
+  </data>
+  <data name="StatusEnabled" xml:space="preserve">
+    <value>Enabled</value>
+  </data>
+  <data name="StatusReadOnly" xml:space="preserve">
+    <value>Read-only</value>
+  </data>
+  <data name="StillNeedsRecovery" xml:space="preserve">
+    <value>“{0}” still needs recovery. {1}</value>
+  </data>
+  <data name="Success" xml:space="preserve">
+    <value>Success</value>
+  </data>
+  <data name="Switch" xml:space="preserve">
+    <value>Switch</value>
+  </data>
+  <data name="SwitchBlocked" xml:space="preserve">
+    <value>Switch Blocked</value>
+  </data>
+  <data name="SwitchOrManagePresets" xml:space="preserve">
+    <value>Switch or manage presets</value>
+  </data>
+  <data name="TemporaryCopy" xml:space="preserve">
+    <value>Temporary copy</value>
+  </data>
+  <data name="TheAnchorMatches" xml:space="preserve">
+    <value>The anchor matches “{0}”.</value>
+  </data>
+  <data name="TheArchiveContainsLinksOrSpecialFiles" xml:space="preserve">
+    <value>The archive contains links or special files.</value>
+  </data>
+  <data name="TheArchiveContainsLinksSpecialFilesOrEncrypted" xml:space="preserve">
+    <value>The archive contains links, special files, or encrypted entries.</value>
+  </data>
+  <data name="TheArchiveContainsUnsafeOrDuplicatePaths" xml:space="preserve">
+    <value>The archive contains unsafe or duplicate paths.</value>
+  </data>
+  <data name="TheArchiveDestinationIsOccupied" xml:space="preserve">
+    <value>The archive destination is occupied: {0}</value>
+  </data>
+  <data name="TheArchiveExceedsTheExtractionLimit" xml:space="preserve">
+    <value>The archive exceeds the extraction limit.</value>
+  </data>
+  <data name="TheArchiveFileHasChangedRefreshTheArchive" xml:space="preserve">
+    <value>The archive file has changed. Refresh the archive list and try again.</value>
+  </data>
+  <data name="TheArchiveFolderIsUnavailableItWillBe" xml:space="preserve">
+    <value>The archive folder is unavailable. It will be created when you archive a Mod.</value>
+  </data>
+  <data name="TheArchiveIsEmpty" xml:space="preserve">
+    <value>The archive is empty.</value>
+  </data>
+  <data name="TheArchiveLocationIsUnavailable" xml:space="preserve">
+    <value>The archive location is unavailable.</value>
+  </data>
+  <data name="TheArchiveLocationMustBeARegularFolder" xml:space="preserve">
+    <value>The archive location must be a regular folder.</value>
+  </data>
+  <data name="TheArchiveLocationMustBeOutsideTheMods" xml:space="preserve">
+    <value>The archive location must be outside the Mods folder.</value>
+  </data>
+  <data name="TheArchiveMustBeARegularFile" xml:space="preserve">
+    <value>The archive must be a regular file: {0}</value>
+  </data>
+  <data name="TheArchiveWasPermanentlyDeleted" xml:space="preserve">
+    <value>The archive was permanently deleted.</value>
+  </data>
+  <data name="TheClipboardDoesNotContainAnImage" xml:space="preserve">
+    <value>The clipboard does not contain an image.</value>
+  </data>
+  <data name="TheCurrentFolderOrLoadingRulesDoNot" xml:space="preserve">
+    <value>The current folder or loading rules do not support archiving.</value>
+  </data>
+  <data name="TheCurrentLoadingRulesAllowBrowsingOnly" xml:space="preserve">
+    <value> The current loading rules allow browsing only.</value>
+  </data>
+  <data name="TheCurrentLoadingRulesCannotKeepImportedFolders" xml:space="preserve">
+    <value>The current loading rules cannot keep imported folders disabled.</value>
+  </data>
+  <data name="TheCurrentModStatesAlreadyMatchThePreset" xml:space="preserve">
+    <value>The current Mod states already match the preset.</value>
+  </data>
+  <data name="TheCurrentPreviewImageCouldNotBeFound" xml:space="preserve">
+    <value>The current preview image could not be found. Refresh and try again.</value>
+  </data>
+  <data name="TheCurrentRulesDoNotSupportSwitching" xml:space="preserve">
+    <value>{0}: The current rules do not support switching</value>
+  </data>
+  <data name="TheCustomArchiveLocationMustBeAnAbsolute" xml:space="preserve">
+    <value>The custom archive location must be an absolute path.</value>
+  </data>
+  <data name="TheDestinationFolderIsOccupied" xml:space="preserve">
+    <value>{0}: The destination folder is occupied ({1})</value>
+  </data>
+  <data name="TheDestinationNameIsAlreadyInUse" xml:space="preserve">
+    <value>The destination name is already in use: {0}</value>
+  </data>
+  <data name="TheEntireSwitchWasBlocked" xml:space="preserve">
+    <value>The entire switch was blocked.</value>
+  </data>
+  <data name="TheFileDiffersFromTheOperationRecordAnd" xml:space="preserve">
+    <value>The file differs from the operation record and was left in place: {0}</value>
+  </data>
+  <data name="TheFileIsNotARecognizedZIPZ" xml:space="preserve">
+    <value>The file is not a recognized ZIP, 7z, or RAR archive.</value>
+  </data>
+  <data name="TheFolderNameWasKept" xml:space="preserve">
+    <value>The folder name was kept.</value>
+  </data>
+  <data name="TheFollowingArchiveSWillBeDeleted" xml:space="preserve">
+    <value>Delete the following archives ({0})?</value>
+  </data>
+  <data name="TheImportDirectoryContainsLinks" xml:space="preserve">
+    <value>The import directory contains links.</value>
+  </data>
+  <data name="TheImportFolderAndItsParentFoldersMust" xml:space="preserve">
+    <value>The import folder and its parent folders must not be links.</value>
+  </data>
+  <data name="TheImportFolderContainsALinkOrAn" xml:space="preserve">
+    <value>The import folder contains a link or an unsupported file name: {0}</value>
+  </data>
+  <data name="TheImportFolderContainsLinks" xml:space="preserve">
+    <value>The import folder contains links.</value>
+  </data>
+  <data name="TheImportedModFolderNameIsTooLong" xml:space="preserve">
+    <value>The imported Mod folder name is too long.</value>
+  </data>
+  <data name="TheLastInterruptedOperationWasHandled" xml:space="preserve">
+    <value>The last interrupted operation was handled.</value>
+  </data>
+  <data name="TheLibraryIsEmpty" xml:space="preserve">
+    <value>The library is empty.</value>
+  </data>
+  <data name="TheLoadingRulesChangedDuringImport" xml:space="preserve">
+    <value>The loading rules changed during import.</value>
+  </data>
+  <data name="TheLoadingRulesOrModsFolderHaveChanged" xml:space="preserve">
+    <value>The loading rules or Mods folder have changed. Refresh the workspace.</value>
+  </data>
+  <data name="TheMatchingArchiveHasChangedConfirmTheOperation" xml:space="preserve">
+    <value>The matching archive has changed. Confirm the operation again.</value>
+  </data>
+  <data name="TheMatchingArchiveHasChangedReopenEditMod" xml:space="preserve">
+    <value>The matching archive has changed. Reopen Edit Mod Info to confirm.</value>
+  </data>
+  <data name="TheMatchingModChangedWhileSavingTryAgain" xml:space="preserve">
+    <value>The matching Mod changed while saving. Try again.</value>
+  </data>
+  <data name="TheModContainsLinksResolveTheLinksBefore" xml:space="preserve">
+    <value>The Mod contains links. Resolve the links before deleting it.</value>
+  </data>
+  <data name="TheModFolderHasChangedRefreshAndTry" xml:space="preserve">
+    <value>The Mod folder has changed. Refresh and try again.</value>
+  </data>
+  <data name="TheModFolderOrLoadingRulesChangedRefresh" xml:space="preserve">
+    <value>The Mod folder or loading rules changed. Refresh and try again.</value>
+  </data>
+  <data name="TheModFolderOrStateHasChanged" xml:space="preserve">
+    <value>The Mod folder or state has changed: {0}</value>
+  </data>
+  <data name="TheModSFilesChangedDuringArchivingTry" xml:space="preserve">
+    <value>The Mod's files changed during archiving. Try again.</value>
+  </data>
+  <data name="TheModSFilesChangedWhileItWas" xml:space="preserve">
+    <value>The Mod's files changed while it was being moved out of the workspace.</value>
+  </data>
+  <data name="TheModWasRemovedFromTheWorkspaceRemaining" xml:space="preserve">
+    <value>The Mod was removed from the workspace. Remaining files are at {0}. {1}</value>
+  </data>
+  <data name="TheNewArchivePathIsOccupiedOrUnavailable" xml:space="preserve">
+    <value>The new archive path is occupied or unavailable: {0}</value>
+  </data>
+  <data name="TheNewFolderNameIsTooLong" xml:space="preserve">
+    <value>The new folder name is too long.</value>
+  </data>
+  <data name="TheOperationStillNeedsRecoveryReopenOrRefresh" xml:space="preserve">
+    <value>{0}
+The operation still needs recovery. Reopen or refresh the workspace to retry.</value>
+  </data>
+  <data name="TheOriginalArchiveNameIsOccupiedTheOld" xml:space="preserve">
+    <value>The original archive name is occupied. The old archive backup was kept.</value>
+  </data>
+  <data name="TheOriginalFolderWasReplacedByAnotherFolder" xml:space="preserve">
+    <value>The original folder was replaced by another folder.</value>
+  </data>
+  <data name="ThePresetChangedWhileYouWereEditingIt" xml:space="preserve">
+    <value>The preset changed while you were editing it. Close and reopen it.</value>
+  </data>
+  <data name="ThePresetContainsDuplicateNames" xml:space="preserve">
+    <value>{0}: The preset contains duplicate names</value>
+  </data>
+  <data name="PresetEnabledCount" xml:space="preserve">
+    <value>The preset contains {0} enabled item(s).</value>
+  </data>
+  <data name="ThePresetFolderContainsDuplicatePresetNamesResolve" xml:space="preserve">
+    <value>The preset folder contains duplicate preset names. Resolve the duplicates first.</value>
+  </data>
+  <data name="ThePreviewFolderMustBeARegularFolder" xml:space="preserve">
+    <value>The preview folder must be a regular folder inside the Mod.</value>
+  </data>
+  <data name="ThePreviewImageChangedRefreshAndTryAgain" xml:space="preserve">
+    <value>The preview image changed. Refresh and try again.</value>
+  </data>
+  <data name="ThePreviewImageMustBeARegularFile" xml:space="preserve">
+    <value>The preview image must be a regular file.</value>
+  </data>
+  <data name="TheRecoveryRecordContainsAnInvalidArchiveName" xml:space="preserve">
+    <value>The recovery record contains an invalid archive name.</value>
+  </data>
+  <data name="TheRecoveryRecordHasChangedTryRecoveryAgain" xml:space="preserve">
+    <value>The recovery record has changed. Try recovery again.</value>
+  </data>
+  <data name="TheRemainingModsInThisBatchWillStay" xml:space="preserve">
+    <value>The remaining Mods in this batch will stay unclassified: {0}</value>
+  </data>
+  <data name="TheSourceFolderChangedRefreshAndTryAgain" xml:space="preserve">
+    <value>The source folder changed. Refresh and try again.</value>
+  </data>
+  <data name="TheWorkspaceAlreadyHasAModWithThis" xml:space="preserve">
+    <value>The workspace already has a Mod with this name</value>
+  </data>
+  <data name="RestoreDuplicateMod" xml:space="preserve">
+    <value>The workspace already has a Mod with this name. Resolve the duplicate before restoring.</value>
+  </data>
+  <data name="TheWorkspaceChangedAfterThePreviewPreviewThe" xml:space="preserve">
+    <value>The workspace changed after the preview. Preview the changes again.</value>
+  </data>
+  <data name="TheWorkspaceEntryIsReadOnly" xml:space="preserve">
+    <value>The workspace entry is read-only</value>
+  </data>
+  <data name="TheWorkspaceFolderWasPermanentlyDeleted" xml:space="preserve">
+    <value>The workspace folder was permanently deleted.</value>
+  </data>
+  <data name="TheWorkspaceRootMustBeARegularFolder" xml:space="preserve">
+    <value>The workspace root must be a regular folder.</value>
+  </data>
+  <data name="TheZEntryListIsIncomplete" xml:space="preserve">
+    <value>The 7z entry list is incomplete.</value>
+  </data>
+  <data name="TheZipOperationTimedOut" xml:space="preserve">
+    <value>The 7-Zip operation timed out.</value>
+  </data>
+  <data name="ThereAreNoFilesToArchive" xml:space="preserve">
+    <value>There are no files to archive.</value>
+  </data>
+  <data name="BatchIneligibleCount" xml:space="preserve">
+    <value>This action will skip {0} ineligible item(s)</value>
+  </data>
+  <data name="ThisFolderCannotBeToggled" xml:space="preserve">
+    <value>This folder cannot be toggled.</value>
+  </data>
+  <data name="ThisModHasNoNameThatCanBe" xml:space="preserve">
+    <value>This Mod has no name that can be favorited.</value>
+  </data>
+  <data name="ThisModIsReadOnly" xml:space="preserve">
+    <value>This Mod is read-only.</value>
+  </data>
+  <data name="ThisCategoryHasNoValidFolderPrefix" xml:space="preserve">
+    <value>This category has no valid folder prefix.</value>
+  </data>
+  <data name="ThisObjectHasNoValidFolderPrefix" xml:space="preserve">
+    <value>This object has no valid folder prefix.</value>
+  </data>
+  <data name="ThisPresetNameIsAlreadyInUseChoose" xml:space="preserve">
+    <value>This preset name is already in use. Choose a different name.</value>
+  </data>
+  <data name="ThisWorkspaceHasNoOperationHistoryYet" xml:space="preserve">
+    <value>This workspace has no operation history yet.</value>
+  </data>
+  <data name="ToEnable" xml:space="preserve">
+    <value>To Enable · {0}</value>
+  </data>
+  <data name="ToggleMods" xml:space="preserve">
+    <value>Toggle Mods</value>
+  </data>
+  <data name="TotalCount" xml:space="preserve">
+    <value>Total: {0}</value>
+  </data>
+  <data name="TryAnotherCategoryOrAdjustYourSearchAnd" xml:space="preserve">
+    <value>Try another category or adjust your search and filters.</value>
+  </data>
+  <data name="UnableToVerify" xml:space="preserve">
+    <value>Unable to Verify</value>
+  </data>
+  <data name="Unclassified" xml:space="preserve">
+    <value>Unclassified  {0} → {1}</value>
+  </data>
+  <data name="UnclassifiedClassificationCouldNotBeSavedCheckPresets" xml:space="preserve">
+    <value>Unclassified  {0} → {1} (classification could not be saved; check presets or recover the interrupted operation)</value>
+  </data>
+  <data name="Unreadable" xml:space="preserve">
+    <value>Unreadable</value>
+  </data>
+  <data name="UpdatedModInformation" xml:space="preserve">
+    <value>Updated Mod information: {0}. {1} {2}</value>
+  </data>
+  <data name="UpdatedNamesFromHistory" xml:space="preserve">
+    <value>Updated names from history: {0}.</value>
+  </data>
+  <data name="UpdatedPresetReferencesUsingOperationHistory" xml:space="preserve">
+    <value>Updated preset references using operation history.</value>
+  </data>
+  <data name="UpdatedRenamedReferencesInThePreset" xml:space="preserve">
+    <value>Updated {0} renamed references in the preset.</value>
+  </data>
+  <data name="UpdatedSkipped" xml:space="preserve">
+    <value>Updated: {0}. Skipped: {1}.</value>
+  </data>
+  <data name="UpdatingWorkspace" xml:space="preserve">
+    <value>Updating Workspace</value>
+  </data>
+  <data name="UseDefaultLocation" xml:space="preserve">
+    <value>Use Default Location</value>
+  </data>
+  <data name="UseTheConfiguredInGameShortcutToReload" xml:space="preserve">
+    <value> Use the configured in-game shortcut to reload.</value>
+  </data>
+  <data name="UseTheObjectNameAsTheModFolder" xml:space="preserve">
+    <value>Use the object name as the Mod folder prefix, then refresh to see it here.</value>
+  </data>
+  <data name="UsesAFixedPath" xml:space="preserve">
+    <value>Uses a fixed path.</value>
+  </data>
+  <data name="VerifiedThatThePreviousStateWasRestored" xml:space="preserve">
+    <value>Verified that the previous state was restored.</value>
+  </data>
+  <data name="VerifyArchive" xml:space="preserve">
+    <value>Verify archive  {0} → {1}</value>
+  </data>
+  <data name="VerifyRename" xml:space="preserve">
+    <value>Verify rename  {0} → {1}</value>
+  </data>
+  <data name="ViewEdit" xml:space="preserve">
+    <value>View / Edit</value>
+  </data>
+  <data name="ViewEditPreset" xml:space="preserve">
+    <value>View / Edit Preset</value>
+  </data>
+  <data name="ViewOperationHistory" xml:space="preserve">
+    <value>View Operation History</value>
+  </data>
+  <data name="ViewUnclassified" xml:space="preserve">
+    <value>View Unclassified</value>
+  </data>
+  <data name="WindowLayout" xml:space="preserve">
+    <value>Window Layout</value>
+  </data>
+  <data name="Working" xml:space="preserve">
+    <value>Working…</value>
+  </data>
+  <data name="WorkspaceAndArchives" xml:space="preserve">
+    <value>Workspace and Archives</value>
+  </data>
+  <data name="WorkspaceEntry" xml:space="preserve">
+    <value>Workspace entry</value>
+  </data>
+  <data name="WorkspaceModMissing" xml:space="preserve">
+    <value>Workspace Mod Missing</value>
+  </data>
+  <data name="WorkspaceModMissingCouldNotReadTheArchive" xml:space="preserve">
+    <value>Workspace Mod Missing; Could Not Read the Archive Folder</value>
+  </data>
+  <data name="WorkspaceModsArchivedMods" xml:space="preserve">
+    <value>Workspace Mods: {0}. Archived Mods: {1}.</value>
+  </data>
+  <data name="WorkspaceIdentityMustBeARegularFile" xml:space="preserve">
+    <value>The .GIMIMM workspace identifier must be a regular file.</value>
+  </data>
+  <data name="WorkspaceIdentityRecreated" xml:space="preserve">
+    <value>The workspace identifier failed validation. A new identifier and data folder were created.</value>
+  </data>
+  <data name="WorkspacePathLabel" xml:space="preserve">
+    <value>Workspace  {0}</value>
+  </data>
+  <data name="WorkspacePresets" xml:space="preserve">
+    <value>Workspace Presets</value>
+  </data>
+  <data name="WorkspacePresetsLoaded" xml:space="preserve">
+    <value>Workspace presets loaded.</value>
+  </data>
+  <data name="WorkspaceStagingLocation" xml:space="preserve">
+    <value>
+Workspace staging location: {0}
+{1}</value>
+  </data>
+  <data name="Yes" xml:space="preserve">
+    <value>Yes</value>
+  </data>
+  <data name="YouCanAlsoDropArchivesOrModFolders" xml:space="preserve">
+    <value>You can also drop archives or Mod folders in the middle column</value>
+  </data>
+  <data name="ZipArchiveFormatDescription" xml:space="preserve">
+    <value>ZIP · Widely supported and usually faster to compress, with potentially larger files.</value>
+  </data>
+  <data name="ZUsuallySmallerFilesCompressionAndVerificationCan" xml:space="preserve">
+    <value>7z · Usually smaller files. Compression and verification can take longer. Requires a tool that supports 7z.</value>
+  </data>
+  <data name="ZVerificationFailedTheArchiveCouldNotBe" xml:space="preserve">
+    <value>7z verification failed. The archive could not be confirmed against the workspace copy.</value>
+  </data>
+  <data name="GentlemanMode" xml:space="preserve">
+    <value>Gentleman Mode</value>
+  </data>
+  <data name="GentlemanModeHint" xml:space="preserve">
+    <value>Hide sensitive Mods in the manager while this setting is on. In-game loading is unaffected.</value>
+  </data>
+  <data name="MarkSensitiveMod" xml:space="preserve">
+    <value>Mark as Sensitive</value>
+  </data>
+  <data name="UnmarkSensitiveMod" xml:space="preserve">
+    <value>Remove Sensitive Mark</value>
+  </data>
+  <data name="SensitiveModMarked" xml:space="preserve">
+    <value>Mod marked as sensitive.</value>
+  </data>
+  <data name="SensitiveModUnmarked" xml:space="preserve">
+    <value>Sensitive mark removed.</value>
+  </data>
+  <data name="SensitiveMods" xml:space="preserve">
+    <value>Sensitive Mods</value>
+  </data>
+  <data name="SensitiveModsHidden" xml:space="preserve">
+    <value>Gentleman Mode is on. Sensitive Mods are hidden.</value>
+  </data>
+  <data name="SensitiveModsShown" xml:space="preserve">
+    <value>Gentleman Mode is off. Sensitive Mods are visible.</value>
+  </data>
+  <data name="NoSensitiveModsYet" xml:space="preserve">
+    <value>No Sensitive Mods Yet</value>
+  </data>
+  <data name="HowToMarkSensitiveMod" xml:space="preserve">
+    <value>Use the flag next to a Mod to mark it as sensitive.</value>
+  </data>
+  <data name="CouldNotReadSensitiveMods" xml:space="preserve">
+    <value>Could not read the sensitive Mod marks.</value>
+  </data>
+  <data name="CouldNotCompleteModSwitch" xml:space="preserve">
+    <value>Could not switch Mods. Check the workspace and try again.</value>
+  </data>
+  <data name="SensitivePresetConflict" xml:space="preserve">
+    <value>This edit conflicts with a hidden Mod saved in the preset.</value>
+  </data>
+  <data name="SensitiveRecoveryChecked" xml:space="preserve">
+    <value>Interrupted file operations were checked.</value>
+  </data>
+  <data name="SensitiveRecoveryFailed" xml:space="preserve">
+    <value>Could not check or recover the interrupted operation.</value>
+  </data>
+  <data name="AutoFillFirstHashMatch" xml:space="preserve">
+    <value>Auto-fill the first hash match</value>
+  </data>
+  <data name="CancelImport" xml:space="preserve">
+    <value>Cancel Import</value>
+  </data>
+  <data name="CancelStagedImportHint" xml:space="preserve">
+    <value>Cancel the current item and end this import. Completed items are kept.</value>
+  </data>
+  <data name="ImportCancelled" xml:space="preserve">
+    <value>Import canceled.</value>
+  </data>
+  <data name="ImportCancelledCount" xml:space="preserve">
+    <value> Canceled: {0}.</value>
+  </data>
+  <data name="DoNotConfirmPreviewDeletionForRun" xml:space="preserve">
+    <value>Do not ask again until I restart the app</value>
+  </data>
+  <data name="SkipPreviewDeleteConfirmation" xml:space="preserve">
+    <value>Do not confirm preview image deletion</value>
+  </data>
+  <data name="PreviewDeleteConfirmationPreferenceSaved" xml:space="preserve">
+    <value>Preview deletion confirmation preference saved.</value>
+  </data>
+  <data name="RememberObjectFilterExpansion" xml:space="preserve">
+    <value>Remember which object filters are expanded after restart</value>
+  </data>
+  <data name="ObjectFilterExpansionPreferenceSaved" xml:space="preserve">
+    <value>Object filter expansion preference saved.</value>
+  </data>
+  <data name="AppearanceTheme" xml:space="preserve"><value>Appearance</value></data>
+  <data name="ThemeSystem" xml:space="preserve"><value>Follow system</value></data>
+  <data name="ThemeLight" xml:space="preserve"><value>Light</value></data>
+  <data name="ThemeDark" xml:space="preserve"><value>Dark</value></data>
+  <data name="DetailIniScope" xml:space="preserve">
+    <value>Checks INI files in the mod root and up to {0} subdirectory levels.</value>
+  </data>
+  <data name="HideEmptyCategories" xml:space="preserve">
+    <value>Hide empty categories</value>
+  </data>
+  <data name="HideEmptyObjects" xml:space="preserve">
+    <value>Hide objects with no Mods</value>
+  </data>
+  <data name="ExternalModRename" xml:space="preserve">
+    <value>External Mod Rename</value>
+  </data>
+  <data name="DetectedExternalModChange" xml:space="preserve">
+    <value>The Mod folder was changed outside GIMIMM.</value>
+  </data>
+</root>

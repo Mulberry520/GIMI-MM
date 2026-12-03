@@ -1,0 +1,131 @@
+<Window Style="{StaticResource {x:Type Window}}" x:Class="ModManager.ModCategoryDialog"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:local="clr-namespace:ModManager"
+        Title="{DynamicResource Loc.EditModInfo}" Width="550" Height="630" MinWidth="420" MinHeight="540"
+        WindowStartupLocation="CenterOwner" ShowInTaskbar="False">
+    <Grid Margin="18">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="*" />
+            <RowDefinition Height="Auto" />
+        </Grid.RowDefinitions>
+
+        <StackPanel>
+            <TextBlock x:Name="DialogHeading" Text="{DynamicResource Loc.EditModInfo}" FontSize="19" Style="{StaticResource Heading}" />
+            <Label Target="{Binding ElementName=Search}" Content="{DynamicResource Loc.SearchCharactersOutfitsWeaponsOrCategories}"
+                   Padding="0,0,0,5" Margin="0,12,0,0" />
+            <TextBox x:Name="Search" TextChanged="SearchChanged" PreviewKeyDown="SearchKeyPressed" />
+            <Popup x:Name="SearchPopup" Placement="Bottom" PlacementTarget="{Binding ElementName=Search}"
+                   StaysOpen="False" AllowsTransparency="True" VerticalOffset="4">
+                <Border Width="{Binding ActualWidth, ElementName=Search}" Background="{DynamicResource Surface}"
+                        BorderBrush="{DynamicResource Line}" BorderThickness="1" CornerRadius="7" Padding="4">
+                    <Grid>
+                        <ListBox x:Name="SearchResults" MaxHeight="216" BorderThickness="0"
+                                 ScrollViewer.HorizontalScrollBarVisibility="Disabled"
+                                 VirtualizingPanel.VirtualizationMode="Recycling"
+                                 AutomationProperties.Name="{DynamicResource Loc.ClassificationSearchResults}"
+                                 PreviewMouseLeftButtonUp="SearchResultClicked" PreviewKeyDown="SearchKeyPressed">
+                            <ListBox.ItemContainerStyle>
+                                <Style TargetType="ListBoxItem" BasedOn="{StaticResource MaterialDesignListBoxItem}">
+                                    <Setter Property="Padding" Value="8,6" />
+                                    <Setter Property="HorizontalContentAlignment" Value="Stretch" />
+                                </Style>
+                            </ListBox.ItemContainerStyle>
+                            <ListBox.ItemTemplate>
+                                <DataTemplate>
+                                    <DockPanel>
+                                        <TextBlock DockPanel.Dock="Right" Text="{Binding Context}" Style="{StaticResource Caption}"
+                                                   VerticalAlignment="Center" Margin="12,0,0,0" TextTrimming="CharacterEllipsis" />
+                                        <TextBlock Text="{Binding Label}" Style="{StaticResource Heading}" TextTrimming="CharacterEllipsis" />
+                                    </DockPanel>
+                                </DataTemplate>
+                            </ListBox.ItemTemplate>
+                        </ListBox>
+                        <TextBlock Text="{DynamicResource Loc.NoMatchingCategoriesOrObjects}" Margin="8,6" IsHitTestVisible="False">
+                            <TextBlock.Style>
+                                <Style TargetType="TextBlock" BasedOn="{StaticResource Caption}">
+                                    <Setter Property="Visibility" Value="Collapsed" />
+                                    <Style.Triggers>
+                                        <DataTrigger Binding="{Binding Items.Count, ElementName=SearchResults}" Value="0">
+                                            <Setter Property="Visibility" Value="Visible" />
+                                        </DataTrigger>
+                                    </Style.Triggers>
+                                </Style>
+                            </TextBlock.Style>
+                        </TextBlock>
+                    </Grid>
+                </Border>
+            </Popup>
+
+            <Grid Margin="0,12,0,0">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="150" />
+                    <ColumnDefinition Width="*" />
+                </Grid.ColumnDefinitions>
+                <StackPanel Margin="0,0,10,0">
+                    <Label Target="{Binding ElementName=CategoryChoice}" Content="{DynamicResource Loc.Category}" Padding="0,0,0,4" />
+                    <ComboBox x:Name="CategoryChoice" DisplayMemberPath="Label" SelectionChanged="CategoryChanged" />
+                </StackPanel>
+                <StackPanel x:Name="ObjectField" Grid.Column="1" Visibility="Collapsed">
+                    <Label Target="{Binding ElementName=ObjectChoice}" Content="{DynamicResource Loc.Object}" Padding="0,0,0,4" />
+                    <ComboBox x:Name="ObjectChoice" DisplayMemberPath="Label" SelectionChanged="InputChanged" />
+                </StackPanel>
+            </Grid>
+            <StackPanel x:Name="SuggestionPanel" Margin="0,10,0,0">
+                <TextBlock Text="{DynamicResource Loc.HashSuggestions}" Style="{StaticResource Heading}" />
+                <TextBlock x:Name="SuggestionNotice" Style="{StaticResource Caption}" TextWrapping="Wrap" />
+                <CheckBox x:Name="AutoFillFirstMatch" Content="{DynamicResource Loc.AutoFillFirstHashMatch}"
+                          Click="AutoFillChanged" Margin="0,5,0,0" />
+                <TextBlock x:Name="AutoFillSaveError" Foreground="{DynamicResource Danger}" TextWrapping="Wrap"
+                           Margin="0,5,0,0" Visibility="Collapsed" />
+                <ScrollViewer MaxHeight="72" VerticalScrollBarVisibility="Auto" HorizontalScrollBarVisibility="Disabled">
+                    <ItemsControl x:Name="SuggestedObjects">
+                        <ItemsControl.ItemsPanel>
+                            <ItemsPanelTemplate><WrapPanel /></ItemsPanelTemplate>
+                        </ItemsControl.ItemsPanel>
+                        <ItemsControl.ItemTemplate>
+                            <DataTemplate>
+                                <Button ToolTip="{Binding Option.Context}" Click="SelectSuggestion" Content="{Binding Caption}"
+                                        MinHeight="26" Padding="7,3" Margin="0,4,5,0" />
+                            </DataTemplate>
+                        </ItemsControl.ItemTemplate>
+                    </ItemsControl>
+                </ScrollViewer>
+            </StackPanel>
+        </StackPanel>
+
+        <DockPanel Grid.Row="1" Margin="0,12,0,12">
+            <DockPanel DockPanel.Dock="Top" Margin="0,0,0,4">
+                <TextBlock x:Name="DescriptionCount" DockPanel.Dock="Right" Style="{StaticResource Caption}"
+                           VerticalAlignment="Center" />
+                <Label Target="{Binding ElementName=DescriptionInput}" Content="{DynamicResource Loc.ModDescription}" Padding="0" />
+            </DockPanel>
+            <TextBox x:Name="DescriptionInput" AcceptsReturn="True" TextWrapping="Wrap" VerticalContentAlignment="Top"
+                     VerticalScrollBarVisibility="Auto" MinHeight="100"
+                     TextChanged="InputChanged" />
+        </DockPanel>
+
+        <StackPanel Grid.Row="2">
+            <Border CornerRadius="8" Padding="11,8" Background="{DynamicResource Surface}">
+                <StackPanel>
+                    <TextBlock Text="{DynamicResource Loc.CurrentFolder}" Style="{StaticResource Caption}" />
+                    <TextBlock x:Name="CurrentName" TextWrapping="Wrap" TextTrimming="CharacterEllipsis" MaxHeight="40"
+                               ToolTip="{Binding Text, RelativeSource={RelativeSource Self}}" />
+                    <TextBlock Text="{DynamicResource Loc.AfterSaving}" Style="{StaticResource Caption}" Margin="0,7,0,0" />
+                    <TextBlock x:Name="ProposedName" TextWrapping="Wrap" TextTrimming="CharacterEllipsis" MaxHeight="40"
+                               ToolTip="{Binding Text, RelativeSource={RelativeSource Self}}" />
+                </StackPanel>
+            </Border>
+            <CheckBox x:Name="SyncArchiveOption" Content="{DynamicResource Loc.RenameMatchingArchivesToo}" Visibility="Collapsed" Margin="0,8,0,0" />
+            <TextBlock x:Name="Notice" Style="{StaticResource Caption}" TextWrapping="Wrap" Margin="0,7,0,0" />
+            <WrapPanel HorizontalAlignment="Right" Margin="0,8,0,0">
+                <Button x:Name="CancelButton" IsCancel="True" Content="{DynamicResource Loc.Cancel}" Margin="0,0,8,4" />
+                <Button x:Name="SkipButton" Content="{DynamicResource Loc.SkipLabel}" Click="SkipItem" Visibility="Collapsed" Margin="0,0,8,4" />
+                <Button x:Name="SkipRemainingButton" Content="{DynamicResource Loc.SkipRemaining}" Click="SkipRest" Visibility="Collapsed" Margin="0,0,8,4" />
+                <Button x:Name="ApplyButton" Style="{StaticResource PrimaryAction}" IsDefault="True" Margin="0,0,0,4"
+                        IsEnabled="False" Click="Apply" Content="{DynamicResource Loc.SaveChanges}" />
+            </WrapPanel>
+        </StackPanel>
+    </Grid>
+</Window>

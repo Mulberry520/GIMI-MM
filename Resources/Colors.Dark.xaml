@@ -1,0 +1,28 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+    <SolidColorBrush x:Key="Canvas" Color="#101318" />
+    <SolidColorBrush x:Key="Surface" Color="#191C20" />
+    <SolidColorBrush x:Key="Text" Color="#E1E2E8" />
+    <SolidColorBrush x:Key="Muted" Color="#C1C7D4" />
+    <SolidColorBrush x:Key="Line" Color="#424752" />
+    <SolidColorBrush x:Key="Hover" Color="#2C3037" />
+    <SolidColorBrush x:Key="Accent" Color="#A8C7FA" />
+    <SolidColorBrush x:Key="OnAccent" Color="#062E6F" />
+    <SolidColorBrush x:Key="AccentWash" Color="#244574" />
+    <SolidColorBrush x:Key="Sidebar" Color="#171B22" />
+    <SolidColorBrush x:Key="SidebarText" Color="#E1E2E8" />
+    <SolidColorBrush x:Key="SidebarMuted" Color="#BCC7D7" />
+    <SolidColorBrush x:Key="SidebarLine" Color="#383F48" />
+    <SolidColorBrush x:Key="Positive" Color="#80DBA2" />
+    <SolidColorBrush x:Key="PositiveWash" Color="#153D29" />
+    <SolidColorBrush x:Key="Danger" Color="#FFB4AB" />
+    <SolidColorBrush x:Key="Warning" Color="#FFBE70" />
+    <SolidColorBrush x:Key="FavoriteStar" Color="#FFD34F" />
+    <SolidColorBrush x:Key="Outline" Color="#9198A5" />
+    <SolidColorBrush x:Key="InactiveStatus" Color="#9FC6FF" />
+    <SolidColorBrush x:Key="InactiveStatusWash" Color="#20365B" />
+    <SolidColorBrush x:Key="NeutralStatus" Color="#C2C5CA" />
+    <SolidColorBrush x:Key="NeutralStatusWash" Color="#34373C" />
+    <SolidColorBrush x:Key="TonalSurface" Color="#252A31" />
+    <SolidColorBrush x:Key="ScrollGrip" Color="#9199A6" />
+</ResourceDictionary>

@@ -1,0 +1,7 @@
+bin/
+obj/
+.vs/
+*.user
+/tools/7zip/
+/Resources/ObjectArt/
+/Resources/IdleImages/

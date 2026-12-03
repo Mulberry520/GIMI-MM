@@ -1,0 +1,5603 @@
+{
+  "objects": [
+    {
+      "id": "Absolution",
+      "kind": "weapon",
+      "names": {
+        "en": "Absolution",
+        "zh-CN": "赦罪"
+      },
+      "facets": {
+        "weaponType": "Sword",
+        "rarity": 5,
+        "property": "CRIT DMG"
+      }
+    },
+    {
+      "id": "Aether",
+      "kind": "character",
+      "names": {
+        "en": "Aether",
+        "zh-CN": "空"
+      },
+      "facets": {
+        "element": "",
+        "weaponType": "Sword",
+        "rarity": 5,
+        "region": "Other"
+      },
+      "aliase": [
+        "Traveler"
+      ]
+    },
+    {
+      "id": "Aether-AsHeavenAndEarthAreMadeAnew",
+      "kind": "outfit",
+      "names": {
+        "en": "As Heaven and Earth Are Made Anew",
+        "zh-CN": "复地重天"
+      },
+      "facets": {
+        "rarity": 4
+      },
+      "ownerId": "Aether"
+    },
+    {
+      "id": "Aino",
+      "kind": "character",
+      "names": {
+        "en": "Aino",
+        "zh-CN": "爱诺"
+      },
+      "facets": {
+        "element": "Hydro",
+        "weaponType": "Claymore",
+        "rarity": 4,
+        "region": "Nod-Krai",
+        "property": "Elemental Mastery"
+      }
+    },
+    {
+      "id": "Akuoumaru",
+      "kind": "weapon",
+      "names": {
+        "en": "Akuoumaru",
+        "zh-CN": "恶王丸"
+      },
+      "facets": {
+        "weaponType": "Claymore",
+        "rarity": 4,
+        "property": "ATK Percentage"
+      }
+    },
+    {
+      "id": "Albedo",
+      "kind": "character",
+      "names": {
+        "en": "Albedo",
+        "zh-CN": "阿贝多"
+      },
+      "facets": {
+        "element": "Geo",
+        "weaponType": "Sword",
+        "rarity": 5,
+        "region": "Mondstadt",
+        "property": "Geo DMG Bonus"
+      }
+    },
+    {
+      "id": "Alhaitham",
+      "kind": "character",
+      "names": {
+        "en": "Alhaitham",
+        "zh-CN": "艾尔海森"
+      },
+      "facets": {
+        "element": "Dendro",
+        "weaponType": "Sword",
+        "rarity": 5,
+        "region": "Sumeru",
+        "property": "Dendro DMG Bonus"
+      }
+    },
+    {
+      "id": "AlleyHunter",
+      "kind": "weapon",
+      "names": {
+        "en": "Alley Hunter",
+        "zh-CN": "暗巷猎手"
+      },
+      "facets": {
+        "weaponType": "Bow",
+        "rarity": 4,
+        "property": "ATK Percentage"
+      }
+    },
+    {
+      "id": "Aloy",
+      "kind": "character",
+      "names": {
+        "en": "Aloy",
+        "zh-CN": "埃洛伊"
+      },
+      "facets": {
+        "element": "Cryo",
+        "weaponType": "Bow",
+        "rarity": 5,
+        "property": "Cryo DMG Bonus",
+        "region": "Other"
+      }
+    },
+    {
+      "id": "Alyosha",
+      "kind": "character",
+      "names": {
+        "en": "Alyosha",
+        "zh-CN": "阿罗夏"
+      },
+      "facets": {
+        "element": "Electro",
+        "weaponType": "Polearm",
+        "rarity": 4,
+        "region": "Snezhnaya",
+        "property": "Energy Recharge"
+      }
+    },
+    {
+      "id": "Amber",
+      "kind": "character",
+      "names": {
+        "en": "Amber",
+        "zh-CN": "安柏"
+      },
+      "facets": {
+        "element": "Pyro",
+        "weaponType": "Bow",
+        "rarity": 4,
+        "region": "Mondstadt",
+        "property": "ATK"
+      }
+    },
+    {
+      "id": "Amber-100Outrider",
+      "kind": "outfit",
+      "names": {
+        "en": "100% Outrider",
+        "zh-CN": "100%侦察骑士"
+      },
+      "facets": {
+        "rarity": 4
+      },
+      "ownerId": "Amber"
+    },
+    {
+      "id": "AmenomaKageuchi",
+      "kind": "weapon",
+      "names": {
+        "en": "Amenoma Kageuchi",
+        "zh-CN": "天目影打刀"
+      },
+      "facets": {
+        "weaponType": "Sword",
+        "rarity": 4,
+        "property": "ATK Percentage"
+      }
+    },
+    {
+      "id": "AmosBow",
+      "kind": "weapon",
+      "names": {
+        "en": "Amos' Bow",
+        "zh-CN": "阿莫斯之弓"
+      },
+      "facets": {
+        "weaponType": "Bow",
+        "rarity": 5,
+        "property": "ATK Percentage"
+      }
+    },
+    {
+      "id": "Anastasya",
+      "kind": "character",
+      "names": {
+        "en": "Anastasya",
+        "zh-CN": "安娜丝塔夏"
+      },
+      "facets": {
+        "element": "Cryo",
+        "rarity": 5,
+        "region": "Snezhnaya"
+      }
+    },
+    {
+      "id": "AngelosHeptades",
+      "kind": "weapon",
+      "names": {
+        "en": "Angelos' Heptades",
+        "zh-CN": "尘光七谕"
+      },
+      "facets": {
+        "weaponType": "Catalyst",
+        "rarity": 5,
+        "property": "ATK Percentage"
+      }
+    },
+    {
+      "id": "ApprenticesNotes",
+      "kind": "weapon",
+      "names": {
+        "en": "Apprentice's Notes",
+        "zh-CN": "学徒笔记"
+      },
+      "facets": {
+        "weaponType": "Catalyst",
+        "rarity": 1
+      }
+    },
+    {
+      "id": "AquaSimulacra",
+      "kind": "weapon",
+      "names": {
+        "en": "Aqua Simulacra",
+        "zh-CN": "若水"
+      },
+      "facets": {
+        "weaponType": "Bow",
+        "rarity": 5,
+        "property": "CRIT DMG"
+      }
+    },
+    {
+      "id": "AquilaFavonia",
+      "kind": "weapon",
+      "names": {
+        "en": "Aquila Favonia",
+        "zh-CN": "风鹰剑"
+      },
+      "facets": {
+        "weaponType": "Sword",
+        "rarity": 5,
+        "property": "Physical DMG Bonus"
+      }
+    },
+    {
+      "id": "AratakiItto",
+      "kind": "character",
+      "names": {
+        "en": "Arataki Itto",
+        "zh-CN": "荒泷一斗"
+      },
+      "facets": {
+        "element": "Geo",
+        "weaponType": "Claymore",
+        "rarity": 5,
+        "region": "Inazuma",
+        "property": "CRIT Rate"
+      }
+    },
+    {
+      "id": "Arlecchino",
+      "kind": "character",
+      "names": {
+        "en": "Arlecchino",
+        "zh-CN": "阿蕾奇诺"
+      },
+      "facets": {
+        "element": "Pyro",
+        "weaponType": "Polearm",
+        "rarity": 5,
+        "region": "Snezhnaya",
+        "property": "CRIT DMG"
+      }
+    },
+    {
+      "id": "AshGravenDrinkingHorn",
+      "kind": "weapon",
+      "names": {
+        "en": "Ash-Graven Drinking Horn",
+        "zh-CN": "苍纹角杯"
+      },
+      "facets": {
+        "weaponType": "Catalyst",
+        "rarity": 4,
+        "property": "HP Percentage"
+      }
+    },
+    {
+      "id": "AstralVulturesCrimsonPlumage",
+      "kind": "weapon",
+      "names": {
+        "en": "Astral Vulture's Crimson Plumage",
+        "zh-CN": "星鹫赤羽"
+      },
+      "facets": {
+        "weaponType": "Bow",
+        "rarity": 5,
+        "property": "CRIT DMG"
+      }
+    },
+    {
+      "id": "ATeaspoonOfTranscendence",
+      "kind": "weapon",
+      "names": {
+        "en": "A Teaspoon of Transcendence",
+        "zh-CN": "超越之匙"
+      },
+      "facets": {
+        "weaponType": "Claymore",
+        "rarity": 5,
+        "property": "CRIT DMG"
+      }
+    },
+    {
+      "id": "AthameArtis",
+      "kind": "weapon",
+      "names": {
+        "en": "Athame Artis",
+        "zh-CN": "黑蚀"
+      },
+      "facets": {
+        "weaponType": "Sword",
+        "rarity": 5,
+        "property": "CRIT Rate"
+      }
+    },
+    {
+      "id": "AThousandBlazingSuns",
+      "kind": "weapon",
+      "names": {
+        "en": "A Thousand Blazing Suns",
+        "zh-CN": "焚曜千阳"
+      },
+      "facets": {
+        "weaponType": "Claymore",
+        "rarity": 5,
+        "property": "CRIT Rate"
+      }
+    },
+    {
+      "id": "AThousandFloatingDreams",
+      "kind": "weapon",
+      "names": {
+        "en": "A Thousand Floating Dreams",
+        "zh-CN": "千夜浮梦"
+      },
+      "facets": {
+        "weaponType": "Catalyst",
+        "rarity": 5,
+        "property": "Elemental Mastery"
+      }
+    },
+    {
+      "id": "Azurelight",
+      "kind": "weapon",
+      "names": {
+        "en": "Azurelight",
+        "zh-CN": "苍耀"
+      },
+      "facets": {
+        "weaponType": "Sword",
+        "rarity": 5,
+        "property": "CRIT Rate"
+      }
+    },
+    {
+      "id": "Baizhu",
+      "kind": "character",
+      "names": {
+        "en": "Baizhu",
+        "zh-CN": "白术"
+      },
+      "facets": {
+        "element": "Dendro",
+        "weaponType": "Catalyst",
+        "rarity": 5,
+        "region": "Liyue",
+        "property": "HP"
+      }
+    },
+    {
+      "id": "BalladOfTheBoundlessBlue",
+      "kind": "weapon",
+      "names": {
+        "en": "Ballad of the Boundless Blue",
+        "zh-CN": "无垠蔚蓝之歌"
+      },
+      "facets": {
+        "weaponType": "Catalyst",
+        "rarity": 4,
+        "property": "Energy Recharge"
+      }
+    },
+    {
+      "id": "BalladOfTheFjords",
+      "kind": "weapon",
+      "names": {
+        "en": "Ballad of the Fjords",
+        "zh-CN": "峡湾长歌"
+      },
+      "facets": {
+        "weaponType": "Polearm",
+        "rarity": 4,
+        "property": "CRIT Rate"
+      }
+    },
+    {
+      "id": "Barbara",
+      "kind": "character",
+      "names": {
+        "en": "Barbara",
+        "zh-CN": "芭芭拉"
+      },
+      "facets": {
+        "element": "Hydro",
+        "weaponType": "Catalyst",
+        "rarity": 4,
+        "region": "Mondstadt",
+        "property": "HP"
+      }
+    },
+    {
+      "id": "Barbara-SummertimeSparkle",
+      "kind": "outfit",
+      "names": {
+        "en": "Summertime Sparkle",
+        "zh-CN": "闪耀协奏"
+      },
+      "facets": {
+        "rarity": 4
+      },
+      "ownerId": "Barbara"
+    },
+    {
+      "id": "BeaconOfTheReedSea",
+      "kind": "weapon",
+      "names": {
+        "en": "Beacon of the Reed Sea",
+        "zh-CN": "苇海信标"
+      },
+      "facets": {
+        "weaponType": "Claymore",
+        "rarity": 5,
+        "property": "CRIT Rate"
+      }
+    },
+    {
+      "id": "BeginnersProtector",
+      "kind": "weapon",
+      "names": {
+        "en": "Beginner's Protector",
+        "zh-CN": "新手长枪"
+      },
+      "facets": {
+        "weaponType": "Polearm",
+        "rarity": 1
+      }
+    },
+    {
+      "id": "Beidou",
+      "kind": "character",
+      "names": {
+        "en": "Beidou",
+        "zh-CN": "北斗"
+      },
+      "facets": {
+        "element": "Electro",
+        "weaponType": "Claymore",
+        "rarity": 4,
+        "region": "Liyue",
+        "property": "Electro DMG Bonus"
+      }
+    },
+    {
+      "id": "Bennett",
+      "kind": "character",
+      "names": {
+        "en": "Bennett",
+        "zh-CN": "班尼特"
+      },
+      "facets": {
+        "element": "Pyro",
+        "weaponType": "Sword",
+        "rarity": 4,
+        "region": "Mondstadt",
+        "property": "Energy Recharge"
+      }
+    },
+    {
+      "id": "Bennett-AdventuresInBlazingHue",
+      "kind": "outfit",
+      "names": {
+        "en": "Adventures in Blazing Hue",
+        "zh-CN": "炽绘奇旅"
+      },
+      "facets": {
+        "rarity": 4
+      },
+      "ownerId": "Bennett"
+    },
+    {
+      "id": "BeyondTheChrysalis",
+      "kind": "weapon",
+      "names": {
+        "en": "Beyond the Chrysalis",
+        "zh-CN": "蝶变"
+      },
+      "facets": {
+        "weaponType": "Sword",
+        "rarity": 5,
+        "property": "CRIT DMG"
+      }
+    },
+    {
+      "id": "BlackcliffAgate",
+      "kind": "weapon",
+      "names": {
+        "en": "Blackcliff Agate",
+        "zh-CN": "黑岩绯玉"
+      },
+      "facets": {
+        "weaponType": "Catalyst",
+        "rarity": 4,
+        "property": "CRIT DMG"
+      }
+    },
+    {
+      "id": "BlackcliffLongsword",
+      "kind": "weapon",
+      "names": {
+        "en": "Blackcliff Longsword",
+        "zh-CN": "黑岩长剑"
+      },
+      "facets": {
+        "weaponType": "Sword",
+        "rarity": 4,
+        "property": "CRIT DMG"
+      }
+    },
+    {
+      "id": "BlackcliffPole",
+      "kind": "weapon",
+      "names": {
+        "en": "Blackcliff Pole",
+        "zh-CN": "黑岩刺枪"
+      },
+      "facets": {
+        "weaponType": "Polearm",
+        "rarity": 4,
+        "property": "CRIT DMG"
+      }
+    },
+    {
+      "id": "BlackcliffSlasher",
+      "kind": "weapon",
+      "names": {
+        "en": "Blackcliff Slasher",
+        "zh-CN": "黑岩斩刀"
+      },
+      "facets": {
+        "weaponType": "Claymore",
+        "rarity": 4,
+        "property": "CRIT DMG"
+      }
+    },
+    {
+      "id": "BlackcliffWarbow",
+      "kind": "weapon",
+      "names": {
+        "en": "Blackcliff Warbow",
+        "zh-CN": "黑岩战弓"
+      },
+      "facets": {
+        "weaponType": "Bow",
+        "rarity": 4,
+        "property": "CRIT DMG"
+      }
+    },
+    {
+      "id": "BlackmarrowLantern",
+      "kind": "weapon",
+      "names": {
+        "en": "Blackmarrow Lantern",
+        "zh-CN": "乌髓孑灯"
+      },
+      "facets": {
+        "weaponType": "Catalyst",
+        "rarity": 4,
+        "property": "Elemental Mastery"
+      }
+    },
+    {
+      "id": "BlackTassel",
+      "kind": "weapon",
+      "names": {
+        "en": "Black Tassel",
+        "zh-CN": "黑缨枪"
+      },
+      "facets": {
+        "weaponType": "Polearm",
+        "rarity": 3,
+        "property": "HP Percentage"
+      }
+    },
+    {
+      "id": "BladeOfAtonement",
+      "kind": "weapon",
+      "names": {
+        "en": "Blade of Atonement",
+        "zh-CN": "救赎之斩"
+      },
+      "facets": {
+        "weaponType": "Claymore",
+        "rarity": 4,
+        "property": "ATK Percentage"
+      }
+    },
+    {
+      "id": "BloodsoakedRuins",
+      "kind": "weapon",
+      "names": {
+        "en": "Bloodsoaked Ruins",
+        "zh-CN": "血染荒城"
+      },
+      "facets": {
+        "weaponType": "Polearm",
+        "rarity": 5,
+        "property": "CRIT Rate"
+      }
+    },
+    {
+      "id": "BloodtaintedGreatsword",
+      "kind": "weapon",
+      "names": {
+        "en": "Bloodtainted Greatsword",
+        "zh-CN": "沐浴龙血的剑"
+      },
+      "facets": {
+        "weaponType": "Claymore",
+        "rarity": 3,
+        "property": "Elemental Mastery"
+      }
+    },
+    {
+      "id": "BreezeborneRefrain",
+      "kind": "weapon",
+      "names": {
+        "en": "Breezeborne Refrain",
+        "zh-CN": "柔风游弦"
+      },
+      "facets": {
+        "weaponType": "Bow",
+        "rarity": 4,
+        "property": "CRIT Rate"
+      }
+    },
+    {
+      "id": "CalamityOfEshu",
+      "kind": "weapon",
+      "names": {
+        "en": "Calamity of Eshu",
+        "zh-CN": "厄水之祸"
+      },
+      "facets": {
+        "weaponType": "Sword",
+        "rarity": 4,
+        "property": "ATK Percentage"
+      }
+    },
+    {
+      "id": "CalamityQueller",
+      "kind": "weapon",
+      "names": {
+        "en": "Calamity Queller",
+        "zh-CN": "息灾"
+      },
+      "facets": {
+        "weaponType": "Polearm",
+        "rarity": 5,
+        "property": "ATK Percentage"
+      }
+    },
+    {
+      "id": "Candace",
+      "kind": "character",
+      "names": {
+        "en": "Candace",
+        "zh-CN": "坎蒂丝"
+      },
+      "facets": {
+        "element": "Hydro",
+        "weaponType": "Polearm",
+        "rarity": 4,
+        "region": "Sumeru",
+        "property": "HP"
+      }
+    },
+    {
+      "id": "CashflowSupervision",
+      "kind": "weapon",
+      "names": {
+        "en": "Cashflow Supervision",
+        "zh-CN": "金流监督"
+      },
+      "facets": {
+        "weaponType": "Catalyst",
+        "rarity": 5,
+        "property": "CRIT Rate"
+      }
+    },
+    {
+      "id": "ChainBreaker",
+      "kind": "weapon",
+      "names": {
+        "en": "Chain Breaker",
+        "zh-CN": "碎链"
+      },
+      "facets": {
+        "weaponType": "Bow",
+        "rarity": 4,
+        "property": "ATK Percentage"
+      }
+    },
+    {
+      "id": "Charlotte",
+      "kind": "character",
+      "names": {
+        "en": "Charlotte",
+        "zh-CN": "夏洛蒂"
+      },
+      "facets": {
+        "element": "Cryo",
+        "weaponType": "Catalyst",
+        "rarity": 4,
+        "region": "Fontaine",
+        "property": "ATK"
+      }
+    },
+    {
+      "id": "Charlotte-HurlockVariations",
+      "kind": "outfit",
+      "names": {
+        "en": "Hurlock Variations",
+        "zh-CN": "赫尔洛克变奏曲"
+      },
+      "facets": {
+        "rarity": 4
+      },
+      "ownerId": "Charlotte"
+    },
+    {
+      "id": "Chasca",
+      "kind": "character",
+      "names": {
+        "en": "Chasca",
+        "zh-CN": "恰斯卡"
+      },
+      "facets": {
+        "element": "Anemo",
+        "weaponType": "Bow",
+        "rarity": 5,
+        "region": "Natlan",
+        "property": "CRIT Rate"
+      }
+    },
+    {
+      "id": "Chevreuse",
+      "kind": "character",
+      "names": {
+        "en": "Chevreuse",
+        "zh-CN": "夏沃蕾"
+      },
+      "facets": {
+        "element": "Pyro",
+        "weaponType": "Polearm",
+        "rarity": 4,
+        "region": "Fontaine",
+        "property": "HP"
+      }
+    },
+    {
+      "id": "Chiori",
+      "kind": "character",
+      "names": {
+        "en": "Chiori",
+        "zh-CN": "千织"
+      },
+      "facets": {
+        "element": "Geo",
+        "weaponType": "Sword",
+        "rarity": 5,
+        "region": "Inazuma",
+        "property": "CRIT Rate"
+      }
+    },
+    {
+      "id": "Chongyun",
+      "kind": "character",
+      "names": {
+        "en": "Chongyun",
+        "zh-CN": "重云"
+      },
+      "facets": {
+        "element": "Cryo",
+        "weaponType": "Claymore",
+        "rarity": 4,
+        "region": "Liyue",
+        "property": "ATK"
+      }
+    },
+    {
+      "id": "CinnabarSpindle",
+      "kind": "weapon",
+      "names": {
+        "en": "Cinnabar Spindle",
+        "zh-CN": "辰砂之纺锤"
+      },
+      "facets": {
+        "weaponType": "Sword",
+        "rarity": 4,
+        "property": "DEF Percentage"
+      }
+    },
+    {
+      "id": "Citlali",
+      "kind": "character",
+      "names": {
+        "en": "Citlali",
+        "zh-CN": "茜特菈莉"
+      },
+      "facets": {
+        "element": "Cryo",
+        "weaponType": "Catalyst",
+        "rarity": 5,
+        "region": "Natlan",
+        "property": "Elemental Mastery"
+      }
+    },
+    {
+      "id": "Citlali-WhispersOfStarsAndSmoke",
+      "kind": "outfit",
+      "names": {
+        "en": "Whispers of Stars and Smoke",
+        "zh-CN": "星与烟帷的夜语"
+      },
+      "facets": {
+        "rarity": 4
+      },
+      "ownerId": "Citlali"
+    },
+    {
+      "id": "ClashOfKings",
+      "kind": "weapon",
+      "names": {
+        "en": "Clash of Kings",
+        "zh-CN": "群王局戏"
+      },
+      "facets": {
+        "weaponType": "Catalyst",
+        "rarity": 4,
+        "property": "CRIT Rate"
+      }
+    },
+    {
+      "id": "Clorinde",
+      "kind": "character",
+      "names": {
+        "en": "Clorinde",
+        "zh-CN": "克洛琳德"
+      },
+      "facets": {
+        "element": "Electro",
+        "weaponType": "Sword",
+        "rarity": 5,
+        "region": "Fontaine",
+        "property": "CRIT Rate"
+      }
+    },
+    {
+      "id": "Cloudforged",
+      "kind": "weapon",
+      "names": {
+        "en": "Cloudforged",
+        "zh-CN": "筑云"
+      },
+      "facets": {
+        "weaponType": "Bow",
+        "rarity": 4,
+        "property": "Elemental Mastery"
+      }
+    },
+    {
+      "id": "Collei",
+      "kind": "character",
+      "names": {
+        "en": "Collei",
+        "zh-CN": "柯莱"
+      },
+      "facets": {
+        "element": "Dendro",
+        "weaponType": "Bow",
+        "rarity": 4,
+        "region": "Sumeru",
+        "property": "ATK"
+      }
+    },
+    {
+      "id": "Columbina",
+      "kind": "character",
+      "names": {
+        "en": "Columbina",
+        "zh-CN": "哥伦比娅"
+      },
+      "facets": {
+        "element": "Hydro",
+        "weaponType": "Catalyst",
+        "rarity": 5,
+        "region": "Nod-Krai",
+        "property": "CRIT Rate"
+      }
+    },
+    {
+      "id": "CompoundBow",
+      "kind": "weapon",
+      "names": {
+        "en": "Compound Bow",
+        "zh-CN": "钢轮弓"
+      },
+      "facets": {
+        "weaponType": "Bow",
+        "rarity": 4,
+        "property": "Physical DMG Bonus"
+      }
+    },
+    {
+      "id": "CoolSteel",
+      "kind": "weapon",
+      "names": {
+        "en": "Cool Steel",
+        "zh-CN": "冷刃"
+      },
+      "facets": {
+        "weaponType": "Sword",
+        "rarity": 3,
+        "property": "ATK Percentage"
+      }
+    },
+    {
+      "id": "CovenantOfFrostAndSnow",
+      "kind": "weapon",
+      "names": {
+        "en": "Covenant of Frost and Snow",
+        "zh-CN": "霜雪誓约"
+      },
+      "facets": {
+        "weaponType": "Bow",
+        "rarity": 4,
+        "property": "DEF Percentage"
+      }
+    },
+    {
+      "id": "CranesEchoingCall",
+      "kind": "weapon",
+      "names": {
+        "en": "Crane's Echoing Call",
+        "zh-CN": "鹤鸣余音"
+      },
+      "facets": {
+        "weaponType": "Catalyst",
+        "rarity": 5,
+        "property": "ATK Percentage"
+      }
+    },
+    {
+      "id": "CrescentPike",
+      "kind": "weapon",
+      "names": {
+        "en": "Crescent Pike",
+        "zh-CN": "流月针"
+      },
+      "facets": {
+        "weaponType": "Polearm",
+        "rarity": 4,
+        "property": "Physical DMG Bonus"
+      }
+    },
+    {
+      "id": "CrimsonMoonsSemblance",
+      "kind": "weapon",
+      "names": {
+        "en": "Crimson Moon’s Semblance",
+        "zh-CN": "赤月之形"
+      },
+      "facets": {
+        "weaponType": "Polearm",
+        "rarity": 5,
+        "property": "CRIT Rate"
+      }
+    },
+    {
+      "id": "Cyno",
+      "kind": "character",
+      "names": {
+        "en": "Cyno",
+        "zh-CN": "赛诺"
+      },
+      "facets": {
+        "element": "Electro",
+        "weaponType": "Polearm",
+        "rarity": 5,
+        "region": "Sumeru",
+        "property": "CRIT DMG"
+      }
+    },
+    {
+      "id": "Dahlia",
+      "kind": "character",
+      "names": {
+        "en": "Dahlia",
+        "zh-CN": "塔利雅"
+      },
+      "facets": {
+        "element": "Hydro",
+        "weaponType": "Sword",
+        "rarity": 4,
+        "region": "Mondstadt",
+        "property": "HP"
+      }
+    },
+    {
+      "id": "Danica",
+      "kind": "character",
+      "names": {
+        "en": "Danica",
+        "zh-CN": "达妮卡"
+      },
+      "facets": {
+        "element": "Electro",
+        "rarity": 5,
+        "region": "Snezhnaya"
+      }
+    },
+    {
+      "id": "DarkIronSword",
+      "kind": "weapon",
+      "names": {
+        "en": "Dark Iron Sword",
+        "zh-CN": "暗铁剑"
+      },
+      "facets": {
+        "weaponType": "Sword",
+        "rarity": 3,
+        "property": "Elemental Mastery"
+      }
+    },
+    {
+      "id": "DawningFrost",
+      "kind": "weapon",
+      "names": {
+        "en": "Dawning Frost",
+        "zh-CN": "霜辰"
+      },
+      "facets": {
+        "weaponType": "Catalyst",
+        "rarity": 4,
+        "property": "CRIT DMG"
+      }
+    },
+    {
+      "id": "Deathmatch",
+      "kind": "weapon",
+      "names": {
+        "en": "Deathmatch",
+        "zh-CN": "决斗之枪"
+      },
+      "facets": {
+        "weaponType": "Polearm",
+        "rarity": 4,
+        "property": "CRIT Rate"
+      }
+    },
+    {
+      "id": "DebateClub",
+      "kind": "weapon",
+      "names": {
+        "en": "Debate Club",
+        "zh-CN": "以理服人"
+      },
+      "facets": {
+        "weaponType": "Claymore",
+        "rarity": 3,
+        "property": "ATK Percentage"
+      }
+    },
+    {
+      "id": "Dehya",
+      "kind": "character",
+      "names": {
+        "en": "Dehya",
+        "zh-CN": "迪希雅"
+      },
+      "facets": {
+        "element": "Pyro",
+        "weaponType": "Claymore",
+        "rarity": 5,
+        "region": "Sumeru",
+        "property": "HP"
+      }
+    },
+    {
+      "id": "DialoguesOfTheDesertSages",
+      "kind": "weapon",
+      "names": {
+        "en": "Dialogues of the Desert Sages",
+        "zh-CN": "沙中伟贤的对答"
+      },
+      "facets": {
+        "weaponType": "Polearm",
+        "rarity": 4,
+        "property": "HP Percentage"
+      }
+    },
+    {
+      "id": "Diluc",
+      "kind": "character",
+      "names": {
+        "en": "Diluc",
+        "zh-CN": "迪卢克"
+      },
+      "facets": {
+        "element": "Pyro",
+        "weaponType": "Claymore",
+        "rarity": 5,
+        "region": "Mondstadt",
+        "property": "CRIT Rate"
+      }
+    },
+    {
+      "id": "Diluc-RedDeadOfNight",
+      "kind": "outfit",
+      "names": {
+        "en": "Red Dead of Night",
+        "zh-CN": "殷红终夜"
+      },
+      "facets": {
+        "rarity": 5
+      },
+      "ownerId": "Diluc"
+    },
+    {
+      "id": "Diona",
+      "kind": "character",
+      "names": {
+        "en": "Diona",
+        "zh-CN": "迪奥娜"
+      },
+      "facets": {
+        "element": "Cryo",
+        "weaponType": "Bow",
+        "rarity": 4,
+        "region": "Mondstadt",
+        "property": "Cryo DMG Bonus"
+      }
+    },
+    {
+      "id": "DisasterAndRemorse",
+      "kind": "weapon",
+      "names": {
+        "en": "Disaster and Remorse",
+        "zh-CN": "灾悔"
+      },
+      "facets": {
+        "weaponType": "Polearm",
+        "rarity": 5,
+        "property": "CRIT Rate"
+      }
+    },
+    {
+      "id": "DodocoTales",
+      "kind": "weapon",
+      "names": {
+        "en": "Dodoco Tales",
+        "zh-CN": "嘟嘟可故事集"
+      },
+      "facets": {
+        "weaponType": "Catalyst",
+        "rarity": 4,
+        "property": "ATK Percentage"
+      }
+    },
+    {
+      "id": "Dori",
+      "kind": "character",
+      "names": {
+        "en": "Dori",
+        "zh-CN": "多莉"
+      },
+      "facets": {
+        "element": "Electro",
+        "weaponType": "Claymore",
+        "rarity": 4,
+        "region": "Sumeru",
+        "property": "HP"
+      }
+    },
+    {
+      "id": "DragonsBane",
+      "kind": "weapon",
+      "names": {
+        "en": "Dragon's Bane",
+        "zh-CN": "匣里灭辰"
+      },
+      "facets": {
+        "weaponType": "Polearm",
+        "rarity": 4,
+        "property": "Elemental Mastery"
+      }
+    },
+    {
+      "id": "DragonspineSpear",
+      "kind": "weapon",
+      "names": {
+        "en": "Dragonspine Spear",
+        "zh-CN": "龙脊长枪"
+      },
+      "facets": {
+        "weaponType": "Polearm",
+        "rarity": 4,
+        "property": "Physical DMG Bonus"
+      }
+    },
+    {
+      "id": "DullBlade",
+      "kind": "weapon",
+      "names": {
+        "en": "Dull Blade",
+        "zh-CN": "无锋剑"
+      },
+      "facets": {
+        "weaponType": "Sword",
+        "rarity": 1
+      }
+    },
+    {
+      "id": "Durin",
+      "kind": "character",
+      "names": {
+        "en": "Durin",
+        "zh-CN": "杜林"
+      },
+      "facets": {
+        "element": "Pyro",
+        "weaponType": "Sword",
+        "rarity": 5,
+        "region": "Mondstadt",
+        "property": "CRIT DMG"
+      }
+    },
+    {
+      "id": "Durin-TowardTheDistantHorizon",
+      "kind": "outfit",
+      "names": {
+        "en": "Toward the Distant Horizon",
+        "zh-CN": "故事的远方"
+      },
+      "facets": {
+        "rarity": 4
+      },
+      "ownerId": "Durin"
+    },
+    {
+      "id": "EarthShaker",
+      "kind": "weapon",
+      "names": {
+        "en": "Earth Shaker",
+        "zh-CN": "撼地者"
+      },
+      "facets": {
+        "weaponType": "Claymore",
+        "rarity": 4,
+        "property": "ATK Percentage"
+      }
+    },
+    {
+      "id": "EchoesOfTheHeart",
+      "kind": "weapon",
+      "names": {
+        "en": "Echoes of the Heart",
+        "zh-CN": "寸心余响"
+      },
+      "facets": {
+        "weaponType": "Catalyst",
+        "rarity": 4,
+        "property": "ATK Percentage"
+      }
+    },
+    {
+      "id": "ElegyForTheEnd",
+      "kind": "weapon",
+      "names": {
+        "en": "Elegy for the End",
+        "zh-CN": "终末嗟叹之诗"
+      },
+      "facets": {
+        "weaponType": "Bow",
+        "rarity": 5,
+        "property": "Energy Recharge"
+      }
+    },
+    {
+      "id": "Emberwell",
+      "kind": "weapon",
+      "names": {
+        "en": "Emberwell",
+        "zh-CN": "引火之源"
+      },
+      "facets": {
+        "weaponType": "Sword",
+        "rarity": 4,
+        "property": "Elemental Mastery"
+      }
+    },
+    {
+      "id": "EmeraldOrb",
+      "kind": "weapon",
+      "names": {
+        "en": "Emerald Orb",
+        "zh-CN": "翡玉法球"
+      },
+      "facets": {
+        "weaponType": "Catalyst",
+        "rarity": 3,
+        "property": "Elemental Mastery"
+      }
+    },
+    {
+      "id": "Emilie",
+      "kind": "character",
+      "names": {
+        "en": "Emilie",
+        "zh-CN": "艾梅莉埃"
+      },
+      "facets": {
+        "element": "Dendro",
+        "weaponType": "Polearm",
+        "rarity": 5,
+        "region": "Fontaine",
+        "property": "CRIT DMG"
+      }
+    },
+    {
+      "id": "EndOfTheLine",
+      "kind": "weapon",
+      "names": {
+        "en": "End of the Line",
+        "zh-CN": "竭泽"
+      },
+      "facets": {
+        "weaponType": "Bow",
+        "rarity": 4,
+        "property": "Energy Recharge"
+      }
+    },
+    {
+      "id": "EngulfingLightning",
+      "kind": "weapon",
+      "names": {
+        "en": "Engulfing Lightning",
+        "zh-CN": "薙草之稻光"
+      },
+      "facets": {
+        "weaponType": "Polearm",
+        "rarity": 5,
+        "property": "Energy Recharge"
+      }
+    },
+    {
+      "id": "Escoffier",
+      "kind": "character",
+      "names": {
+        "en": "Escoffier",
+        "zh-CN": "爱可菲"
+      },
+      "facets": {
+        "element": "Cryo",
+        "weaponType": "Polearm",
+        "rarity": 5,
+        "region": "Fontaine",
+        "property": "CRIT Rate"
+      }
+    },
+    {
+      "id": "EtherlightSpindlelute",
+      "kind": "weapon",
+      "names": {
+        "en": "Etherlight Spindlelute",
+        "zh-CN": "天光的纺琴"
+      },
+      "facets": {
+        "weaponType": "Catalyst",
+        "rarity": 4,
+        "property": "Energy Recharge"
+      }
+    },
+    {
+      "id": "Eula",
+      "kind": "character",
+      "names": {
+        "en": "Eula",
+        "zh-CN": "优菈"
+      },
+      "facets": {
+        "element": "Cryo",
+        "weaponType": "Claymore",
+        "rarity": 5,
+        "region": "Mondstadt",
+        "property": "CRIT DMG"
+      }
+    },
+    {
+      "id": "EverlastingMoonglow",
+      "kind": "weapon",
+      "names": {
+        "en": "Everlasting Moonglow",
+        "zh-CN": "不灭月华"
+      },
+      "facets": {
+        "weaponType": "Catalyst",
+        "rarity": 5,
+        "property": "HP Percentage"
+      }
+    },
+    {
+      "id": "ExaiphanesBlade",
+      "kind": "weapon",
+      "names": {
+        "en": "Exaiphanes Blade",
+        "zh-CN": "星锋剑"
+      },
+      "facets": {
+        "weaponType": "Sword",
+        "rarity": 5,
+        "property": "CRIT Rate"
+      }
+    },
+    {
+      "id": "EyeOfPerception",
+      "kind": "weapon",
+      "names": {
+        "en": "Eye of Perception",
+        "zh-CN": "昭心"
+      },
+      "facets": {
+        "weaponType": "Catalyst",
+        "rarity": 4,
+        "property": "ATK Percentage"
+      }
+    },
+    {
+      "id": "FadingTwilight",
+      "kind": "weapon",
+      "names": {
+        "en": "Fading Twilight",
+        "zh-CN": "落霞"
+      },
+      "facets": {
+        "weaponType": "Bow",
+        "rarity": 4,
+        "property": "Energy Recharge"
+      }
+    },
+    {
+      "id": "FangOfTheMountainKing",
+      "kind": "weapon",
+      "names": {
+        "en": "Fang of the Mountain King",
+        "zh-CN": "山王长牙"
+      },
+      "facets": {
+        "weaponType": "Claymore",
+        "rarity": 5,
+        "property": "CRIT Rate"
+      }
+    },
+    {
+      "id": "Faruzan",
+      "kind": "character",
+      "names": {
+        "en": "Faruzan",
+        "zh-CN": "珐露珊"
+      },
+      "facets": {
+        "element": "Anemo",
+        "weaponType": "Bow",
+        "rarity": 4,
+        "region": "Sumeru",
+        "property": "ATK"
+      }
+    },
+    {
+      "id": "FavoniusCodex",
+      "kind": "weapon",
+      "names": {
+        "en": "Favonius Codex",
+        "zh-CN": "西风秘典"
+      },
+      "facets": {
+        "weaponType": "Catalyst",
+        "rarity": 4,
+        "property": "Energy Recharge"
+      }
+    },
+    {
+      "id": "FavoniusGreatsword",
+      "kind": "weapon",
+      "names": {
+        "en": "Favonius Greatsword",
+        "zh-CN": "西风大剑"
+      },
+      "facets": {
+        "weaponType": "Claymore",
+        "rarity": 4,
+        "property": "Energy Recharge"
+      }
+    },
+    {
+      "id": "FavoniusLance",
+      "kind": "weapon",
+      "names": {
+        "en": "Favonius Lance",
+        "zh-CN": "西风长枪"
+      },
+      "facets": {
+        "weaponType": "Polearm",
+        "rarity": 4,
+        "property": "Energy Recharge"
+      }
+    },
+    {
+      "id": "FavoniusSword",
+      "kind": "weapon",
+      "names": {
+        "en": "Favonius Sword",
+        "zh-CN": "西风剑"
+      },
+      "facets": {
+        "weaponType": "Sword",
+        "rarity": 4,
+        "property": "Energy Recharge"
+      }
+    },
+    {
+      "id": "FavoniusWarbow",
+      "kind": "weapon",
+      "names": {
+        "en": "Favonius Warbow",
+        "zh-CN": "西风猎弓"
+      },
+      "facets": {
+        "weaponType": "Bow",
+        "rarity": 4,
+        "property": "Energy Recharge"
+      }
+    },
+    {
+      "id": "FerrousShadow",
+      "kind": "weapon",
+      "names": {
+        "en": "Ferrous Shadow",
+        "zh-CN": "铁影阔剑"
+      },
+      "facets": {
+        "weaponType": "Claymore",
+        "rarity": 3,
+        "property": "HP Percentage"
+      }
+    },
+    {
+      "id": "FesteringDesire",
+      "kind": "weapon",
+      "names": {
+        "en": "Festering Desire",
+        "zh-CN": "腐殖之剑"
+      },
+      "facets": {
+        "weaponType": "Sword",
+        "rarity": 4,
+        "property": "Energy Recharge"
+      }
+    },
+    {
+      "id": "FilletBlade",
+      "kind": "weapon",
+      "names": {
+        "en": "Fillet Blade",
+        "zh-CN": "吃虎鱼刀"
+      },
+      "facets": {
+        "weaponType": "Sword",
+        "rarity": 3,
+        "property": "ATK Percentage"
+      }
+    },
+    {
+      "id": "FinaleOfTheDeep",
+      "kind": "weapon",
+      "names": {
+        "en": "Finale of the Deep",
+        "zh-CN": "海渊终曲"
+      },
+      "facets": {
+        "weaponType": "Sword",
+        "rarity": 4,
+        "property": "ATK Percentage"
+      }
+    },
+    {
+      "id": "Fischl",
+      "kind": "character",
+      "names": {
+        "en": "Fischl",
+        "zh-CN": "菲谢尔"
+      },
+      "facets": {
+        "element": "Electro",
+        "weaponType": "Bow",
+        "rarity": 4,
+        "region": "Mondstadt",
+        "property": "ATK"
+      }
+    },
+    {
+      "id": "Fischl-EinImmernachtstraum",
+      "kind": "outfit",
+      "names": {
+        "en": "Ein Immernachtstraum",
+        "zh-CN": "极夜真梦"
+      },
+      "facets": {
+        "rarity": 4
+      },
+      "ownerId": "Fischl"
+    },
+    {
+      "id": "FlameForgedInsight",
+      "kind": "weapon",
+      "names": {
+        "en": "Flame-Forged Insight",
+        "zh-CN": "拾慧铸熔"
+      },
+      "facets": {
+        "weaponType": "Claymore",
+        "rarity": 4,
+        "property": "Elemental Mastery"
+      }
+    },
+    {
+      "id": "FleuveCendreFerryman",
+      "kind": "weapon",
+      "names": {
+        "en": "Fleuve Cendre Ferryman",
+        "zh-CN": "灰河渡手"
+      },
+      "facets": {
+        "weaponType": "Sword",
+        "rarity": 4,
+        "property": "Energy Recharge"
+      }
+    },
+    {
+      "id": "Flins",
+      "kind": "character",
+      "names": {
+        "en": "Flins",
+        "zh-CN": "菲林斯"
+      },
+      "facets": {
+        "element": "Electro",
+        "weaponType": "Polearm",
+        "rarity": 5,
+        "region": "Nod-Krai",
+        "property": "CRIT DMG"
+      }
+    },
+    {
+      "id": "FlowerWreathedFeathers",
+      "kind": "weapon",
+      "names": {
+        "en": "Flower-Wreathed Feathers",
+        "zh-CN": "缀花之翎"
+      },
+      "facets": {
+        "weaponType": "Bow",
+        "rarity": 4,
+        "property": "ATK Percentage"
+      }
+    },
+    {
+      "id": "FlowingPurity",
+      "kind": "weapon",
+      "names": {
+        "en": "Flowing Purity",
+        "zh-CN": "纯水流华"
+      },
+      "facets": {
+        "weaponType": "Catalyst",
+        "rarity": 4,
+        "property": "ATK Percentage"
+      }
+    },
+    {
+      "id": "FluteOfEzpitzal",
+      "kind": "weapon",
+      "names": {
+        "en": "Flute of Ezpitzal",
+        "zh-CN": "息燧之笛"
+      },
+      "facets": {
+        "weaponType": "Sword",
+        "rarity": 4,
+        "property": "DEF Percentage"
+      }
+    },
+    {
+      "id": "FootprintOfTheRainbow",
+      "kind": "weapon",
+      "names": {
+        "en": "Footprint of the Rainbow",
+        "zh-CN": "虹的行迹"
+      },
+      "facets": {
+        "weaponType": "Polearm",
+        "rarity": 4,
+        "property": "DEF Percentage"
+      }
+    },
+    {
+      "id": "ForestRegalia",
+      "kind": "weapon",
+      "names": {
+        "en": "Forest Regalia",
+        "zh-CN": "森林王器"
+      },
+      "facets": {
+        "weaponType": "Claymore",
+        "rarity": 4,
+        "property": "Energy Recharge"
+      }
+    },
+    {
+      "id": "ForgedByTheGoldenMelody",
+      "kind": "weapon",
+      "names": {
+        "en": "Forged by the Golden Melody",
+        "zh-CN": "金律铸影"
+      },
+      "facets": {
+        "weaponType": "Claymore",
+        "rarity": 4,
+        "property": "CRIT Rate"
+      }
+    },
+    {
+      "id": "FracturedHalo",
+      "kind": "weapon",
+      "names": {
+        "en": "Fractured Halo",
+        "zh-CN": "支离轮光"
+      },
+      "facets": {
+        "weaponType": "Polearm",
+        "rarity": 5,
+        "property": "CRIT DMG"
+      }
+    },
+    {
+      "id": "FreedomSworn",
+      "kind": "weapon",
+      "names": {
+        "en": "Freedom-Sworn",
+        "zh-CN": "苍古自由之誓"
+      },
+      "facets": {
+        "weaponType": "Sword",
+        "rarity": 5,
+        "property": "Elemental Mastery"
+      }
+    },
+    {
+      "id": "Freminet",
+      "kind": "character",
+      "names": {
+        "en": "Freminet",
+        "zh-CN": "菲米尼"
+      },
+      "facets": {
+        "element": "Cryo",
+        "weaponType": "Claymore",
+        "rarity": 4,
+        "region": "Fontaine",
+        "property": "ATK"
+      }
+    },
+    {
+      "id": "Frostbearer",
+      "kind": "weapon",
+      "names": {
+        "en": "Frostbearer",
+        "zh-CN": "忍冬之果"
+      },
+      "facets": {
+        "weaponType": "Catalyst",
+        "rarity": 4,
+        "property": "ATK Percentage"
+      }
+    },
+    {
+      "id": "Frostbreath",
+      "kind": "weapon",
+      "names": {
+        "en": "Frostbreath",
+        "zh-CN": "寒息"
+      },
+      "facets": {
+        "weaponType": "Polearm",
+        "rarity": 4,
+        "property": "Energy Recharge"
+      }
+    },
+    {
+      "id": "FruitfulHook",
+      "kind": "weapon",
+      "names": {
+        "en": "Fruitful Hook",
+        "zh-CN": "硕果钩"
+      },
+      "facets": {
+        "weaponType": "Claymore",
+        "rarity": 4,
+        "property": "ATK Percentage"
+      }
+    },
+    {
+      "id": "FruitOfFulfillment",
+      "kind": "weapon",
+      "names": {
+        "en": "Fruit of Fulfillment",
+        "zh-CN": "盈满之实"
+      },
+      "facets": {
+        "weaponType": "Catalyst",
+        "rarity": 4,
+        "property": "Energy Recharge"
+      }
+    },
+    {
+      "id": "Furina",
+      "kind": "character",
+      "names": {
+        "en": "Furina",
+        "zh-CN": "芙宁娜"
+      },
+      "facets": {
+        "element": "Hydro",
+        "weaponType": "Sword",
+        "rarity": 5,
+        "region": "Fontaine",
+        "property": "CRIT Rate"
+      }
+    },
+    {
+      "id": "Gaming",
+      "kind": "character",
+      "names": {
+        "en": "Gaming",
+        "zh-CN": "嘉明"
+      },
+      "facets": {
+        "element": "Pyro",
+        "weaponType": "Claymore",
+        "rarity": 4,
+        "region": "Liyue",
+        "property": "ATK"
+      }
+    },
+    {
+      "id": "Ganyu",
+      "kind": "character",
+      "names": {
+        "en": "Ganyu",
+        "zh-CN": "甘雨"
+      },
+      "facets": {
+        "element": "Cryo",
+        "weaponType": "Bow",
+        "rarity": 5,
+        "region": "Liyue",
+        "property": "CRIT DMG"
+      }
+    },
+    {
+      "id": "Ganyu-TwilightBlossom",
+      "kind": "outfit",
+      "names": {
+        "en": "Twilight Blossom",
+        "zh-CN": "玄玉瑶芳"
+      },
+      "facets": {
+        "rarity": 4
+      },
+      "ownerId": "Ganyu"
+    },
+    {
+      "id": "GestOfTheMightyWolf",
+      "kind": "weapon",
+      "names": {
+        "en": "Gest of the Mighty Wolf",
+        "zh-CN": "狼的武功歌"
+      },
+      "facets": {
+        "weaponType": "Claymore",
+        "rarity": 5,
+        "property": "CRIT Rate"
+      }
+    },
+    {
+      "id": "GoldenFrostboundOath",
+      "kind": "weapon",
+      "names": {
+        "en": "Golden Frostbound Oath",
+        "zh-CN": "霜结的誓金枝"
+      },
+      "facets": {
+        "weaponType": "Bow",
+        "rarity": 5,
+        "property": "CRIT DMG"
+      }
+    },
+    {
+      "id": "Gorou",
+      "kind": "character",
+      "names": {
+        "en": "Gorou",
+        "zh-CN": "五郎"
+      },
+      "facets": {
+        "element": "Geo",
+        "weaponType": "Bow",
+        "rarity": 4,
+        "region": "Inazuma",
+        "property": "Geo DMG Bonus"
+      }
+    },
+    {
+      "id": "HakushinRing",
+      "kind": "weapon",
+      "names": {
+        "en": "Hakushin Ring",
+        "zh-CN": "白辰之环"
+      },
+      "facets": {
+        "weaponType": "Catalyst",
+        "rarity": 4,
+        "property": "Energy Recharge"
+      }
+    },
+    {
+      "id": "Halberd",
+      "kind": "weapon",
+      "names": {
+        "en": "Halberd",
+        "zh-CN": "钺矛"
+      },
+      "facets": {
+        "weaponType": "Polearm",
+        "rarity": 3,
+        "property": "ATK Percentage"
+      }
+    },
+    {
+      "id": "Hamayumi",
+      "kind": "weapon",
+      "names": {
+        "en": "Hamayumi",
+        "zh-CN": "破魔之弓"
+      },
+      "facets": {
+        "weaponType": "Bow",
+        "rarity": 4,
+        "property": "ATK Percentage"
+      }
+    },
+    {
+      "id": "HaranGeppakuFutsu",
+      "kind": "weapon",
+      "names": {
+        "en": "Haran Geppaku Futsu",
+        "zh-CN": "波乱月白经津"
+      },
+      "facets": {
+        "weaponType": "Sword",
+        "rarity": 5,
+        "property": "CRIT Rate"
+      }
+    },
+    {
+      "id": "HarbingerOfDawn",
+      "kind": "weapon",
+      "names": {
+        "en": "Harbinger of Dawn",
+        "zh-CN": "黎明神剑"
+      },
+      "facets": {
+        "weaponType": "Sword",
+        "rarity": 3,
+        "property": "CRIT DMG"
+      }
+    },
+    {
+      "id": "HereticsMoltenBlade",
+      "kind": "weapon",
+      "names": {
+        "en": "Heretic's Molten Blade",
+        "zh-CN": "熔猎异端之刃"
+      },
+      "facets": {
+        "weaponType": "Sword",
+        "rarity": 4,
+        "property": "CRIT Rate"
+      }
+    },
+    {
+      "id": "HuntersBow",
+      "kind": "weapon",
+      "names": {
+        "en": "Hunter's Bow",
+        "zh-CN": "猎弓"
+      },
+      "facets": {
+        "weaponType": "Bow",
+        "rarity": 1
+      }
+    },
+    {
+      "id": "HuntersPath",
+      "kind": "weapon",
+      "names": {
+        "en": "Hunter's Path",
+        "zh-CN": "猎人之径"
+      },
+      "facets": {
+        "weaponType": "Bow",
+        "rarity": 5,
+        "property": "CRIT Rate"
+      }
+    },
+    {
+      "id": "HuTao",
+      "kind": "character",
+      "names": {
+        "en": "Hu Tao",
+        "zh-CN": "胡桃"
+      },
+      "facets": {
+        "element": "Pyro",
+        "weaponType": "Polearm",
+        "rarity": 5,
+        "region": "Liyue",
+        "property": "CRIT DMG"
+      }
+    },
+    {
+      "id": "HuTao-CherriesSnowLaden",
+      "kind": "outfit",
+      "names": {
+        "en": "Cherries Snow-Laden",
+        "zh-CN": "宿雪桃红"
+      },
+      "facets": {
+        "rarity": 4
+      },
+      "ownerId": "HuTao"
+    },
+    {
+      "id": "HymnOfTheMaelstrom",
+      "kind": "weapon",
+      "names": {
+        "en": "Hymn of the Maelstrom",
+        "zh-CN": "漩流颂歌"
+      },
+      "facets": {
+        "weaponType": "Catalyst",
+        "rarity": 5,
+        "property": "HP Percentage"
+      }
+    },
+    {
+      "id": "Iansan",
+      "kind": "character",
+      "names": {
+        "en": "Iansan",
+        "zh-CN": "伊安珊"
+      },
+      "facets": {
+        "element": "Electro",
+        "weaponType": "Polearm",
+        "rarity": 4,
+        "region": "Natlan",
+        "property": "ATK"
+      }
+    },
+    {
+      "id": "IbisPiercer",
+      "kind": "weapon",
+      "names": {
+        "en": "Ibis Piercer",
+        "zh-CN": "鹮穿之喙"
+      },
+      "facets": {
+        "weaponType": "Bow",
+        "rarity": 4,
+        "property": "ATK Percentage"
+      }
+    },
+    {
+      "id": "Ifa",
+      "kind": "character",
+      "names": {
+        "en": "Ifa",
+        "zh-CN": "伊法"
+      },
+      "facets": {
+        "element": "Anemo",
+        "weaponType": "Catalyst",
+        "rarity": 4,
+        "region": "Natlan",
+        "property": "Elemental Mastery"
+      }
+    },
+    {
+      "id": "Illuga",
+      "kind": "character",
+      "names": {
+        "en": "Illuga",
+        "zh-CN": "叶洛亚"
+      },
+      "facets": {
+        "element": "Geo",
+        "weaponType": "Polearm",
+        "rarity": 4,
+        "region": "Nod-Krai",
+        "property": "Elemental Mastery"
+      }
+    },
+    {
+      "id": "Ineffa",
+      "kind": "character",
+      "names": {
+        "en": "Ineffa",
+        "zh-CN": "伊涅芙"
+      },
+      "facets": {
+        "element": "Electro",
+        "weaponType": "Polearm",
+        "rarity": 5,
+        "region": "Nod-Krai",
+        "property": "CRIT Rate"
+      }
+    },
+    {
+      "id": "IronPoint",
+      "kind": "weapon",
+      "names": {
+        "en": "Iron Point",
+        "zh-CN": "铁尖枪"
+      },
+      "facets": {
+        "weaponType": "Polearm",
+        "rarity": 2
+      }
+    },
+    {
+      "id": "IronSting",
+      "kind": "weapon",
+      "names": {
+        "en": "Iron Sting",
+        "zh-CN": "铁蜂刺"
+      },
+      "facets": {
+        "weaponType": "Sword",
+        "rarity": 4,
+        "property": "Elemental Mastery"
+      }
+    },
+    {
+      "id": "JadefallsSplendor",
+      "kind": "weapon",
+      "names": {
+        "en": "Jadefall's Splendor",
+        "zh-CN": "碧落之珑"
+      },
+      "facets": {
+        "weaponType": "Catalyst",
+        "rarity": 5,
+        "property": "HP Percentage"
+      }
+    },
+    {
+      "id": "JadeVista",
+      "kind": "weapon",
+      "names": {
+        "en": "Jade Vista",
+        "zh-CN": "悬黎千钧"
+      },
+      "facets": {
+        "weaponType": "Bow",
+        "rarity": 4,
+        "property": "CRIT Rate"
+      }
+    },
+    {
+      "id": "Jahoda",
+      "kind": "character",
+      "names": {
+        "en": "Jahoda",
+        "zh-CN": "雅珂达"
+      },
+      "facets": {
+        "element": "Anemo",
+        "weaponType": "Bow",
+        "rarity": 4,
+        "region": "Nod-Krai",
+        "property": "Healing Bonus"
+      }
+    },
+    {
+      "id": "Jean",
+      "kind": "character",
+      "names": {
+        "en": "Jean",
+        "zh-CN": "琴"
+      },
+      "facets": {
+        "element": "Anemo",
+        "weaponType": "Sword",
+        "rarity": 5,
+        "region": "Mondstadt",
+        "property": "Healing Bonus"
+      }
+    },
+    {
+      "id": "Jean-GunnhildrsLegacy",
+      "kind": "outfit",
+      "names": {
+        "en": "Gunnhildr's Legacy",
+        "zh-CN": "古恩希尔德的传承"
+      },
+      "facets": {
+        "rarity": 4
+      },
+      "ownerId": "Jean"
+    },
+    {
+      "id": "Jean-SeaBreezeDandelion",
+      "kind": "outfit",
+      "names": {
+        "en": "Sea Breeze Dandelion",
+        "zh-CN": "海风之梦"
+      },
+      "facets": {
+        "rarity": 4
+      },
+      "ownerId": "Jean"
+    },
+    {
+      "id": "Kachina",
+      "kind": "character",
+      "names": {
+        "en": "Kachina",
+        "zh-CN": "卡齐娜"
+      },
+      "facets": {
+        "element": "Geo",
+        "weaponType": "Polearm",
+        "rarity": 4,
+        "region": "Natlan",
+        "property": "Geo DMG Bonus"
+      }
+    },
+    {
+      "id": "KaedeharaKazuha",
+      "kind": "character",
+      "names": {
+        "en": "Kaedehara Kazuha",
+        "zh-CN": "枫原万叶"
+      },
+      "facets": {
+        "element": "Anemo",
+        "weaponType": "Sword",
+        "rarity": 5,
+        "region": "Inazuma",
+        "property": "Elemental Mastery"
+      }
+    },
+    {
+      "id": "Kaeya",
+      "kind": "character",
+      "names": {
+        "en": "Kaeya",
+        "zh-CN": "凯亚"
+      },
+      "facets": {
+        "element": "Cryo",
+        "weaponType": "Sword",
+        "rarity": 4,
+        "region": "Mondstadt",
+        "property": "Energy Recharge"
+      }
+    },
+    {
+      "id": "Kaeya-SailwindShadow",
+      "kind": "outfit",
+      "names": {
+        "en": "Sailwind Shadow",
+        "zh-CN": "帆影游风"
+      },
+      "facets": {
+        "rarity": 4
+      },
+      "ownerId": "Kaeya"
+    },
+    {
+      "id": "KagotsurubeIsshin",
+      "kind": "weapon",
+      "names": {
+        "en": "Kagotsurube Isshin",
+        "zh-CN": "笼钓瓶一心"
+      },
+      "facets": {
+        "weaponType": "Sword",
+        "rarity": 4,
+        "property": "ATK Percentage"
+      }
+    },
+    {
+      "id": "KagurasVerity",
+      "kind": "weapon",
+      "names": {
+        "en": "Kagura's Verity",
+        "zh-CN": "神乐之真意"
+      },
+      "facets": {
+        "weaponType": "Catalyst",
+        "rarity": 5,
+        "property": "CRIT DMG"
+      }
+    },
+    {
+      "id": "KamisatoAyaka",
+      "kind": "character",
+      "names": {
+        "en": "Kamisato Ayaka",
+        "zh-CN": "神里绫华"
+      },
+      "facets": {
+        "element": "Cryo",
+        "weaponType": "Sword",
+        "rarity": 5,
+        "region": "Inazuma",
+        "property": "CRIT DMG"
+      }
+    },
+    {
+      "id": "KamisatoAyaka-SpringbloomMissive",
+      "kind": "outfit",
+      "names": {
+        "en": "Springbloom Missive",
+        "zh-CN": "花时来信"
+      },
+      "facets": {
+        "rarity": 4
+      },
+      "ownerId": "KamisatoAyaka"
+    },
+    {
+      "id": "KamisatoAyato",
+      "kind": "character",
+      "names": {
+        "en": "Kamisato Ayato",
+        "zh-CN": "神里绫人"
+      },
+      "facets": {
+        "element": "Hydro",
+        "weaponType": "Sword",
+        "rarity": 5,
+        "region": "Inazuma",
+        "property": "CRIT DMG"
+      }
+    },
+    {
+      "id": "KatsuragikiriNagamasa",
+      "kind": "weapon",
+      "names": {
+        "en": "Katsuragikiri Nagamasa",
+        "zh-CN": "桂木斩长正"
+      },
+      "facets": {
+        "weaponType": "Claymore",
+        "rarity": 4,
+        "property": "Energy Recharge"
+      }
+    },
+    {
+      "id": "Kaveh",
+      "kind": "character",
+      "names": {
+        "en": "Kaveh",
+        "zh-CN": "卡维"
+      },
+      "facets": {
+        "element": "Dendro",
+        "weaponType": "Claymore",
+        "rarity": 4,
+        "region": "Sumeru",
+        "property": "Elemental Mastery"
+      }
+    },
+    {
+      "id": "Keqing",
+      "kind": "character",
+      "names": {
+        "en": "Keqing",
+        "zh-CN": "刻晴"
+      },
+      "facets": {
+        "element": "Electro",
+        "weaponType": "Sword",
+        "rarity": 5,
+        "region": "Liyue",
+        "property": "CRIT DMG"
+      }
+    },
+    {
+      "id": "Keqing-OpulentSplendor",
+      "kind": "outfit",
+      "names": {
+        "en": "Opulent Splendor",
+        "zh-CN": "霓裾翩跹"
+      },
+      "facets": {
+        "rarity": 4
+      },
+      "ownerId": "Keqing"
+    },
+    {
+      "id": "KeyOfKhajNisut",
+      "kind": "weapon",
+      "names": {
+        "en": "Key of Khaj-Nisut",
+        "zh-CN": "圣显之钥"
+      },
+      "facets": {
+        "weaponType": "Sword",
+        "rarity": 5,
+        "property": "HP Percentage"
+      }
+    },
+    {
+      "id": "KingsSquire",
+      "kind": "weapon",
+      "names": {
+        "en": "King's Squire",
+        "zh-CN": "王下近侍"
+      },
+      "facets": {
+        "weaponType": "Bow",
+        "rarity": 4,
+        "property": "ATK Percentage"
+      }
+    },
+    {
+      "id": "Kinich",
+      "kind": "character",
+      "names": {
+        "en": "Kinich",
+        "zh-CN": "基尼奇"
+      },
+      "facets": {
+        "element": "Dendro",
+        "weaponType": "Claymore",
+        "rarity": 5,
+        "region": "Natlan",
+        "property": "CRIT DMG"
+      }
+    },
+    {
+      "id": "Kirara",
+      "kind": "character",
+      "names": {
+        "en": "Kirara",
+        "zh-CN": "绮良良"
+      },
+      "facets": {
+        "element": "Dendro",
+        "weaponType": "Sword",
+        "rarity": 4,
+        "region": "Inazuma",
+        "property": "HP"
+      }
+    },
+    {
+      "id": "Kirara-PhantomInBoots",
+      "kind": "outfit",
+      "names": {
+        "en": "Phantom in Boots",
+        "zh-CN": "倩影游侠"
+      },
+      "facets": {
+        "rarity": 4
+      },
+      "ownerId": "Kirara"
+    },
+    {
+      "id": "KitainCrossSpear",
+      "kind": "weapon",
+      "names": {
+        "en": "Kitain Cross Spear",
+        "zh-CN": "喜多院十文字"
+      },
+      "facets": {
+        "weaponType": "Polearm",
+        "rarity": 4,
+        "property": "Elemental Mastery"
+      }
+    },
+    {
+      "id": "Klee",
+      "kind": "character",
+      "names": {
+        "en": "Klee",
+        "zh-CN": "可莉"
+      },
+      "facets": {
+        "element": "Pyro",
+        "weaponType": "Catalyst",
+        "rarity": 5,
+        "region": "Mondstadt",
+        "property": "Pyro DMG Bonus"
+      }
+    },
+    {
+      "id": "Klee-BlossomingStarlight",
+      "kind": "outfit",
+      "names": {
+        "en": "Blossoming Starlight",
+        "zh-CN": "琪花星烛"
+      },
+      "facets": {
+        "rarity": 4
+      },
+      "ownerId": "Klee"
+    },
+    {
+      "id": "KujouSara",
+      "kind": "character",
+      "names": {
+        "en": "Kujou Sara",
+        "zh-CN": "九条裟罗"
+      },
+      "facets": {
+        "element": "Electro",
+        "weaponType": "Bow",
+        "rarity": 4,
+        "region": "Inazuma",
+        "property": "ATK"
+      }
+    },
+    {
+      "id": "KukiShinobu",
+      "kind": "character",
+      "names": {
+        "en": "Kuki Shinobu",
+        "zh-CN": "久岐忍"
+      },
+      "facets": {
+        "element": "Electro",
+        "weaponType": "Sword",
+        "rarity": 4,
+        "region": "Inazuma",
+        "property": "HP"
+      }
+    },
+    {
+      "id": "LanYan",
+      "kind": "character",
+      "names": {
+        "en": "Lan Yan",
+        "zh-CN": "蓝砚"
+      },
+      "facets": {
+        "element": "Anemo",
+        "weaponType": "Catalyst",
+        "rarity": 4,
+        "region": "Liyue",
+        "property": "ATK"
+      }
+    },
+    {
+      "id": "Lauma",
+      "kind": "character",
+      "names": {
+        "en": "Lauma",
+        "zh-CN": "菈乌玛"
+      },
+      "facets": {
+        "element": "Dendro",
+        "weaponType": "Catalyst",
+        "rarity": 5,
+        "region": "Nod-Krai",
+        "property": "Elemental Mastery"
+      }
+    },
+    {
+      "id": "Layla",
+      "kind": "character",
+      "names": {
+        "en": "Layla",
+        "zh-CN": "莱依拉"
+      },
+      "facets": {
+        "element": "Cryo",
+        "weaponType": "Sword",
+        "rarity": 4,
+        "region": "Sumeru",
+        "property": "HP"
+      }
+    },
+    {
+      "id": "LightbearingMoonshard",
+      "kind": "weapon",
+      "names": {
+        "en": "Lightbearing Moonshard",
+        "zh-CN": "朏魄含光"
+      },
+      "facets": {
+        "weaponType": "Sword",
+        "rarity": 5,
+        "property": "CRIT DMG"
+      }
+    },
+    {
+      "id": "LightOfFoliarIncision",
+      "kind": "weapon",
+      "names": {
+        "en": "Light of Foliar Incision",
+        "zh-CN": "裁叶萃光"
+      },
+      "facets": {
+        "weaponType": "Sword",
+        "rarity": 5,
+        "property": "CRIT DMG"
+      }
+    },
+    {
+      "id": "Linnea",
+      "kind": "character",
+      "names": {
+        "en": "Linnea",
+        "zh-CN": "莉奈娅"
+      },
+      "facets": {
+        "element": "Geo",
+        "weaponType": "Bow",
+        "rarity": 5,
+        "region": "Nod-Krai",
+        "property": "CRIT Rate"
+      }
+    },
+    {
+      "id": "LionsRoar",
+      "kind": "weapon",
+      "names": {
+        "en": "Lion's Roar",
+        "zh-CN": "匣里龙吟"
+      },
+      "facets": {
+        "weaponType": "Sword",
+        "rarity": 4,
+        "property": "ATK Percentage"
+      }
+    },
+    {
+      "id": "Lisa",
+      "kind": "character",
+      "names": {
+        "en": "Lisa",
+        "zh-CN": "丽莎"
+      },
+      "facets": {
+        "element": "Electro",
+        "weaponType": "Catalyst",
+        "rarity": 4,
+        "region": "Mondstadt",
+        "property": "Elemental Mastery"
+      }
+    },
+    {
+      "id": "Lisa-ASobriquetUnderShade",
+      "kind": "outfit",
+      "names": {
+        "en": "A Sobriquet Under Shade",
+        "zh-CN": "叶隐芳名"
+      },
+      "facets": {
+        "rarity": 4
+      },
+      "ownerId": "Lisa"
+    },
+    {
+      "id": "LithicBlade",
+      "kind": "weapon",
+      "names": {
+        "en": "Lithic Blade",
+        "zh-CN": "千岩古剑"
+      },
+      "facets": {
+        "weaponType": "Claymore",
+        "rarity": 4,
+        "property": "ATK Percentage"
+      }
+    },
+    {
+      "id": "LithicSpear",
+      "kind": "weapon",
+      "names": {
+        "en": "Lithic Spear",
+        "zh-CN": "千岩长枪"
+      },
+      "facets": {
+        "weaponType": "Polearm",
+        "rarity": 4,
+        "property": "ATK Percentage"
+      }
+    },
+    {
+      "id": "Lohen",
+      "kind": "character",
+      "names": {
+        "en": "Lohen",
+        "zh-CN": "洛恩"
+      },
+      "facets": {
+        "element": "Cryo",
+        "weaponType": "Polearm",
+        "rarity": 5,
+        "region": "Mondstadt",
+        "property": "CRIT DMG"
+      }
+    },
+    {
+      "id": "LostPrayerToTheSacredWinds",
+      "kind": "weapon",
+      "names": {
+        "en": "Lost Prayer to the Sacred Winds",
+        "zh-CN": "四风原典"
+      },
+      "facets": {
+        "weaponType": "Catalyst",
+        "rarity": 5,
+        "property": "CRIT Rate"
+      }
+    },
+    {
+      "id": "LumidouceElegy",
+      "kind": "weapon",
+      "names": {
+        "en": "Lumidouce Elegy",
+        "zh-CN": "柔灯挽歌"
+      },
+      "facets": {
+        "weaponType": "Polearm",
+        "rarity": 5,
+        "property": "CRIT Rate"
+      }
+    },
+    {
+      "id": "Lumine",
+      "kind": "character",
+      "names": {
+        "en": "Lumine",
+        "zh-CN": "荧"
+      },
+      "facets": {
+        "element": "",
+        "weaponType": "Sword",
+        "rarity": 5,
+        "region": "Other"
+      },
+      "aliase": [
+        "Traveler"
+      ]
+    },
+    {
+      "id": "Lumine-AsHeavenAndEarthAreMadeAnew",
+      "kind": "outfit",
+      "names": {
+        "en": "As Heaven and Earth Are Made Anew",
+        "zh-CN": "复地重天"
+      },
+      "facets": {
+        "rarity": 4
+      },
+      "ownerId": "Lumine"
+    },
+    {
+      "id": "LuxuriousSeaLord",
+      "kind": "weapon",
+      "names": {
+        "en": "Luxurious Sea-Lord",
+        "zh-CN": "衔珠海皇"
+      },
+      "facets": {
+        "weaponType": "Claymore",
+        "rarity": 4,
+        "property": "ATK Percentage"
+      }
+    },
+    {
+      "id": "Lynette",
+      "kind": "character",
+      "names": {
+        "en": "Lynette",
+        "zh-CN": "琳妮特"
+      },
+      "facets": {
+        "element": "Anemo",
+        "weaponType": "Sword",
+        "rarity": 4,
+        "region": "Fontaine",
+        "property": "Anemo DMG Bonus"
+      }
+    },
+    {
+      "id": "Lyney",
+      "kind": "character",
+      "names": {
+        "en": "Lyney",
+        "zh-CN": "林尼"
+      },
+      "facets": {
+        "element": "Pyro",
+        "weaponType": "Bow",
+        "rarity": 5,
+        "region": "Fontaine",
+        "property": "CRIT Rate"
+      }
+    },
+    {
+      "id": "MagicGuide",
+      "kind": "weapon",
+      "names": {
+        "en": "Magic Guide",
+        "zh-CN": "魔导绪论"
+      },
+      "facets": {
+        "weaponType": "Catalyst",
+        "rarity": 3,
+        "property": "Elemental Mastery"
+      }
+    },
+    {
+      "id": "MailedFlower",
+      "kind": "weapon",
+      "names": {
+        "en": "Mailed Flower",
+        "zh-CN": "饰铁之花"
+      },
+      "facets": {
+        "weaponType": "Claymore",
+        "rarity": 4,
+        "property": "Elemental Mastery"
+      }
+    },
+    {
+      "id": "MakhairaAquamarine",
+      "kind": "weapon",
+      "names": {
+        "en": "Makhaira Aquamarine",
+        "zh-CN": "玛海菈的水色"
+      },
+      "facets": {
+        "weaponType": "Claymore",
+        "rarity": 4,
+        "property": "Elemental Mastery"
+      }
+    },
+    {
+      "id": "Manekin",
+      "kind": "character",
+      "names": {
+        "en": "Manekin",
+        "zh-CN": "奇偶·男性"
+      },
+      "facets": {
+        "weaponType": "Sword",
+        "rarity": 5,
+        "region": "Other",
+        "property": "ATK"
+      }
+    },
+    {
+      "id": "Manekina",
+      "kind": "character",
+      "names": {
+        "en": "Manekina",
+        "zh-CN": "奇偶·女性"
+      },
+      "facets": {
+        "weaponType": "Sword",
+        "rarity": 5,
+        "region": "Other",
+        "property": "ATK"
+      }
+    },
+    {
+      "id": "MappaMare",
+      "kind": "weapon",
+      "names": {
+        "en": "Mappa Mare",
+        "zh-CN": "万国诸海图谱"
+      },
+      "facets": {
+        "weaponType": "Catalyst",
+        "rarity": 4,
+        "property": "Elemental Mastery"
+      }
+    },
+    {
+      "id": "MasterKey",
+      "kind": "weapon",
+      "names": {
+        "en": "Master Key",
+        "zh-CN": "万能钥匙"
+      },
+      "facets": {
+        "weaponType": "Claymore",
+        "rarity": 4,
+        "property": "Energy Recharge"
+      }
+    },
+    {
+      "id": "Mavuika",
+      "kind": "character",
+      "names": {
+        "en": "Mavuika",
+        "zh-CN": "玛薇卡"
+      },
+      "facets": {
+        "element": "Pyro",
+        "weaponType": "Claymore",
+        "rarity": 5,
+        "region": "Natlan",
+        "property": "CRIT DMG"
+      }
+    },
+    {
+      "id": "MemoryOfDust",
+      "kind": "weapon",
+      "names": {
+        "en": "Memory of Dust",
+        "zh-CN": "尘世之锁"
+      },
+      "facets": {
+        "weaponType": "Catalyst",
+        "rarity": 5,
+        "property": "ATK Percentage"
+      }
+    },
+    {
+      "id": "Messenger",
+      "kind": "weapon",
+      "names": {
+        "en": "Messenger",
+        "zh-CN": "信使"
+      },
+      "facets": {
+        "weaponType": "Bow",
+        "rarity": 3,
+        "property": "CRIT DMG"
+      }
+    },
+    {
+      "id": "Mika",
+      "kind": "character",
+      "names": {
+        "en": "Mika",
+        "zh-CN": "米卡"
+      },
+      "facets": {
+        "element": "Cryo",
+        "weaponType": "Polearm",
+        "rarity": 4,
+        "region": "Mondstadt",
+        "property": "HP"
+      }
+    },
+    {
+      "id": "MissiveWindspear",
+      "kind": "weapon",
+      "names": {
+        "en": "Missive Windspear",
+        "zh-CN": "风信之锋"
+      },
+      "facets": {
+        "weaponType": "Polearm",
+        "rarity": 4,
+        "property": "ATK Percentage"
+      }
+    },
+    {
+      "id": "MistsplitterReforged",
+      "kind": "weapon",
+      "names": {
+        "en": "Mistsplitter Reforged",
+        "zh-CN": "雾切之回光"
+      },
+      "facets": {
+        "weaponType": "Sword",
+        "rarity": 5,
+        "property": "CRIT DMG"
+      }
+    },
+    {
+      "id": "MitternachtsWaltz",
+      "kind": "weapon",
+      "names": {
+        "en": "Mitternachts Waltz",
+        "zh-CN": "幽夜华尔兹"
+      },
+      "facets": {
+        "weaponType": "Bow",
+        "rarity": 4,
+        "property": "Physical DMG Bonus"
+      }
+    },
+    {
+      "id": "Mitya",
+      "kind": "character",
+      "names": {
+        "en": "Mitya",
+        "zh-CN": "米提亚"
+      },
+      "facets": {
+        "element": "Electro",
+        "weaponType": "Catalyst",
+        "rarity": 5,
+        "region": "Snezhnaya",
+        "property": "CRIT DMG"
+      }
+    },
+    {
+      "id": "Mona",
+      "kind": "character",
+      "names": {
+        "en": "Mona",
+        "zh-CN": "莫娜"
+      },
+      "facets": {
+        "element": "Hydro",
+        "weaponType": "Catalyst",
+        "rarity": 5,
+        "region": "Mondstadt",
+        "property": "Energy Recharge"
+      }
+    },
+    {
+      "id": "Mona-PactOfStarsAndMoon",
+      "kind": "outfit",
+      "names": {
+        "en": "Pact of Stars and Moon",
+        "zh-CN": "星与月之约"
+      },
+      "facets": {
+        "rarity": 4
+      },
+      "ownerId": "Mona"
+    },
+    {
+      "id": "Moonpiercer",
+      "kind": "weapon",
+      "names": {
+        "en": "Moonpiercer",
+        "zh-CN": "贯月矢"
+      },
+      "facets": {
+        "weaponType": "Polearm",
+        "rarity": 4,
+        "property": "Elemental Mastery"
+      }
+    },
+    {
+      "id": "MoonweaversDawn",
+      "kind": "weapon",
+      "names": {
+        "en": "Moonweaver's Dawn",
+        "zh-CN": "织月者的曙色"
+      },
+      "facets": {
+        "weaponType": "Sword",
+        "rarity": 4,
+        "property": "ATK Percentage"
+      }
+    },
+    {
+      "id": "MountainBracingBolt",
+      "kind": "weapon",
+      "names": {
+        "en": "Mountain-Bracing Bolt",
+        "zh-CN": "镇山之钉"
+      },
+      "facets": {
+        "weaponType": "Polearm",
+        "rarity": 4,
+        "property": "Energy Recharge"
+      }
+    },
+    {
+      "id": "MouunsMoon",
+      "kind": "weapon",
+      "names": {
+        "en": "Mouun's Moon",
+        "zh-CN": "曚云之月"
+      },
+      "facets": {
+        "weaponType": "Bow",
+        "rarity": 4,
+        "property": "ATK Percentage"
+      }
+    },
+    {
+      "id": "Mualani",
+      "kind": "character",
+      "names": {
+        "en": "Mualani",
+        "zh-CN": "玛拉妮"
+      },
+      "facets": {
+        "element": "Hydro",
+        "weaponType": "Catalyst",
+        "rarity": 5,
+        "region": "Natlan",
+        "property": "CRIT Rate"
+      }
+    },
+    {
+      "id": "Nahida",
+      "kind": "character",
+      "names": {
+        "en": "Nahida",
+        "zh-CN": "纳西妲"
+      },
+      "facets": {
+        "element": "Dendro",
+        "weaponType": "Catalyst",
+        "rarity": 5,
+        "region": "Sumeru",
+        "property": "Elemental Mastery"
+      }
+    },
+    {
+      "id": "Navia",
+      "kind": "character",
+      "names": {
+        "en": "Navia",
+        "zh-CN": "娜维娅"
+      },
+      "facets": {
+        "element": "Geo",
+        "weaponType": "Claymore",
+        "rarity": 5,
+        "region": "Fontaine",
+        "property": "CRIT DMG"
+      }
+    },
+    {
+      "id": "Nefer",
+      "kind": "character",
+      "names": {
+        "en": "Nefer",
+        "zh-CN": "奈芙尔"
+      },
+      "facets": {
+        "element": "Dendro",
+        "weaponType": "Catalyst",
+        "rarity": 5,
+        "region": "Nod-Krai",
+        "property": "CRIT DMG"
+      }
+    },
+    {
+      "id": "Neuvillette",
+      "kind": "character",
+      "names": {
+        "en": "Neuvillette",
+        "zh-CN": "那维莱特"
+      },
+      "facets": {
+        "element": "Hydro",
+        "weaponType": "Catalyst",
+        "rarity": 5,
+        "region": "Fontaine",
+        "property": "CRIT DMG"
+      }
+    },
+    {
+      "id": "Neuvillette-MelusentGift",
+      "kind": "outfit",
+      "names": {
+        "en": "Melusent Gift",
+        "zh-CN": "莘露的赠礼"
+      },
+      "facets": {
+        "rarity": 4
+      },
+      "ownerId": "Neuvillette"
+    },
+    {
+      "id": "NewBough",
+      "kind": "weapon",
+      "names": {
+        "en": "New Bough",
+        "zh-CN": "新枝"
+      },
+      "facets": {
+        "weaponType": "Sword",
+        "rarity": 4,
+        "property": "CRIT DMG"
+      }
+    },
+    {
+      "id": "Nicole",
+      "kind": "character",
+      "names": {
+        "en": "Nicole",
+        "zh-CN": "尼可"
+      },
+      "facets": {
+        "element": "Pyro",
+        "weaponType": "Catalyst",
+        "rarity": 5,
+        "region": "Other",
+        "property": "ATK"
+      }
+    },
+    {
+      "id": "NightweaversLookingGlass",
+      "kind": "weapon",
+      "names": {
+        "en": "Nightweaver's Looking Glass",
+        "zh-CN": "纺夜天镜"
+      },
+      "facets": {
+        "weaponType": "Catalyst",
+        "rarity": 5,
+        "property": "Elemental Mastery"
+      }
+    },
+    {
+      "id": "Nilou",
+      "kind": "character",
+      "names": {
+        "en": "Nilou",
+        "zh-CN": "妮露"
+      },
+      "facets": {
+        "element": "Hydro",
+        "weaponType": "Sword",
+        "rarity": 5,
+        "region": "Sumeru",
+        "property": "HP"
+      }
+    },
+    {
+      "id": "Nilou-BreezeOfSabaa",
+      "kind": "outfit",
+      "names": {
+        "en": "Breeze of Sabaa",
+        "zh-CN": "莎邦之息"
+      },
+      "facets": {
+        "rarity": 4
+      },
+      "ownerId": "Nilou"
+    },
+    {
+      "id": "Ningguang",
+      "kind": "character",
+      "names": {
+        "en": "Ningguang",
+        "zh-CN": "凝光"
+      },
+      "facets": {
+        "element": "Geo",
+        "weaponType": "Catalyst",
+        "rarity": 4,
+        "region": "Liyue",
+        "property": "Geo DMG Bonus"
+      }
+    },
+    {
+      "id": "Ningguang-OrchidsEveningGown",
+      "kind": "outfit",
+      "names": {
+        "en": "Orchid's Evening Gown",
+        "zh-CN": "纱中幽兰"
+      },
+      "facets": {
+        "rarity": 4
+      },
+      "ownerId": "Ningguang"
+    },
+    {
+      "id": "NocturnesCurtainCall",
+      "kind": "weapon",
+      "names": {
+        "en": "Nocturne's Curtain Call",
+        "zh-CN": "帷间夜曲"
+      },
+      "facets": {
+        "weaponType": "Catalyst",
+        "rarity": 5,
+        "property": "CRIT DMG"
+      }
+    },
+    {
+      "id": "Noelle",
+      "kind": "character",
+      "names": {
+        "en": "Noelle",
+        "zh-CN": "诺艾尔"
+      },
+      "facets": {
+        "element": "Geo",
+        "weaponType": "Claymore",
+        "rarity": 4,
+        "region": "Mondstadt",
+        "property": "DEF"
+      }
+    },
+    {
+      "id": "OathswornEye",
+      "kind": "weapon",
+      "names": {
+        "en": "Oathsworn Eye",
+        "zh-CN": "证誓之明瞳"
+      },
+      "facets": {
+        "weaponType": "Catalyst",
+        "rarity": 4,
+        "property": "ATK Percentage"
+      }
+    },
+    {
+      "id": "Odette",
+      "kind": "character",
+      "names": {
+        "en": "Odette",
+        "zh-CN": "奥黛塔"
+      },
+      "facets": {
+        "element": "Cryo",
+        "weaponType": "Sword",
+        "rarity": 5,
+        "region": "Snezhnaya",
+        "property": "CRIT DMG"
+      }
+    },
+    {
+      "id": "OldMercsPal",
+      "kind": "weapon",
+      "names": {
+        "en": "Old Merc's Pal",
+        "zh-CN": "佣兵重剑"
+      },
+      "facets": {
+        "weaponType": "Claymore",
+        "rarity": 2
+      }
+    },
+    {
+      "id": "Ororon",
+      "kind": "character",
+      "names": {
+        "en": "Ororon",
+        "zh-CN": "欧洛伦"
+      },
+      "facets": {
+        "element": "Electro",
+        "weaponType": "Bow",
+        "rarity": 4,
+        "region": "Natlan",
+        "property": "ATK"
+      }
+    },
+    {
+      "id": "OtherworldlyStory",
+      "kind": "weapon",
+      "names": {
+        "en": "Otherworldly Story",
+        "zh-CN": "异世界行记"
+      },
+      "facets": {
+        "weaponType": "Catalyst",
+        "rarity": 3,
+        "property": "Energy Recharge"
+      }
+    },
+    {
+      "id": "Paimon",
+      "kind": "character",
+      "names": {
+        "en": "Paimon",
+        "zh-CN": "派蒙"
+      },
+      "facets": {
+        "element": "",
+        "weaponType": "",
+        "rarity": 5,
+        "region": "Other"
+      }
+    },
+    {
+      "id": "PeakPatrolSong",
+      "kind": "weapon",
+      "names": {
+        "en": "Peak Patrol Song",
+        "zh-CN": "岩峰巡歌"
+      },
+      "facets": {
+        "weaponType": "Sword",
+        "rarity": 5,
+        "property": "DEF Percentage"
+      }
+    },
+    {
+      "id": "PocketGrimoire",
+      "kind": "weapon",
+      "names": {
+        "en": "Pocket Grimoire",
+        "zh-CN": "口袋魔导书"
+      },
+      "facets": {
+        "weaponType": "Catalyst",
+        "rarity": 2
+      }
+    },
+    {
+      "id": "PolarStar",
+      "kind": "weapon",
+      "names": {
+        "en": "Polar Star",
+        "zh-CN": "冬极白星"
+      },
+      "facets": {
+        "weaponType": "Bow",
+        "rarity": 5,
+        "property": "CRIT Rate"
+      }
+    },
+    {
+      "id": "PortablePowerSaw",
+      "kind": "weapon",
+      "names": {
+        "en": "Portable Power Saw",
+        "zh-CN": "便携动力锯"
+      },
+      "facets": {
+        "weaponType": "Claymore",
+        "rarity": 4,
+        "property": "HP Percentage"
+      }
+    },
+    {
+      "id": "Predator",
+      "kind": "weapon",
+      "names": {
+        "en": "Predator",
+        "zh-CN": "掠食者"
+      },
+      "facets": {
+        "weaponType": "Bow",
+        "rarity": 4,
+        "property": "ATK Percentage"
+      }
+    },
+    {
+      "id": "PrimordialJadeCutter",
+      "kind": "weapon",
+      "names": {
+        "en": "Primordial Jade Cutter",
+        "zh-CN": "磐岩结绿"
+      },
+      "facets": {
+        "weaponType": "Sword",
+        "rarity": 5,
+        "property": "CRIT Rate"
+      }
+    },
+    {
+      "id": "PrimordialJadeWingedSpear",
+      "kind": "weapon",
+      "names": {
+        "en": "Primordial Jade Winged-Spear",
+        "zh-CN": "和璞鸢"
+      },
+      "facets": {
+        "weaponType": "Polearm",
+        "rarity": 5,
+        "property": "CRIT Rate"
+      }
+    },
+    {
+      "id": "ProspectorsDrill",
+      "kind": "weapon",
+      "names": {
+        "en": "Prospector's Drill",
+        "zh-CN": "勘探钻机"
+      },
+      "facets": {
+        "weaponType": "Polearm",
+        "rarity": 4,
+        "property": "ATK Percentage"
+      }
+    },
+    {
+      "id": "ProspectorsShovel",
+      "kind": "weapon",
+      "names": {
+        "en": "Prospector's Shovel",
+        "zh-CN": "掘金之锹"
+      },
+      "facets": {
+        "weaponType": "Polearm",
+        "rarity": 4,
+        "property": "ATK Percentage"
+      }
+    },
+    {
+      "id": "PrototypeAmber",
+      "kind": "weapon",
+      "names": {
+        "en": "Prototype Amber",
+        "zh-CN": "试作金珀"
+      },
+      "facets": {
+        "weaponType": "Catalyst",
+        "rarity": 4,
+        "property": "HP Percentage"
+      }
+    },
+    {
+      "id": "PrototypeArchaic",
+      "kind": "weapon",
+      "names": {
+        "en": "Prototype Archaic",
+        "zh-CN": "试作古华"
+      },
+      "facets": {
+        "weaponType": "Claymore",
+        "rarity": 4,
+        "property": "ATK Percentage"
+      }
+    },
+    {
+      "id": "PrototypeCrescent",
+      "kind": "weapon",
+      "names": {
+        "en": "Prototype Crescent",
+        "zh-CN": "试作澹月"
+      },
+      "facets": {
+        "weaponType": "Bow",
+        "rarity": 4,
+        "property": "ATK Percentage"
+      }
+    },
+    {
+      "id": "PrototypeRancour",
+      "kind": "weapon",
+      "names": {
+        "en": "Prototype Rancour",
+        "zh-CN": "试作斩岩"
+      },
+      "facets": {
+        "weaponType": "Sword",
+        "rarity": 4,
+        "property": "Physical DMG Bonus"
+      }
+    },
+    {
+      "id": "PrototypeStarglitter",
+      "kind": "weapon",
+      "names": {
+        "en": "Prototype Starglitter",
+        "zh-CN": "试作星镰"
+      },
+      "facets": {
+        "weaponType": "Polearm",
+        "rarity": 4,
+        "property": "Energy Recharge"
+      }
+    },
+    {
+      "id": "Prune",
+      "kind": "character",
+      "names": {
+        "en": "Prune",
+        "zh-CN": "布伦妮"
+      },
+      "facets": {
+        "element": "Anemo",
+        "weaponType": "Catalyst",
+        "rarity": 4,
+        "region": "Mondstadt",
+        "property": "ATK"
+      }
+    },
+    {
+      "id": "Qiqi",
+      "kind": "character",
+      "names": {
+        "en": "Qiqi",
+        "zh-CN": "七七"
+      },
+      "facets": {
+        "element": "Cryo",
+        "weaponType": "Sword",
+        "rarity": 5,
+        "region": "Liyue",
+        "property": "Healing Bonus"
+      }
+    },
+    {
+      "id": "RaidenShogun",
+      "kind": "character",
+      "names": {
+        "en": "Raiden Shogun",
+        "zh-CN": "雷电将军"
+      },
+      "facets": {
+        "element": "Electro",
+        "weaponType": "Polearm",
+        "rarity": 5,
+        "region": "Inazuma",
+        "property": "Energy Recharge"
+      }
+    },
+    {
+      "id": "RainbowSerpentsRainBow",
+      "kind": "weapon",
+      "names": {
+        "en": "Rainbow Serpent's Rain Bow",
+        "zh-CN": "虹蛇的雨弦"
+      },
+      "facets": {
+        "weaponType": "Bow",
+        "rarity": 4,
+        "property": "Energy Recharge"
+      }
+    },
+    {
+      "id": "Rainslasher",
+      "kind": "weapon",
+      "names": {
+        "en": "Rainslasher",
+        "zh-CN": "雨裁"
+      },
+      "facets": {
+        "weaponType": "Claymore",
+        "rarity": 4,
+        "property": "Elemental Mastery"
+      }
+    },
+    {
+      "id": "RangeGauge",
+      "kind": "weapon",
+      "names": {
+        "en": "Range Gauge",
+        "zh-CN": "测距规"
+      },
+      "facets": {
+        "weaponType": "Bow",
+        "rarity": 4,
+        "property": "ATK Percentage"
+      }
+    },
+    {
+      "id": "RavenBow",
+      "kind": "weapon",
+      "names": {
+        "en": "Raven Bow",
+        "zh-CN": "鸦羽弓"
+      },
+      "facets": {
+        "weaponType": "Bow",
+        "rarity": 3,
+        "property": "Elemental Mastery"
+      }
+    },
+    {
+      "id": "Razor",
+      "kind": "character",
+      "names": {
+        "en": "Razor",
+        "zh-CN": "雷泽"
+      },
+      "facets": {
+        "element": "Electro",
+        "weaponType": "Claymore",
+        "rarity": 4,
+        "region": "Mondstadt",
+        "property": "Physical DMG Bonus"
+      }
+    },
+    {
+      "id": "RecurveBow",
+      "kind": "weapon",
+      "names": {
+        "en": "Recurve Bow",
+        "zh-CN": "反曲弓"
+      },
+      "facets": {
+        "weaponType": "Bow",
+        "rarity": 3,
+        "property": "HP Percentage"
+      }
+    },
+    {
+      "id": "RedhornStonethresher",
+      "kind": "weapon",
+      "names": {
+        "en": "Redhorn Stonethresher",
+        "zh-CN": "赤角石溃杵"
+      },
+      "facets": {
+        "weaponType": "Claymore",
+        "rarity": 5,
+        "property": "CRIT DMG"
+      }
+    },
+    {
+      "id": "ReliquaryOfTruth",
+      "kind": "weapon",
+      "names": {
+        "en": "Reliquary of Truth",
+        "zh-CN": "真语秘匣"
+      },
+      "facets": {
+        "weaponType": "Catalyst",
+        "rarity": 5,
+        "property": "CRIT DMG"
+      }
+    },
+    {
+      "id": "RightfulReward",
+      "kind": "weapon",
+      "names": {
+        "en": "Rightful Reward",
+        "zh-CN": "公义的酬报"
+      },
+      "facets": {
+        "weaponType": "Polearm",
+        "rarity": 4,
+        "property": "HP Percentage"
+      }
+    },
+    {
+      "id": "RingOfYaxche",
+      "kind": "weapon",
+      "names": {
+        "en": "Ring of Yaxche",
+        "zh-CN": "木棉之环"
+      },
+      "facets": {
+        "weaponType": "Catalyst",
+        "rarity": 4,
+        "property": "HP Percentage"
+      }
+    },
+    {
+      "id": "Rosaria",
+      "kind": "character",
+      "names": {
+        "en": "Rosaria",
+        "zh-CN": "罗莎莉亚"
+      },
+      "facets": {
+        "element": "Cryo",
+        "weaponType": "Polearm",
+        "rarity": 4,
+        "region": "Mondstadt",
+        "property": "ATK"
+      }
+    },
+    {
+      "id": "Rosaria-ToTheChurchsFreeSpirit",
+      "kind": "outfit",
+      "names": {
+        "en": "To the Church's Free Spirit",
+        "zh-CN": "致教会自由人"
+      },
+      "facets": {
+        "rarity": 4
+      },
+      "ownerId": "Rosaria"
+    },
+    {
+      "id": "RoyalBow",
+      "kind": "weapon",
+      "names": {
+        "en": "Royal Bow",
+        "zh-CN": "宗室长弓"
+      },
+      "facets": {
+        "weaponType": "Bow",
+        "rarity": 4,
+        "property": "ATK Percentage"
+      }
+    },
+    {
+      "id": "RoyalGreatsword",
+      "kind": "weapon",
+      "names": {
+        "en": "Royal Greatsword",
+        "zh-CN": "宗室大剑"
+      },
+      "facets": {
+        "weaponType": "Claymore",
+        "rarity": 4,
+        "property": "ATK Percentage"
+      }
+    },
+    {
+      "id": "RoyalGrimoire",
+      "kind": "weapon",
+      "names": {
+        "en": "Royal Grimoire",
+        "zh-CN": "宗室秘法录"
+      },
+      "facets": {
+        "weaponType": "Catalyst",
+        "rarity": 4,
+        "property": "ATK Percentage"
+      }
+    },
+    {
+      "id": "RoyalLongsword",
+      "kind": "weapon",
+      "names": {
+        "en": "Royal Longsword",
+        "zh-CN": "宗室长剑"
+      },
+      "facets": {
+        "weaponType": "Sword",
+        "rarity": 4,
+        "property": "ATK Percentage"
+      }
+    },
+    {
+      "id": "RoyalSpear",
+      "kind": "weapon",
+      "names": {
+        "en": "Royal Spear",
+        "zh-CN": "宗室猎枪"
+      },
+      "facets": {
+        "weaponType": "Polearm",
+        "rarity": 4,
+        "property": "ATK Percentage"
+      }
+    },
+    {
+      "id": "Rust",
+      "kind": "weapon",
+      "names": {
+        "en": "Rust",
+        "zh-CN": "弓藏"
+      },
+      "facets": {
+        "weaponType": "Bow",
+        "rarity": 4,
+        "property": "ATK Percentage"
+      }
+    },
+    {
+      "id": "SacrificersStaff",
+      "kind": "weapon",
+      "names": {
+        "en": "Sacrificer's Staff",
+        "zh-CN": "圣祭者的辉杖"
+      },
+      "facets": {
+        "weaponType": "Polearm",
+        "rarity": 4,
+        "property": "CRIT Rate"
+      }
+    },
+    {
+      "id": "SacrificialBow",
+      "kind": "weapon",
+      "names": {
+        "en": "Sacrificial Bow",
+        "zh-CN": "祭礼弓"
+      },
+      "facets": {
+        "weaponType": "Bow",
+        "rarity": 4,
+        "property": "Energy Recharge"
+      }
+    },
+    {
+      "id": "SacrificialFragments",
+      "kind": "weapon",
+      "names": {
+        "en": "Sacrificial Fragments",
+        "zh-CN": "祭礼残章"
+      },
+      "facets": {
+        "weaponType": "Catalyst",
+        "rarity": 4,
+        "property": "Elemental Mastery"
+      }
+    },
+    {
+      "id": "SacrificialGreatsword",
+      "kind": "weapon",
+      "names": {
+        "en": "Sacrificial Greatsword",
+        "zh-CN": "祭礼大剑"
+      },
+      "facets": {
+        "weaponType": "Claymore",
+        "rarity": 4,
+        "property": "Energy Recharge"
+      }
+    },
+    {
+      "id": "SacrificialJade",
+      "kind": "weapon",
+      "names": {
+        "en": "Sacrificial Jade",
+        "zh-CN": "遗祀玉珑"
+      },
+      "facets": {
+        "weaponType": "Catalyst",
+        "rarity": 4,
+        "property": "CRIT Rate"
+      }
+    },
+    {
+      "id": "SacrificialSword",
+      "kind": "weapon",
+      "names": {
+        "en": "Sacrificial Sword",
+        "zh-CN": "祭礼剑"
+      },
+      "facets": {
+        "weaponType": "Sword",
+        "rarity": 4,
+        "property": "Energy Recharge"
+      }
+    },
+    {
+      "id": "Sandrone",
+      "kind": "character",
+      "names": {
+        "en": "Sandrone",
+        "zh-CN": "桑多涅"
+      },
+      "facets": {
+        "element": "Cryo",
+        "weaponType": "Claymore",
+        "rarity": 5,
+        "region": "Snezhnaya",
+        "property": "CRIT Rate"
+      }
+    },
+    {
+      "id": "SangonomiyaKokomi",
+      "kind": "character",
+      "names": {
+        "en": "Sangonomiya Kokomi",
+        "zh-CN": "珊瑚宫心海"
+      },
+      "facets": {
+        "element": "Hydro",
+        "weaponType": "Catalyst",
+        "rarity": 5,
+        "region": "Inazuma",
+        "property": "Hydro DMG Bonus"
+      }
+    },
+    {
+      "id": "SapwoodBlade",
+      "kind": "weapon",
+      "names": {
+        "en": "Sapwood Blade",
+        "zh-CN": "原木刀"
+      },
+      "facets": {
+        "weaponType": "Sword",
+        "rarity": 4,
+        "property": "Energy Recharge"
+      }
+    },
+    {
+      "id": "Sayu",
+      "kind": "character",
+      "names": {
+        "en": "Sayu",
+        "zh-CN": "早柚"
+      },
+      "facets": {
+        "element": "Anemo",
+        "weaponType": "Claymore",
+        "rarity": 4,
+        "region": "Inazuma",
+        "property": "Elemental Mastery"
+      }
+    },
+    {
+      "id": "ScionOfTheBlazingSun",
+      "kind": "weapon",
+      "names": {
+        "en": "Scion of the Blazing Sun",
+        "zh-CN": "烈阳之嗣"
+      },
+      "facets": {
+        "weaponType": "Bow",
+        "rarity": 4,
+        "property": "CRIT Rate"
+      }
+    },
+    {
+      "id": "SeasonedHuntersBow",
+      "kind": "weapon",
+      "names": {
+        "en": "Seasoned Hunter's Bow",
+        "zh-CN": "历练的猎弓"
+      },
+      "facets": {
+        "weaponType": "Bow",
+        "rarity": 2
+      }
+    },
+    {
+      "id": "SequenceOfSolitude",
+      "kind": "weapon",
+      "names": {
+        "en": "Sequence of Solitude",
+        "zh-CN": "冷寂迸音"
+      },
+      "facets": {
+        "weaponType": "Bow",
+        "rarity": 4,
+        "property": "HP Percentage"
+      }
+    },
+    {
+      "id": "SerenitysCall",
+      "kind": "weapon",
+      "names": {
+        "en": "Serenity's Call",
+        "zh-CN": "谧音吹哨"
+      },
+      "facets": {
+        "weaponType": "Sword",
+        "rarity": 4,
+        "property": "Energy Recharge"
+      }
+    },
+    {
+      "id": "SerpentSpine",
+      "kind": "weapon",
+      "names": {
+        "en": "Serpent Spine",
+        "zh-CN": "螭骨剑"
+      },
+      "facets": {
+        "weaponType": "Claymore",
+        "rarity": 4,
+        "property": "CRIT Rate"
+      }
+    },
+    {
+      "id": "Sethos",
+      "kind": "character",
+      "names": {
+        "en": "Sethos",
+        "zh-CN": "赛索斯"
+      },
+      "facets": {
+        "element": "Electro",
+        "weaponType": "Bow",
+        "rarity": 4,
+        "region": "Sumeru",
+        "property": "Elemental Mastery"
+      }
+    },
+    {
+      "id": "SharpshootersOath",
+      "kind": "weapon",
+      "names": {
+        "en": "Sharpshooter's Oath",
+        "zh-CN": "神射手之誓"
+      },
+      "facets": {
+        "weaponType": "Bow",
+        "rarity": 3,
+        "property": "CRIT DMG"
+      }
+    },
+    {
+      "id": "Shenhe",
+      "kind": "character",
+      "names": {
+        "en": "Shenhe",
+        "zh-CN": "申鹤"
+      },
+      "facets": {
+        "element": "Cryo",
+        "weaponType": "Polearm",
+        "rarity": 5,
+        "region": "Liyue",
+        "property": "ATK"
+      }
+    },
+    {
+      "id": "Shenhe-FrostflowerDew",
+      "kind": "outfit",
+      "names": {
+        "en": "Frostflower Dew",
+        "zh-CN": "冷花幽露"
+      },
+      "facets": {
+        "rarity": 4
+      },
+      "ownerId": "Shenhe"
+    },
+    {
+      "id": "ShikanoinHeizou",
+      "kind": "character",
+      "names": {
+        "en": "Shikanoin Heizou",
+        "zh-CN": "鹿野院平藏"
+      },
+      "facets": {
+        "element": "Anemo",
+        "weaponType": "Catalyst",
+        "rarity": 4,
+        "region": "Inazuma",
+        "property": "Anemo DMG Bonus"
+      }
+    },
+    {
+      "id": "Sigewinne",
+      "kind": "character",
+      "names": {
+        "en": "Sigewinne",
+        "zh-CN": "希格雯"
+      },
+      "facets": {
+        "element": "Hydro",
+        "weaponType": "Bow",
+        "rarity": 5,
+        "region": "Fontaine",
+        "property": "HP"
+      }
+    },
+    {
+      "id": "SilverLight",
+      "kind": "weapon",
+      "names": {
+        "en": "Silver Light",
+        "zh-CN": "银釭"
+      },
+      "facets": {
+        "weaponType": "Sword",
+        "rarity": 4,
+        "property": "ATK Percentage"
+      }
+    },
+    {
+      "id": "SilvershowerHeartstrings",
+      "kind": "weapon",
+      "names": {
+        "en": "Silvershower Heartstrings",
+        "zh-CN": "白雨心弦"
+      },
+      "facets": {
+        "weaponType": "Bow",
+        "rarity": 5,
+        "property": "HP Percentage"
+      }
+    },
+    {
+      "id": "SilverSword",
+      "kind": "weapon",
+      "names": {
+        "en": "Silver Sword",
+        "zh-CN": "银剑"
+      },
+      "facets": {
+        "weaponType": "Sword",
+        "rarity": 2
+      }
+    },
+    {
+      "id": "Skirk",
+      "kind": "character",
+      "names": {
+        "en": "Skirk",
+        "zh-CN": "丝柯克"
+      },
+      "facets": {
+        "element": "Cryo",
+        "weaponType": "Sword",
+        "rarity": 5,
+        "region": "Other",
+        "property": "CRIT DMG"
+      }
+    },
+    {
+      "id": "SkyriderGreatsword",
+      "kind": "weapon",
+      "names": {
+        "en": "Skyrider Greatsword",
+        "zh-CN": "飞天大御剑"
+      },
+      "facets": {
+        "weaponType": "Claymore",
+        "rarity": 3,
+        "property": "Physical DMG Bonus"
+      }
+    },
+    {
+      "id": "SkyriderSword",
+      "kind": "weapon",
+      "names": {
+        "en": "Skyrider Sword",
+        "zh-CN": "飞天御剑"
+      },
+      "facets": {
+        "weaponType": "Sword",
+        "rarity": 3,
+        "property": "Energy Recharge"
+      }
+    },
+    {
+      "id": "SkywardAtlas",
+      "kind": "weapon",
+      "names": {
+        "en": "Skyward Atlas",
+        "zh-CN": "天空之卷"
+      },
+      "facets": {
+        "weaponType": "Catalyst",
+        "rarity": 5,
+        "property": "ATK Percentage"
+      }
+    },
+    {
+      "id": "SkywardBlade",
+      "kind": "weapon",
+      "names": {
+        "en": "Skyward Blade",
+        "zh-CN": "天空之刃"
+      },
+      "facets": {
+        "weaponType": "Sword",
+        "rarity": 5,
+        "property": "Energy Recharge"
+      }
+    },
+    {
+      "id": "SkywardHarp",
+      "kind": "weapon",
+      "names": {
+        "en": "Skyward Harp",
+        "zh-CN": "天空之翼"
+      },
+      "facets": {
+        "weaponType": "Bow",
+        "rarity": 5,
+        "property": "CRIT Rate"
+      }
+    },
+    {
+      "id": "SkywardPride",
+      "kind": "weapon",
+      "names": {
+        "en": "Skyward Pride",
+        "zh-CN": "天空之傲"
+      },
+      "facets": {
+        "weaponType": "Claymore",
+        "rarity": 5,
+        "property": "Energy Recharge"
+      }
+    },
+    {
+      "id": "SkywardSpine",
+      "kind": "weapon",
+      "names": {
+        "en": "Skyward Spine",
+        "zh-CN": "天空之脊"
+      },
+      "facets": {
+        "weaponType": "Polearm",
+        "rarity": 5,
+        "property": "Energy Recharge"
+      }
+    },
+    {
+      "id": "Slingshot",
+      "kind": "weapon",
+      "names": {
+        "en": "Slingshot",
+        "zh-CN": "弹弓"
+      },
+      "facets": {
+        "weaponType": "Bow",
+        "rarity": 3,
+        "property": "CRIT Rate"
+      }
+    },
+    {
+      "id": "SnareHook",
+      "kind": "weapon",
+      "names": {
+        "en": "Snare Hook",
+        "zh-CN": "罗网勾针"
+      },
+      "facets": {
+        "weaponType": "Bow",
+        "rarity": 4,
+        "property": "Energy Recharge"
+      }
+    },
+    {
+      "id": "SnowTombedStarsilver",
+      "kind": "weapon",
+      "names": {
+        "en": "Snow-Tombed Starsilver",
+        "zh-CN": "雪葬的星银"
+      },
+      "facets": {
+        "weaponType": "Claymore",
+        "rarity": 4,
+        "property": "Physical DMG Bonus"
+      }
+    },
+    {
+      "id": "SolarPearl",
+      "kind": "weapon",
+      "names": {
+        "en": "Solar Pearl",
+        "zh-CN": "匣里日月"
+      },
+      "facets": {
+        "weaponType": "Catalyst",
+        "rarity": 4,
+        "property": "CRIT Rate"
+      }
+    },
+    {
+      "id": "SongOfBrokenPines",
+      "kind": "weapon",
+      "names": {
+        "en": "Song of Broken Pines",
+        "zh-CN": "松籁响起之时"
+      },
+      "facets": {
+        "weaponType": "Claymore",
+        "rarity": 5,
+        "property": "Physical DMG Bonus"
+      }
+    },
+    {
+      "id": "SongOfStillness",
+      "kind": "weapon",
+      "names": {
+        "en": "Song of Stillness",
+        "zh-CN": "静谧之曲"
+      },
+      "facets": {
+        "weaponType": "Bow",
+        "rarity": 4,
+        "property": "ATK Percentage"
+      }
+    },
+    {
+      "id": "SongOfTheVigil",
+      "kind": "weapon",
+      "names": {
+        "en": "Song of the Vigil",
+        "zh-CN": "戍望谣歌"
+      },
+      "facets": {
+        "weaponType": "Polearm",
+        "rarity": 4,
+        "property": "Elemental Mastery"
+      }
+    },
+    {
+      "id": "SplendorOfTranquilWaters",
+      "kind": "weapon",
+      "names": {
+        "en": "Splendor of Tranquil Waters",
+        "zh-CN": "静水流涌之辉"
+      },
+      "facets": {
+        "weaponType": "Sword",
+        "rarity": 5,
+        "property": "CRIT DMG"
+      }
+    },
+    {
+      "id": "StaffOfHoma",
+      "kind": "weapon",
+      "names": {
+        "en": "Staff of Homa",
+        "zh-CN": "护摩之杖"
+      },
+      "facets": {
+        "weaponType": "Polearm",
+        "rarity": 5,
+        "property": "CRIT DMG"
+      }
+    },
+    {
+      "id": "StaffOfTheScarletSands",
+      "kind": "weapon",
+      "names": {
+        "en": "Staff of the Scarlet Sands",
+        "zh-CN": "赤沙之杖"
+      },
+      "facets": {
+        "weaponType": "Polearm",
+        "rarity": 5,
+        "property": "CRIT Rate"
+      }
+    },
+    {
+      "id": "StarcallersWatch",
+      "kind": "weapon",
+      "names": {
+        "en": "Starcaller's Watch",
+        "zh-CN": "祭星者之望"
+      },
+      "facets": {
+        "weaponType": "Catalyst",
+        "rarity": 5,
+        "property": "Elemental Mastery"
+      }
+    },
+    {
+      "id": "StarsealedEdict",
+      "kind": "weapon",
+      "names": {
+        "en": "Starsealed Edict",
+        "zh-CN": "秘星典谕"
+      },
+      "facets": {
+        "weaponType": "Catalyst",
+        "rarity": 5,
+        "property": "CRIT DMG"
+      }
+    },
+    {
+      "id": "SturdyBone",
+      "kind": "weapon",
+      "names": {
+        "en": "Sturdy Bone",
+        "zh-CN": "弥坚骨"
+      },
+      "facets": {
+        "weaponType": "Sword",
+        "rarity": 4,
+        "property": "ATK Percentage"
+      }
+    },
+    {
+      "id": "Sucrose",
+      "kind": "character",
+      "names": {
+        "en": "Sucrose",
+        "zh-CN": "砂糖"
+      },
+      "facets": {
+        "element": "Anemo",
+        "weaponType": "Catalyst",
+        "rarity": 4,
+        "region": "Mondstadt",
+        "property": "Anemo DMG Bonus"
+      }
+    },
+    {
+      "id": "SummitShaper",
+      "kind": "weapon",
+      "names": {
+        "en": "Summit Shaper",
+        "zh-CN": "斫峰之刃"
+      },
+      "facets": {
+        "weaponType": "Sword",
+        "rarity": 5,
+        "property": "ATK Percentage"
+      }
+    },
+    {
+      "id": "SunnyMorningSleepIn",
+      "kind": "weapon",
+      "names": {
+        "en": "Sunny Morning Sleep-In",
+        "zh-CN": "寝正月初晴"
+      },
+      "facets": {
+        "weaponType": "Catalyst",
+        "rarity": 5,
+        "property": "Elemental Mastery"
+      }
+    },
+    {
+      "id": "SurfsUp",
+      "kind": "weapon",
+      "names": {
+        "en": "Surf's Up",
+        "zh-CN": "冲浪时光"
+      },
+      "facets": {
+        "weaponType": "Catalyst",
+        "rarity": 5,
+        "property": "CRIT DMG"
+      }
+    },
+    {
+      "id": "SwordOfDescension",
+      "kind": "weapon",
+      "names": {
+        "en": "Sword of Descension",
+        "zh-CN": "降临之剑"
+      },
+      "facets": {
+        "weaponType": "Sword",
+        "rarity": 4,
+        "property": "ATK Percentage"
+      }
+    },
+    {
+      "id": "SwordOfNarzissenkreuz",
+      "kind": "weapon",
+      "names": {
+        "en": "Sword of Narzissenkreuz",
+        "zh-CN": "水仙十字之剑"
+      },
+      "facets": {
+        "weaponType": "Sword",
+        "rarity": 4,
+        "property": "ATK Percentage"
+      }
+    },
+    {
+      "id": "SymphonistOfScents",
+      "kind": "weapon",
+      "names": {
+        "en": "Symphonist of Scents",
+        "zh-CN": "香韵奏者"
+      },
+      "facets": {
+        "weaponType": "Polearm",
+        "rarity": 5,
+        "property": "CRIT DMG"
+      }
+    },
+    {
+      "id": "TalkingStick",
+      "kind": "weapon",
+      "names": {
+        "en": "Talking Stick",
+        "zh-CN": "聊聊棒"
+      },
+      "facets": {
+        "weaponType": "Claymore",
+        "rarity": 4,
+        "property": "CRIT Rate"
+      }
+    },
+    {
+      "id": "TamayurateiNoOhanashi",
+      "kind": "weapon",
+      "names": {
+        "en": "Tamayuratei no Ohanashi",
+        "zh-CN": "且住亭御咄"
+      },
+      "facets": {
+        "weaponType": "Polearm",
+        "rarity": 4,
+        "property": "Energy Recharge"
+      }
+    },
+    {
+      "id": "Tartaglia",
+      "kind": "character",
+      "names": {
+        "en": "Tartaglia",
+        "zh-CN": "达达利亚"
+      },
+      "facets": {
+        "element": "Hydro",
+        "weaponType": "Bow",
+        "rarity": 5,
+        "region": "Snezhnaya",
+        "property": "Hydro DMG Bonus"
+      }
+    },
+    {
+      "id": "TheAlleyFlash",
+      "kind": "weapon",
+      "names": {
+        "en": "The Alley Flash",
+        "zh-CN": "暗巷闪光"
+      },
+      "facets": {
+        "weaponType": "Sword",
+        "rarity": 4,
+        "property": "Elemental Mastery"
+      }
+    },
+    {
+      "id": "TheBell",
+      "kind": "weapon",
+      "names": {
+        "en": "The Bell",
+        "zh-CN": "钟剑"
+      },
+      "facets": {
+        "weaponType": "Claymore",
+        "rarity": 4,
+        "property": "HP Percentage"
+      }
+    },
+    {
+      "id": "TheBlackSword",
+      "kind": "weapon",
+      "names": {
+        "en": "The Black Sword",
+        "zh-CN": "黑剑"
+      },
+      "facets": {
+        "weaponType": "Sword",
+        "rarity": 4,
+        "property": "CRIT Rate"
+      }
+    },
+    {
+      "id": "TheCatch",
+      "kind": "weapon",
+      "names": {
+        "en": "\"The Catch\"",
+        "zh-CN": "「渔获」"
+      },
+      "facets": {
+        "weaponType": "Polearm",
+        "rarity": 4,
+        "property": "Energy Recharge"
+      }
+    },
+    {
+      "id": "TheDaybreakChronicles",
+      "kind": "weapon",
+      "names": {
+        "en": "The Daybreak Chronicles",
+        "zh-CN": "黎明破晓之史"
+      },
+      "facets": {
+        "weaponType": "Bow",
+        "rarity": 5,
+        "property": "CRIT DMG"
+      }
+    },
+    {
+      "id": "TheDockhandsAssistant",
+      "kind": "weapon",
+      "names": {
+        "en": "The Dockhand's Assistant",
+        "zh-CN": "船坞长剑"
+      },
+      "facets": {
+        "weaponType": "Sword",
+        "rarity": 4,
+        "property": "HP Percentage"
+      }
+    },
+    {
+      "id": "TheFirstGreatMagic",
+      "kind": "weapon",
+      "names": {
+        "en": "The First Great Magic",
+        "zh-CN": "最初的大魔术"
+      },
+      "facets": {
+        "weaponType": "Bow",
+        "rarity": 5,
+        "property": "CRIT DMG"
+      }
+    },
+    {
+      "id": "TheFlute",
+      "kind": "weapon",
+      "names": {
+        "en": "The Flute",
+        "zh-CN": "笛剑"
+      },
+      "facets": {
+        "weaponType": "Sword",
+        "rarity": 4,
+        "property": "ATK Percentage"
+      }
+    },
+    {
+      "id": "TheStringless",
+      "kind": "weapon",
+      "names": {
+        "en": "The Stringless",
+        "zh-CN": "绝弦"
+      },
+      "facets": {
+        "weaponType": "Bow",
+        "rarity": 4,
+        "property": "Elemental Mastery"
+      }
+    },
+    {
+      "id": "TheUnforged",
+      "kind": "weapon",
+      "names": {
+        "en": "The Unforged",
+        "zh-CN": "无工之剑"
+      },
+      "facets": {
+        "weaponType": "Claymore",
+        "rarity": 5,
+        "property": "ATK Percentage"
+      }
+    },
+    {
+      "id": "TheViridescentHunt",
+      "kind": "weapon",
+      "names": {
+        "en": "The Viridescent Hunt",
+        "zh-CN": "苍翠猎弓"
+      },
+      "facets": {
+        "weaponType": "Bow",
+        "rarity": 4,
+        "property": "CRIT Rate"
+      }
+    },
+    {
+      "id": "TheWidsith",
+      "kind": "weapon",
+      "names": {
+        "en": "The Widsith",
+        "zh-CN": "流浪乐章"
+      },
+      "facets": {
+        "weaponType": "Catalyst",
+        "rarity": 4,
+        "property": "CRIT DMG"
+      }
+    },
+    {
+      "id": "Thoma",
+      "kind": "character",
+      "names": {
+        "en": "Thoma",
+        "zh-CN": "托马"
+      },
+      "facets": {
+        "element": "Pyro",
+        "weaponType": "Polearm",
+        "rarity": 4,
+        "region": "Inazuma",
+        "property": "ATK"
+      }
+    },
+    {
+      "id": "ThrillingTalesOfDragonSlayers",
+      "kind": "weapon",
+      "names": {
+        "en": "Thrilling Tales of Dragon Slayers",
+        "zh-CN": "讨龙英杰谭"
+      },
+      "facets": {
+        "weaponType": "Catalyst",
+        "rarity": 3,
+        "property": "HP Percentage"
+      }
+    },
+    {
+      "id": "ThunderingPulse",
+      "kind": "weapon",
+      "names": {
+        "en": "Thundering Pulse",
+        "zh-CN": "飞雷之弦振"
+      },
+      "facets": {
+        "weaponType": "Bow",
+        "rarity": 5,
+        "property": "CRIT DMG"
+      }
+    },
+    {
+      "id": "TidalShadow",
+      "kind": "weapon",
+      "names": {
+        "en": "Tidal Shadow",
+        "zh-CN": "浪影阔剑"
+      },
+      "facets": {
+        "weaponType": "Claymore",
+        "rarity": 4,
+        "property": "ATK Percentage"
+      }
+    },
+    {
+      "id": "Tighnari",
+      "kind": "character",
+      "names": {
+        "en": "Tighnari",
+        "zh-CN": "提纳里"
+      },
+      "facets": {
+        "element": "Dendro",
+        "weaponType": "Bow",
+        "rarity": 5,
+        "region": "Sumeru",
+        "property": "Dendro DMG Bonus"
+      }
+    },
+    {
+      "id": "TomeOfTheEternalFlow",
+      "kind": "weapon",
+      "names": {
+        "en": "Tome of the Eternal Flow",
+        "zh-CN": "万世流涌大典"
+      },
+      "facets": {
+        "weaponType": "Catalyst",
+        "rarity": 5,
+        "property": "CRIT DMG"
+      }
+    },
+    {
+      "id": "ToukabouShigure",
+      "kind": "weapon",
+      "names": {
+        "en": "Toukabou Shigure",
+        "zh-CN": "东花坊时雨"
+      },
+      "facets": {
+        "weaponType": "Sword",
+        "rarity": 4,
+        "property": "Elemental Mastery"
+      }
+    },
+    {
+      "id": "TravelersHandySword",
+      "kind": "weapon",
+      "names": {
+        "en": "Traveler's Handy Sword",
+        "zh-CN": "旅行剑"
+      },
+      "facets": {
+        "weaponType": "Sword",
+        "rarity": 3,
+        "property": "DEF Percentage"
+      }
+    },
+    {
+      "id": "TulaytullahsRemembrance",
+      "kind": "weapon",
+      "names": {
+        "en": "Tulaytullah's Remembrance",
+        "zh-CN": "图莱杜拉的回忆"
+      },
+      "facets": {
+        "weaponType": "Catalyst",
+        "rarity": 5,
+        "property": "CRIT DMG"
+      }
+    },
+    {
+      "id": "TwinNephrite",
+      "kind": "weapon",
+      "names": {
+        "en": "Twin Nephrite",
+        "zh-CN": "甲级宝珏"
+      },
+      "facets": {
+        "weaponType": "Catalyst",
+        "rarity": 3,
+        "property": "CRIT Rate"
+      }
+    },
+    {
+      "id": "UltimateOverlordsMegaMagicSword",
+      "kind": "weapon",
+      "names": {
+        "en": "Ultimate Overlord's Mega Magic Sword",
+        "zh-CN": "究极霸王超级魔剑"
+      },
+      "facets": {
+        "weaponType": "Claymore",
+        "rarity": 4,
+        "property": "Energy Recharge"
+      }
+    },
+    {
+      "id": "UrakuMisugiri",
+      "kind": "weapon",
+      "names": {
+        "en": "Uraku Misugiri",
+        "zh-CN": "有乐御簾切"
+      },
+      "facets": {
+        "weaponType": "Sword",
+        "rarity": 5,
+        "property": "CRIT DMG"
+      }
+    },
+    {
+      "id": "Valeriy",
+      "kind": "character",
+      "names": {
+        "en": "Valeriy",
+        "zh-CN": "瓦列里"
+      },
+      "facets": {
+        "element": "Electro",
+        "weaponType": "Sword",
+        "rarity": 4,
+        "region": "Snezhnaya",
+        "property": "ATK"
+      }
+    },
+    {
+      "id": "Varesa",
+      "kind": "character",
+      "names": {
+        "en": "Varesa",
+        "zh-CN": "瓦雷莎"
+      },
+      "facets": {
+        "element": "Electro",
+        "weaponType": "Catalyst",
+        "rarity": 5,
+        "region": "Natlan",
+        "property": "CRIT Rate"
+      }
+    },
+    {
+      "id": "Varka",
+      "kind": "character",
+      "names": {
+        "en": "Varka",
+        "zh-CN": "法尔伽"
+      },
+      "facets": {
+        "element": "Anemo",
+        "weaponType": "Claymore",
+        "rarity": 5,
+        "region": "Mondstadt",
+        "property": "CRIT DMG"
+      }
+    },
+    {
+      "id": "Venti",
+      "kind": "character",
+      "names": {
+        "en": "Venti",
+        "zh-CN": "温迪"
+      },
+      "facets": {
+        "element": "Anemo",
+        "weaponType": "Bow",
+        "rarity": 5,
+        "region": "Mondstadt",
+        "property": "Energy Recharge"
+      }
+    },
+    {
+      "id": "Verdict",
+      "kind": "weapon",
+      "names": {
+        "en": "Verdict",
+        "zh-CN": "裁断"
+      },
+      "facets": {
+        "weaponType": "Claymore",
+        "rarity": 5,
+        "property": "CRIT Rate"
+      }
+    },
+    {
+      "id": "Vesna",
+      "kind": "character",
+      "names": {
+        "en": "Vesna",
+        "zh-CN": "薇斯纳"
+      },
+      "facets": {
+        "element": "Anemo",
+        "weaponType": "Sword",
+        "rarity": 5,
+        "region": "Snezhnaya",
+        "property": "CRIT Rate"
+      }
+    },
+    {
+      "id": "VividNotions",
+      "kind": "weapon",
+      "names": {
+        "en": "Vivid Notions",
+        "zh-CN": "溢彩心念"
+      },
+      "facets": {
+        "weaponType": "Catalyst",
+        "rarity": 5,
+        "property": "CRIT DMG"
+      }
+    },
+    {
+      "id": "Vodyanitsa",
+      "kind": "character",
+      "names": {
+        "en": "Vodyanitsa",
+        "zh-CN": "沃雅妮莎"
+      },
+      "facets": {
+        "element": "Hydro",
+        "weaponType": "Catalyst",
+        "rarity": 5,
+        "region": "Snezhnaya",
+        "property": "HP"
+      }
+    },
+    {
+      "id": "VortexVanquisher",
+      "kind": "weapon",
+      "names": {
+        "en": "Vortex Vanquisher",
+        "zh-CN": "贯虹之槊"
+      },
+      "facets": {
+        "weaponType": "Polearm",
+        "rarity": 5,
+        "property": "ATK Percentage"
+      }
+    },
+    {
+      "id": "Wanderer",
+      "kind": "character",
+      "names": {
+        "en": "Wanderer",
+        "zh-CN": "流浪者"
+      },
+      "facets": {
+        "element": "Anemo",
+        "weaponType": "Catalyst",
+        "rarity": 5,
+        "region": "Sumeru",
+        "property": "CRIT Rate"
+      }
+    },
+    {
+      "id": "WanderingEvenstar",
+      "kind": "weapon",
+      "names": {
+        "en": "Wandering Evenstar",
+        "zh-CN": "流浪的晚星"
+      },
+      "facets": {
+        "weaponType": "Catalyst",
+        "rarity": 4,
+        "property": "Elemental Mastery"
+      }
+    },
+    {
+      "id": "WasterGreatsword",
+      "kind": "weapon",
+      "names": {
+        "en": "Waster Greatsword",
+        "zh-CN": "训练大剑"
+      },
+      "facets": {
+        "weaponType": "Claymore",
+        "rarity": 1
+      }
+    },
+    {
+      "id": "WavebreakersFin",
+      "kind": "weapon",
+      "names": {
+        "en": "Wavebreaker's Fin",
+        "zh-CN": "断浪长鳍"
+      },
+      "facets": {
+        "weaponType": "Polearm",
+        "rarity": 4,
+        "property": "ATK Percentage"
+      }
+    },
+    {
+      "id": "WaveridingWhirl",
+      "kind": "weapon",
+      "names": {
+        "en": "Waveriding Whirl",
+        "zh-CN": "乘浪的回旋"
+      },
+      "facets": {
+        "weaponType": "Catalyst",
+        "rarity": 4,
+        "property": "Energy Recharge"
+      }
+    },
+    {
+      "id": "Whiteblind",
+      "kind": "weapon",
+      "names": {
+        "en": "Whiteblind",
+        "zh-CN": "白影剑"
+      },
+      "facets": {
+        "weaponType": "Claymore",
+        "rarity": 4,
+        "property": "DEF Percentage"
+      }
+    },
+    {
+      "id": "WhiteIronGreatsword",
+      "kind": "weapon",
+      "names": {
+        "en": "White Iron Greatsword",
+        "zh-CN": "白铁大剑"
+      },
+      "facets": {
+        "weaponType": "Claymore",
+        "rarity": 3,
+        "property": "DEF Percentage"
+      }
+    },
+    {
+      "id": "WhitelakeFrostfeather",
+      "kind": "weapon",
+      "names": {
+        "en": "Whitelake Frostfeather",
+        "zh-CN": "白湖冬羽"
+      },
+      "facets": {
+        "weaponType": "Sword",
+        "rarity": 5,
+        "property": "CRIT Rate"
+      }
+    },
+    {
+      "id": "WhiteTassel",
+      "kind": "weapon",
+      "names": {
+        "en": "White Tassel",
+        "zh-CN": "白缨枪"
+      },
+      "facets": {
+        "weaponType": "Polearm",
+        "rarity": 3,
+        "property": "CRIT Rate"
+      }
+    },
+    {
+      "id": "WindblumeOde",
+      "kind": "weapon",
+      "names": {
+        "en": "Windblume Ode",
+        "zh-CN": "风花之颂"
+      },
+      "facets": {
+        "weaponType": "Bow",
+        "rarity": 4,
+        "property": "Elemental Mastery"
+      }
+    },
+    {
+      "id": "WineAndSong",
+      "kind": "weapon",
+      "names": {
+        "en": "Wine and Song",
+        "zh-CN": "暗巷的酒与诗"
+      },
+      "facets": {
+        "weaponType": "Catalyst",
+        "rarity": 4,
+        "property": "Energy Recharge"
+      }
+    },
+    {
+      "id": "WintersHeavyHeart",
+      "kind": "weapon",
+      "names": {
+        "en": "Winter's Heavy Heart",
+        "zh-CN": "凝雪沉心"
+      },
+      "facets": {
+        "weaponType": "Catalyst",
+        "rarity": 4,
+        "property": "CRIT DMG"
+      }
+    },
+    {
+      "id": "WolfFang",
+      "kind": "weapon",
+      "names": {
+        "en": "Wolf-Fang",
+        "zh-CN": "狼牙"
+      },
+      "facets": {
+        "weaponType": "Sword",
+        "rarity": 4,
+        "property": "CRIT Rate"
+      }
+    },
+    {
+      "id": "WolfsGravestone",
+      "kind": "weapon",
+      "names": {
+        "en": "Wolf's Gravestone",
+        "zh-CN": "狼的末路"
+      },
+      "facets": {
+        "weaponType": "Claymore",
+        "rarity": 5,
+        "property": "ATK Percentage"
+      }
+    },
+    {
+      "id": "Wriothesley",
+      "kind": "character",
+      "names": {
+        "en": "Wriothesley",
+        "zh-CN": "莱欧斯利"
+      },
+      "facets": {
+        "element": "Cryo",
+        "weaponType": "Catalyst",
+        "rarity": 5,
+        "region": "Fontaine",
+        "property": "CRIT DMG"
+      }
+    },
+    {
+      "id": "Xiangling",
+      "kind": "character",
+      "names": {
+        "en": "Xiangling",
+        "zh-CN": "香菱"
+      },
+      "facets": {
+        "element": "Pyro",
+        "weaponType": "Polearm",
+        "rarity": 4,
+        "region": "Liyue",
+        "property": "Elemental Mastery"
+      }
+    },
+    {
+      "id": "Xiangling-NewYearsCheer",
+      "kind": "outfit",
+      "names": {
+        "en": "New Year's Cheer",
+        "zh-CN": "岁夜欢哗"
+      },
+      "facets": {
+        "rarity": 4
+      },
+      "ownerId": "Xiangling"
+    },
+    {
+      "id": "Xianyun",
+      "kind": "character",
+      "names": {
+        "en": "Xianyun",
+        "zh-CN": "闲云"
+      },
+      "facets": {
+        "element": "Anemo",
+        "weaponType": "Catalyst",
+        "rarity": 5,
+        "region": "Liyue",
+        "property": "ATK"
+      }
+    },
+    {
+      "id": "Xiao",
+      "kind": "character",
+      "names": {
+        "en": "Xiao",
+        "zh-CN": "魈"
+      },
+      "facets": {
+        "element": "Anemo",
+        "weaponType": "Polearm",
+        "rarity": 5,
+        "region": "Liyue",
+        "property": "CRIT Rate"
+      }
+    },
+    {
+      "id": "Xilonen",
+      "kind": "character",
+      "names": {
+        "en": "Xilonen",
+        "zh-CN": "希诺宁"
+      },
+      "facets": {
+        "element": "Geo",
+        "weaponType": "Sword",
+        "rarity": 5,
+        "region": "Natlan",
+        "property": "DEF"
+      }
+    },
+    {
+      "id": "Xingqiu",
+      "kind": "character",
+      "names": {
+        "en": "Xingqiu",
+        "zh-CN": "行秋"
+      },
+      "facets": {
+        "element": "Hydro",
+        "weaponType": "Sword",
+        "rarity": 4,
+        "region": "Liyue",
+        "property": "ATK"
+      }
+    },
+    {
+      "id": "Xingqiu-BambooRain",
+      "kind": "outfit",
+      "names": {
+        "en": "Bamboo Rain",
+        "zh-CN": "雨化竹身"
+      },
+      "facets": {
+        "rarity": 4
+      },
+      "ownerId": "Xingqiu"
+    },
+    {
+      "id": "Xinyan",
+      "kind": "character",
+      "names": {
+        "en": "Xinyan",
+        "zh-CN": "辛焱"
+      },
+      "facets": {
+        "element": "Pyro",
+        "weaponType": "Claymore",
+        "rarity": 4,
+        "region": "Liyue",
+        "property": "ATK"
+      }
+    },
+    {
+      "id": "XiphosMoonlight",
+      "kind": "weapon",
+      "names": {
+        "en": "Xiphos' Moonlight",
+        "zh-CN": "西福斯的月光"
+      },
+      "facets": {
+        "weaponType": "Sword",
+        "rarity": 4,
+        "property": "Elemental Mastery"
+      }
+    },
+    {
+      "id": "YaeMiko",
+      "kind": "character",
+      "names": {
+        "en": "Yae Miko",
+        "zh-CN": "八重神子"
+      },
+      "facets": {
+        "element": "Electro",
+        "weaponType": "Catalyst",
+        "rarity": 5,
+        "region": "Inazuma",
+        "property": "CRIT Rate"
+      }
+    },
+    {
+      "id": "Yanfei",
+      "kind": "character",
+      "names": {
+        "en": "Yanfei",
+        "zh-CN": "烟绯"
+      },
+      "facets": {
+        "element": "Pyro",
+        "weaponType": "Catalyst",
+        "rarity": 4,
+        "region": "Liyue",
+        "property": "Pyro DMG Bonus"
+      }
+    },
+    {
+      "id": "Yaoyao",
+      "kind": "character",
+      "names": {
+        "en": "Yaoyao",
+        "zh-CN": "瑶瑶"
+      },
+      "facets": {
+        "element": "Dendro",
+        "weaponType": "Polearm",
+        "rarity": 4,
+        "region": "Liyue",
+        "property": "HP"
+      }
+    },
+    {
+      "id": "Yaoyao-RainlitBambooReverie",
+      "kind": "outfit",
+      "names": {
+        "en": "Rainlit Bamboo Reverie",
+        "zh-CN": "聆雨听竹"
+      },
+      "facets": {
+        "rarity": 4
+      },
+      "ownerId": "Yaoyao"
+    },
+    {
+      "id": "Yelan",
+      "kind": "character",
+      "names": {
+        "en": "Yelan",
+        "zh-CN": "夜兰"
+      },
+      "facets": {
+        "element": "Hydro",
+        "weaponType": "Bow",
+        "rarity": 5,
+        "region": "Liyue",
+        "property": "CRIT Rate"
+      }
+    },
+    {
+      "id": "Yelan-TranquilBanquet",
+      "kind": "outfit",
+      "names": {
+        "en": "Tranquil Banquet",
+        "zh-CN": "静暇雅宴"
+      },
+      "facets": {
+        "rarity": 4
+      },
+      "ownerId": "Yelan"
+    },
+    {
+      "id": "Yoimiya",
+      "kind": "character",
+      "names": {
+        "en": "Yoimiya",
+        "zh-CN": "宵宫"
+      },
+      "facets": {
+        "element": "Pyro",
+        "weaponType": "Bow",
+        "rarity": 5,
+        "region": "Inazuma",
+        "property": "CRIT Rate"
+      }
+    },
+    {
+      "id": "YumemizukiMizuki",
+      "kind": "character",
+      "names": {
+        "en": "Yumemizuki Mizuki",
+        "zh-CN": "梦见月瑞希"
+      },
+      "facets": {
+        "element": "Anemo",
+        "weaponType": "Catalyst",
+        "rarity": 5,
+        "region": "Inazuma",
+        "property": "Elemental Mastery"
+      }
+    },
+    {
+      "id": "YunJin",
+      "kind": "character",
+      "names": {
+        "en": "Yun Jin",
+        "zh-CN": "云堇"
+      },
+      "facets": {
+        "element": "Geo",
+        "weaponType": "Polearm",
+        "rarity": 4,
+        "region": "Liyue",
+        "property": "Energy Recharge"
+      }
+    },
+    {
+      "id": "Zhongli",
+      "kind": "character",
+      "names": {
+        "en": "Zhongli",
+        "zh-CN": "钟离"
+      },
+      "facets": {
+        "element": "Geo",
+        "weaponType": "Polearm",
+        "rarity": 5,
+        "region": "Liyue",
+        "property": "Geo DMG Bonus"
+      }
+    },
+    {
+      "id": "Zibai",
+      "kind": "character",
+      "names": {
+        "en": "Zibai",
+        "zh-CN": "兹白"
+      },
+      "facets": {
+        "element": "Geo",
+        "weaponType": "Sword",
+        "rarity": 5,
+        "region": "Liyue",
+        "property": "CRIT DMG"
+      }
+    },
+    {
+      "id": "Aether-NightHuntInSnow",
+      "kind": "outfit",
+      "names": {
+        "en": "NightHuntInSnow",
+        "zh-CN": "冬狩夜巡",
+        "ja-JP": "冬の夜を狩る者",
+        "ko-KR": "동사야순"
+      },
+      "facets": {
+        "rarity": 5
+      },
+      "ownerId": "Aether"
+    },
+    {
+      "id": "Lumine-NightHuntInSnow",
+      "kind": "outfit",
+      "names": {
+        "en": "NightHuntInSnow",
+        "zh-CN": "冬狩夜巡",
+        "ja-JP": "冬の夜を狩る者",
+        "ko-KR": "동사야순"
+      },
+      "facets": {
+        "rarity": 5
+      },
+      "ownerId": "Lumine"
+    }
+  ]
+}
